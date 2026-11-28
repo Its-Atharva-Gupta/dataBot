@@ -1,0 +1,100 @@
+{
+  "planned_by": "DeepSeek Flash",
+  "spec": {
+    "title": "Website Traffic Overview",
+    "measure": {
+      "column": "sessions",
+      "agg": "sum"
+    },
+    "date": "date",
+    "filters": [
+      "source"
+    ],
+    "blocks": [
+      {
+        "size": "full",
+        "question": "Where do things stand?",
+        "measure": null,
+        "id": "kpi_row-bd1492dc",
+        "type": "kpi_row",
+        "kpis": [
+          "total",
+          "average",
+          "latest",
+          "change"
+        ]
+      },
+      {
+        "size": "full",
+        "question": "How do sessions move over time?",
+        "measure": null,
+        "id": "trend-73c7a187",
+        "type": "trend",
+        "date": "date",
+        "split": null
+      },
+      {
+        "size": "half",
+        "question": "Which source brings the most sessions?",
+        "measure": null,
+        "id": "donut-5de6a1b3",
+        "type": "donut",
+        "category": "source"
+      },
+      {
+        "size": "half",
+        "question": "Do busier days convert more?",
+        "measure": null,
+        "id": "scatter-74960a95",
+        "type": "scatter",
+        "x": "sessions",
+        "y": "conversions",
+        "color": null
+      },
+      {
+        "size": "half",
+        "question": "How is bounce rate spread across days?",
+        "measure": null,
+        "id": "histogram-d7af1ba6",
+        "type": "histogram",
+        "column": "bounce_rate"
+      },
+      {
+        "size": "half",
+        "question": "Which source keeps visitors longest?",
+        "measure": {
+          "column": "avg_session_seconds",
+          "agg": "mean"
+        },
+        "id": "bar-919e2bbb",
+        "type": "bar",
+        "category": "source",
+        "top": 10
+      },
+      {
+        "size": "full",
+        "question": "Which weekdays and weeks draw the most traffic?",
+        "measure": null,
+        "id": "heatmap-7519f7d6",
+        "type": "heatmap",
+        "rows": "date",
+        "cols": null,
+        "mode": "weekday_week"
+      },
+      {
+        "size": "full",
+        "question": "How many records come from each source?",
+        "measure": {
+          "column": null,
+          "agg": "count"
+        },
+        "id": "table-38679412",
+        "type": "table",
+        "rows": "source",
+        "cols": null
+      }
+    ],
+    "planner": "ai",
+    "notes": []
+  }
+}

@@ -1,0 +1,38 @@
+# Run on a demo server:  cp .env.example .env  (add your key), then  docker compose up -d --build
+# Values come from .env through ${...} substitution, with safe defaults when .env is absent.
+# Works with Compose v2 ("docker compose") and v1 ("docker-compose").
+version: "3.8"
+
+services:
+  databot:
+    build:
+      context: .
+    image: databot:latest
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    environment:
+      PLANNER_PROVIDER: ${PLANNER_PROVIDER:-deepseek}
+      PLANNER_MODEL: ${PLANNER_MODEL:-deepseek-flash}
+      PLANNER_TIMEOUT_SECONDS: ${PLANNER_TIMEOUT_SECONDS:-15}
+      PLANNER_THINKING: ${PLANNER_THINKING:-low}
+      SUMMARY_PROVIDER: ${SUMMARY_PROVIDER:-deepseek}
+      SUMMARY_MODEL: ${SUMMARY_MODEL:-deepseek-flash}
+      SUMMARY_THINKING: ${SUMMARY_THINKING:-off}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_BASE_URL: ${DEEPSEEK_BASE_URL:-https://api.deepseek.com}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_COMPATIBLE_API_KEY: ${OPENAI_COMPATIBLE_API_KEY:-}
+      OPENAI_COMPATIBLE_BASE_URL: ${OPENAI_COMPATIBLE_BASE_URL:-}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-10}
+      MAX_ROWS: ${MAX_ROWS:-50000}
+      DATASET_TTL_MINUTES: ${DATASET_TTL_MINUTES:-60}
+      AI_DAILY_CAP: ${AI_DAILY_CAP:-500}
+      # true only behind your own reverse proxy (nginx, Caddy), so rate limits see the real visitor IP
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+    # Files are kept in memory only: cap it so a busy demo can't take the server down.
+    mem_limit: 1g
+    read_only: true
+    tmpfs:
+      - /tmp

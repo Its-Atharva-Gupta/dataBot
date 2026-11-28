@@ -1,0 +1,2186 @@
+ticket_id,created_at,category,priority,status,channel,team,resolution_hours,csat_score
+10001,2025-05-01 08:43,Bug report,Low,Closed,Chat,Tier 2,42.7,3
+10002,2025-05-01 20:56,Bug report,Low,Closed,Email,Tier 2,54.9,3
+10003,2025-05-01 18:17,Bug report,High,Resolved,Email,Tier 2,35.0,3
+10004,2025-05-01 18:01,Bug report,High,Closed,Chat,Tier 2,12.5,
+10005,2025-05-01 09:22,Shipping,Urgent,Closed,Chat,Tier 1,5.1,4
+10006,2025-05-01 20:45,Billing,Urgent,Closed,Chat,Billing team,3.6,
+10007,2025-05-01 09:59,Bug report,Medium,Closed,Email,Tier 2,28.6,
+10008,2025-05-01 18:39,Refund,Medium,Closed,Chat,Billing team,9.9,
+10009,2025-05-01 09:08,Shipping,Low,Resolved,Chat,Tier 1,48.7,
+10010,2025-05-02 15:03,Shipping,High,Closed,Chat,Tier 1,12.7,
+10011,2025-05-02 13:05,Refund,Low,Closed,Chat,Billing team,15.4,3
+10012,2025-05-02 08:24,Login and access,Medium,Resolved,Email,Tier 1,10.2,
+10013,2025-05-02 11:55,Bug report,Medium,Closed,Chat,Tier 2,101.9,3
+10014,2025-05-02 15:12,Login and access,Medium,Closed,Chat,Tier 1,22.1,4
+10015,2025-05-02 07:40,Feature request,Low,Resolved,Email,Product,28.7,2
+10016,2025-05-02 12:17,Login and access,Low,Closed,Chat,Tier 1,25.4,5
+10017,2025-05-02 18:33,Login and access,High,Closed,Phone,Tier 1,8.2,5
+10018,2025-05-02 11:26,Login and access,Medium,Closed,Phone,Tier 1,7.9,4
+10019,2025-05-02 15:03,Login and access,Medium,Resolved,Chat,Tier 1,10.1,5
+10020,2025-05-02 15:17,Shipping,High,Resolved,Chat,Tier 1,6.6,
+10021,2025-05-03 10:23,Refund,High,Closed,Email,Billing team,4.0,
+10022,2025-05-03 12:33,Feature request,Low,Closed,Chat,Product,13.2,5
+10023,2025-05-03 15:11,Shipping,Medium,Closed,Chat,Tier 1,24.9,
+10024,2025-05-03 13:55,Shipping,High,Resolved,Email,Tier 1,3.3,4
+10025,2025-05-03 13:21,Bug report,Medium,Resolved,Email,Tier 2,21.3,5
+10026,2025-05-03 13:26,Billing,Low,Closed,Chat,Billing team,19.8,
+10027,2025-05-04 14:32,Login and access,Medium,Closed,Chat,Tier 1,11.7,
+10028,2025-05-04 08:54,Refund,Low,Resolved,Chat,Billing team,20.5,4
+10029,2025-05-04 16:59,Shipping,Low,Resolved,Email,Tier 1,4.5,
+10030,2025-05-04 19:19,Bug report,Medium,Closed,Chat,Tier 2,69.0,4
+10031,2025-05-04 10:12,Refund,Low,Resolved,Chat,Billing team,46.1,
+10032,2025-05-04 16:42,Billing,Low,Resolved,Email,Billing team,24.5,5
+10033,2025-05-04 10:32,Refund,Low,Resolved,Chat,Billing team,50.6,
+10034,2025-05-05 11:07,Login and access,Medium,Closed,Email,Tier 1,22.3,4
+10035,2025-05-05 12:24,Login and access,Medium,Closed,Email,Tier 1,11.5,4
+10036,2025-05-05 19:40,Bug report,Medium,Closed,Chat,Tier 2,19.2,
+10037,2025-05-05 07:07,Bug report,Medium,Resolved,Email,Tier 2,43.8,5
+10038,2025-05-05 14:49,Login and access,Low,Closed,Email,Tier 1,4.6,
+10039,2025-05-05 18:14,Bug report,High,Resolved,Chat,Tier 2,12.6,4
+10040,2025-05-05 10:05,Refund,High,Closed,Chat,Billing team,12.2,
+10041,2025-05-05 16:41,Login and access,Urgent,Closed,Email,Tier 1,2.4,3
+10042,2025-05-05 17:16,Shipping,Medium,Resolved,Phone,Tier 1,6.8,
+10043,2025-05-05 17:22,Refund,Medium,Closed,Email,Billing team,7.9,4
+10044,2025-05-05 09:27,Login and access,High,Resolved,Email,Tier 1,18.0,4
+10045,2025-05-05 07:11,Login and access,Low,Closed,Chat,Tier 1,25.2,
+10046,2025-05-05 13:46,Refund,Medium,Closed,Chat,Billing team,21.1,4
+10047,2025-05-05 17:33,Billing,Medium,Resolved,Email,Billing team,0.6,
+10048,2025-05-06 14:26,Refund,Medium,Resolved,Email,Billing team,13.4,
+10049,2025-05-06 07:39,Login and access,High,Closed,Email,Tier 1,1.8,4
+10050,2025-05-06 13:45,Shipping,Low,Resolved,Email,Tier 1,61.7,4
+10051,2025-05-06 07:11,Shipping,Low,Resolved,Chat,Tier 1,22.8,4
+10052,2025-05-06 18:14,Bug report,Low,Closed,Chat,Tier 2,18.2,5
+10053,2025-05-06 10:33,Shipping,Medium,Closed,Chat,Tier 1,5.8,
+10054,2025-05-06 08:57,Refund,Medium,Resolved,Email,Billing team,13.4,2
+10055,2025-05-06 13:47,Bug report,High,Resolved,Email,Tier 2,14.7,4
+10056,2025-05-06 17:47,Bug report,Low,Closed,Email,Tier 2,145.4,
+10057,2025-05-07 14:58,Billing,Medium,Closed,Phone,Billing team,21.7,
+10058,2025-05-07 08:23,Billing,High,Closed,Email,Billing team,14.0,
+10059,2025-05-07 17:53,Billing,Low,Closed,Email,Billing team,93.8,4
+10060,2025-05-07 16:18,Billing,Medium,Closed,Chat,Billing team,7.7,5
+10061,2025-05-07 18:01,Shipping,Medium,Resolved,Phone,Tier 1,15.5,
+10062,2025-05-07 20:39,Billing,Medium,Resolved,Chat,Billing team,16.6,5
+10063,2025-05-07 08:55,Feature request,Low,Resolved,Email,Product,52.6,5
+10064,2025-05-07 14:33,Bug report,Medium,Closed,Email,Tier 2,80.6,4
+10065,2025-05-07 10:47,Login and access,High,Closed,Email,Tier 1,9.8,
+10066,2025-05-07 12:12,Login and access,Medium,Closed,Phone,Tier 1,66.3,
+10067,2025-05-07 19:49,Billing,Low,Closed,Phone,Billing team,22.5,4
+10068,2025-05-07 15:06,Billing,Low,Resolved,Email,Billing team,52.4,
+10069,2025-05-07 08:05,Bug report,High,Closed,Email,Tier 2,9.9,4
+10070,2025-05-08 14:51,Login and access,Urgent,Closed,Email,Tier 1,0.9,4
+10071,2025-05-08 07:20,Billing,High,Resolved,Email,Billing team,5.4,5
+10072,2025-05-08 08:11,Login and access,Low,In progress,Email,Tier 1,,
+10073,2025-05-08 20:59,Shipping,Medium,Resolved,Phone,Tier 1,10.1,
+10074,2025-05-08 13:26,Bug report,High,Resolved,Chat,Tier 2,19.2,
+10075,2025-05-08 13:26,Login and access,Medium,Resolved,Chat,Tier 1,32.4,5
+10076,2025-05-08 07:14,Refund,Medium,Resolved,Phone,Billing team,21.0,4
+10077,2025-05-08 20:45,Feature request,High,Closed,Email,Product,0.5,4
+10078,2025-05-08 13:01,Bug report,Low,Resolved,Chat,Tier 2,15.2,5
+10079,2025-05-08 10:37,Billing,Low,Closed,Chat,Billing team,4.4,3
+10080,2025-05-08 11:05,Bug report,Medium,Resolved,Chat,Tier 2,17.9,
+10081,2025-05-08 20:25,Shipping,Low,Closed,Email,Tier 1,33.0,5
+10082,2025-05-08 15:24,Feature request,High,Closed,Phone,Product,7.2,
+10083,2025-05-08 17:01,Billing,Urgent,Closed,Email,Billing team,1.3,5
+10084,2025-05-09 08:01,Billing,Medium,Closed,Phone,Billing team,65.7,
+10085,2025-05-09 19:41,Shipping,Medium,Closed,Phone,Tier 1,26.4,4
+10086,2025-05-09 09:38,Bug report,Medium,Closed,Phone,Tier 2,38.6,5
+10087,2025-05-09 10:56,Billing,Medium,Closed,Email,Billing team,8.8,4
+10088,2025-05-09 09:26,Feature request,Medium,Closed,Phone,Product,8.4,4
+10089,2025-05-09 20:15,Billing,High,Closed,Email,Billing team,5.7,
+10090,2025-05-09 11:46,Bug report,High,Closed,Chat,Tier 2,24.2,
+10091,2025-05-09 14:54,Feature request,Medium,Closed,Email,Product,65.0,4
+10092,2025-05-09 16:10,Bug report,High,Closed,Chat,Tier 2,21.8,4
+10093,2025-05-09 11:32,Billing,High,Resolved,Chat,Billing team,18.1,
+10094,2025-05-09 15:44,Shipping,Medium,Resolved,Email,Tier 1,6.3,5
+10095,2025-05-09 17:24,Billing,Medium,Closed,Email,Billing team,62.9,
+10096,2025-05-09 10:23,Refund,High,Closed,Email,Billing team,5.0,
+10097,2025-05-09 14:29,Bug report,High,Closed,Chat,Tier 2,17.3,
+10098,2025-05-09 09:20,Shipping,High,Resolved,Phone,Tier 1,8.3,
+10099,2025-05-10 09:23,Bug report,Medium,Closed,Email,Tier 2,13.6,
+10100,2025-05-10 16:18,Login and access,High,Closed,Chat,Tier 1,1.2,
+10101,2025-05-10 12:28,Login and access,High,Resolved,Chat,Tier 1,4.4,4
+10102,2025-05-10 18:20,Billing,Low,Resolved,Email,Billing team,28.5,4
+10103,2025-05-10 08:19,Billing,Medium,Closed,Phone,Billing team,1.8,
+10104,2025-05-10 08:24,Login and access,Medium,Closed,Email,Tier 1,18.4,3
+10105,2025-05-10 09:10,Login and access,Medium,Closed,Chat,Tier 1,38.5,4
+10106,2025-05-10 07:56,Shipping,Urgent,Closed,Email,Tier 1,0.4,
+10107,2025-05-11 11:45,Login and access,Medium,Closed,Chat,Tier 1,24.8,
+10108,2025-05-11 16:02,Refund,Medium,Closed,Phone,Billing team,13.4,5
+10109,2025-05-11 10:41,Login and access,Low,Resolved,Email,Tier 1,12.0,3
+10110,2025-05-11 18:03,Login and access,High,Closed,Chat,Tier 1,13.0,5
+10111,2025-05-11 16:29,Feature request,Medium,Resolved,Chat,Product,16.5,3
+10112,2025-05-12 07:54,Refund,Low,Closed,Phone,Billing team,47.4,
+10113,2025-05-12 18:21,Bug report,High,Resolved,Chat,Tier 2,6.7,
+10114,2025-05-12 09:35,Shipping,Medium,Resolved,Chat,Tier 1,12.4,
+10115,2025-05-12 15:19,Shipping,Medium,Closed,Chat,Tier 1,13.7,
+10116,2025-05-13 20:00,Refund,High,Closed,Email,Billing team,12.4,5
+10117,2025-05-13 17:17,Billing,Medium,Resolved,Email,Billing team,60.9,
+10118,2025-05-13 11:58,Login and access,Medium,Closed,Chat,Tier 1,3.8,
+10119,2025-05-13 14:11,Billing,Urgent,Resolved,Phone,Billing team,8.5,
+10120,2025-05-13 13:07,Feature request,Low,Resolved,Email,Product,38.4,4
+10121,2025-05-13 11:36,Billing,Medium,Closed,Email,Billing team,59.6,3
+10122,2025-05-13 13:24,Login and access,Urgent,Closed,Phone,Tier 1,6.5,5
+10123,2025-05-13 10:57,Bug report,Medium,Closed,Phone,Tier 2,23.5,4
+10124,2025-05-13 12:22,Bug report,Medium,Closed,Phone,Tier 2,41.4,3
+10125,2025-05-13 09:15,Billing,High,Resolved,Chat,Billing team,4.3,4
+10126,2025-05-13 07:40,Billing,Medium,Closed,Email,Billing team,46.8,
+10127,2025-05-13 13:05,Billing,Medium,Resolved,Email,Billing team,6.1,3
+10128,2025-05-14 18:44,Bug report,Low,Resolved,Email,Tier 2,28.6,
+10129,2025-05-14 10:22,Shipping,Low,Closed,Chat,Tier 1,20.2,4
+10130,2025-05-14 15:41,Bug report,Medium,Closed,Chat,Tier 2,25.6,5
+10131,2025-05-14 08:10,Billing,Medium,Closed,Email,Billing team,19.8,3
+10132,2025-05-14 16:33,Feature request,High,Resolved,Email,Product,9.2,
+10133,2025-05-14 14:37,Shipping,High,Resolved,Email,Tier 1,4.3,5
+10134,2025-05-14 17:31,Shipping,Urgent,Resolved,Chat,Tier 1,1.1,5
+10135,2025-05-14 13:02,Billing,High,Closed,Email,Billing team,8.8,
+10136,2025-05-14 19:23,Billing,Medium,Closed,Email,Billing team,17.0,4
+10137,2025-05-14 17:41,Bug report,Urgent,Resolved,Chat,Tier 2,3.8,
+10138,2025-05-14 14:27,Login and access,Medium,In progress,Chat,Tier 1,,
+10139,2025-05-14 14:39,Bug report,Urgent,Closed,Chat,Tier 2,5.6,
+10140,2025-05-14 20:22,Billing,High,Closed,Chat,Billing team,5.6,5
+10141,2025-05-14 16:30,Shipping,Low,Closed,Email,Tier 1,36.5,4
+10142,2025-05-14 08:22,Billing,Medium,Resolved,Email,Billing team,4.2,
+10143,2025-05-15 13:34,Login and access,Low,Closed,Chat,Tier 1,82.8,
+10144,2025-05-15 14:49,Login and access,Low,Resolved,Email,Tier 1,26.4,
+10145,2025-05-15 10:33,Bug report,Low,Resolved,Email,Tier 2,26.1,3
+10146,2025-05-15 18:37,Billing,Medium,Resolved,Email,Billing team,21.7,3
+10147,2025-05-15 20:18,Billing,Medium,Resolved,Phone,Billing team,19.2,4
+10148,2025-05-15 17:08,Billing,Medium,Closed,Chat,Billing team,34.4,4
+10149,2025-05-15 15:19,Refund,Medium,Closed,Chat,Billing team,10.8,3
+10150,2025-05-15 20:11,Login and access,Medium,Closed,Email,Tier 1,4.1,3
+10151,2025-05-16 15:53,Bug report,Low,Closed,Chat,Tier 2,11.7,5
+10152,2025-05-16 15:08,Feature request,Low,Resolved,Email,Product,36.6,3
+10153,2025-05-16 08:31,Bug report,High,Closed,Phone,Tier 2,15.0,3
+10154,2025-05-16 16:20,Bug report,High,Resolved,Chat,Tier 2,32.6,4
+10155,2025-05-16 14:11,Refund,High,Resolved,Chat,Billing team,2.1,
+10156,2025-05-16 20:16,Login and access,Low,Closed,Chat,Tier 1,41.5,
+10157,2025-05-16 11:17,Bug report,Medium,Resolved,Email,Tier 2,10.6,
+10158,2025-05-16 19:48,Login and access,Medium,Resolved,Email,Tier 1,16.4,
+10159,2025-05-17 16:25,Refund,Medium,Resolved,Chat,Billing team,8.6,
+10160,2025-05-17 16:33,Bug report,High,Closed,Email,Tier 2,27.7,
+10161,2025-05-17 13:46,Shipping,Low,Resolved,Chat,Tier 1,6.0,
+10162,2025-05-17 14:55,Shipping,Low,Closed,Email,Tier 1,51.2,
+10163,2025-05-17 09:33,Shipping,Medium,Closed,Chat,Tier 1,34.7,
+10164,2025-05-18 15:27,Bug report,Medium,Resolved,Chat,Tier 2,5.0,5
+10165,2025-05-18 10:41,Login and access,Low,Resolved,Phone,Tier 1,30.2,3
+10166,2025-05-18 15:44,Login and access,Medium,Closed,Email,Tier 1,39.2,4
+10167,2025-05-18 12:39,Refund,Medium,Closed,Chat,Billing team,12.1,
+10168,2025-05-18 13:17,Shipping,Medium,Closed,Chat,Tier 1,41.7,3
+10169,2025-05-18 11:30,Feature request,Medium,Closed,Chat,Product,10.5,5
+10170,2025-05-19 08:37,Login and access,Low,Closed,Chat,Tier 1,38.2,
+10171,2025-05-19 08:29,Login and access,High,Closed,Email,Tier 1,8.2,
+10172,2025-05-19 11:36,Bug report,Low,Resolved,Email,Tier 2,16.8,
+10173,2025-05-19 19:26,Login and access,Low,Resolved,Email,Tier 1,32.1,4
+10174,2025-05-19 14:48,Billing,Low,Resolved,Chat,Billing team,74.6,4
+10175,2025-05-19 09:10,Billing,Medium,In progress,Email,Billing team,,
+10176,2025-05-19 14:21,Shipping,Medium,Resolved,Email,Tier 1,2.7,
+10177,2025-05-19 11:57,Billing,Medium,Closed,Email,Billing team,30.0,
+10178,2025-05-19 15:12,Bug report,Low,Resolved,Phone,Tier 2,103.4,
+10179,2025-05-19 10:31,Bug report,High,Closed,Email,Tier 2,2.1,5
+10180,2025-05-20 07:48,Bug report,High,Closed,Email,Tier 2,42.6,
+10181,2025-05-20 11:18,Bug report,Low,Resolved,Chat,Tier 2,30.1,2
+10182,2025-05-20 09:00,Refund,Medium,Closed,Email,Billing team,4.3,4
+10183,2025-05-20 12:54,Bug report,Medium,Resolved,Email,Tier 2,53.4,4
+10184,2025-05-20 19:09,Billing,Urgent,Closed,Chat,Billing team,5.4,
+10185,2025-05-20 13:26,Shipping,High,Closed,Phone,Tier 1,13.6,
+10186,2025-05-20 09:12,Bug report,Medium,Resolved,Chat,Tier 2,4.3,4
+10187,2025-05-20 13:07,Login and access,Low,Closed,Chat,Tier 1,22.6,4
+10188,2025-05-20 12:43,Shipping,Urgent,Resolved,Chat,Tier 1,10.7,
+10189,2025-05-20 11:44,Billing,Medium,Closed,Chat,Billing team,20.3,
+10190,2025-05-21 16:39,Feature request,High,Closed,Email,Product,3.8,
+10191,2025-05-21 15:56,Bug report,High,Closed,Chat,Tier 2,20.5,5
+10192,2025-05-21 15:41,Shipping,High,Resolved,Chat,Tier 1,11.5,
+10193,2025-05-21 08:54,Shipping,High,Resolved,Chat,Tier 1,7.4,
+10194,2025-05-21 14:40,Bug report,Medium,Closed,Phone,Tier 2,29.8,5
+10195,2025-05-21 10:43,Refund,Medium,Resolved,Email,Billing team,10.1,3
+10196,2025-05-21 14:39,Refund,Medium,Closed,Email,Billing team,5.5,3
+10197,2025-05-21 08:05,Bug report,Urgent,Resolved,Chat,Tier 2,1.0,4
+10198,2025-05-21 15:23,Refund,Medium,Closed,Phone,Billing team,30.0,
+10199,2025-05-22 09:34,Login and access,Urgent,Closed,Email,Tier 1,3.7,
+10200,2025-05-22 10:44,Billing,High,In progress,Email,Billing team,,
+10201,2025-05-22 14:11,Login and access,Medium,Closed,Email,Tier 1,50.2,
+10202,2025-05-22 17:25,Billing,High,Closed,Email,Billing team,10.1,
+10203,2025-05-22 15:55,Billing,Medium,Closed,Email,Billing team,52.1,
+10204,2025-05-22 19:56,Billing,Medium,Closed,Chat,Billing team,26.5,5
+10205,2025-05-23 10:49,Login and access,Medium,Resolved,Chat,Tier 1,17.7,4
+10206,2025-05-23 17:31,Billing,Medium,Resolved,Phone,Billing team,29.7,
+10207,2025-05-23 12:55,Bug report,Low,Resolved,Phone,Tier 2,88.0,4
+10208,2025-05-23 09:51,Shipping,Medium,Closed,Email,Tier 1,113.2,3
+10209,2025-05-23 16:31,Feature request,Medium,Resolved,Chat,Product,16.7,
+10210,2025-05-23 12:41,Feature request,Medium,Closed,Phone,Product,27.3,
+10211,2025-05-23 09:49,Shipping,Medium,Closed,Email,Tier 1,16.0,5
+10212,2025-05-23 11:40,Refund,Medium,Resolved,Chat,Billing team,15.2,
+10213,2025-05-23 09:56,Shipping,Medium,Closed,Email,Tier 1,5.8,4
+10214,2025-05-23 18:38,Feature request,Medium,Closed,Email,Product,42.8,4
+10215,2025-05-23 10:26,Shipping,Medium,Resolved,Phone,Tier 1,4.5,5
+10216,2025-05-23 13:08,Shipping,High,Closed,Email,Tier 1,13.0,
+10217,2025-05-24 09:49,Feature request,Medium,Closed,Email,Product,4.4,4
+10218,2025-05-24 09:12,Shipping,Medium,Closed,Chat,Tier 1,9.9,4
+10219,2025-05-24 16:29,Refund,Medium,Resolved,Email,Billing team,17.6,
+10220,2025-05-24 17:42,Login and access,Medium,Closed,Phone,Tier 1,26.9,4
+10221,2025-05-24 14:14,Shipping,High,Resolved,Email,Tier 1,5.0,
+10222,2025-05-24 19:37,Refund,Low,Closed,Chat,Billing team,26.6,
+10223,2025-05-25 16:41,Bug report,Low,Closed,Chat,Tier 2,100.2,
+10224,2025-05-25 19:21,Bug report,Low,Resolved,Email,Tier 2,123.2,
+10225,2025-05-25 12:51,Login and access,Low,Closed,Chat,Tier 1,6.9,
+10226,2025-05-25 20:40,Billing,High,Closed,Chat,Billing team,12.7,5
+10227,2025-05-25 07:21,Bug report,Medium,Resolved,Chat,Tier 2,16.6,3
+10228,2025-05-25 15:51,Billing,Low,Resolved,Phone,Billing team,90.2,3
+10229,2025-05-26 20:45,Feature request,High,Resolved,Phone,Product,11.9,5
+10230,2025-05-26 17:01,Billing,High,Closed,Phone,Billing team,17.1,
+10231,2025-05-26 15:43,Refund,Medium,Resolved,Chat,Billing team,41.3,4
+10232,2025-05-26 10:48,Refund,High,Closed,Phone,Billing team,5.6,
+10233,2025-05-26 14:53,Billing,High,Resolved,Email,Billing team,4.3,5
+10234,2025-05-26 20:27,Login and access,Low,Resolved,Chat,Tier 1,48.7,5
+10235,2025-05-26 08:23,Refund,Urgent,Closed,Chat,Billing team,1.8,3
+10236,2025-05-26 17:27,Refund,Medium,Resolved,Email,Billing team,38.4,5
+10237,2025-05-26 20:30,Bug report,Low,Closed,Email,Tier 2,26.9,
+10238,2025-05-26 15:26,Shipping,Low,Closed,Phone,Tier 1,56.4,
+10239,2025-05-26 16:32,Refund,High,Closed,Chat,Billing team,3.7,3
+10240,2025-05-26 15:47,Login and access,Medium,Resolved,Phone,Tier 1,5.3,3
+10241,2025-05-27 12:01,Billing,Low,Closed,Chat,Billing team,20.5,5
+10242,2025-05-27 14:43,Feature request,Low,Resolved,Chat,Product,34.0,3
+10243,2025-05-27 18:30,Shipping,Low,Closed,Chat,Tier 1,24.6,
+10244,2025-05-27 10:40,Billing,Medium,Closed,Email,Billing team,19.2,
+10245,2025-05-27 19:45,Login and access,Low,Resolved,Phone,Tier 1,24.8,3
+10246,2025-05-27 13:39,Login and access,Low,Resolved,Email,Tier 1,39.8,
+10247,2025-05-27 13:34,Shipping,Low,Closed,Email,Tier 1,28.1,3
+10248,2025-05-27 14:40,Billing,Low,Resolved,Chat,Billing team,56.4,
+10249,2025-05-28 13:11,Refund,Low,Resolved,Chat,Billing team,30.6,4
+10250,2025-05-28 16:09,Bug report,Low,Closed,Phone,Tier 2,139.0,
+10251,2025-05-28 20:22,Login and access,Low,Resolved,Chat,Tier 1,39.1,3
+10252,2025-05-28 17:51,Shipping,Medium,Resolved,Email,Tier 1,35.4,3
+10253,2025-05-28 12:50,Feature request,Urgent,Resolved,Chat,Product,2.1,
+10254,2025-05-28 07:25,Login and access,Low,Resolved,Phone,Tier 1,10.5,5
+10255,2025-05-28 10:47,Login and access,Low,Closed,Email,Tier 1,42.4,4
+10256,2025-05-28 15:31,Login and access,Low,Resolved,Chat,Tier 1,16.6,
+10257,2025-05-28 19:38,Billing,Medium,Resolved,Chat,Billing team,39.3,
+10258,2025-05-28 11:44,Shipping,Urgent,Closed,Chat,Tier 1,1.7,5
+10259,2025-05-28 14:50,Refund,Low,Resolved,Email,Billing team,29.9,
+10260,2025-05-29 13:42,Billing,Low,Resolved,Chat,Billing team,17.1,
+10261,2025-05-29 11:31,Login and access,Urgent,Closed,Email,Tier 1,2.1,4
+10262,2025-05-29 15:36,Shipping,Low,Closed,Chat,Tier 1,14.3,4
+10263,2025-05-29 13:55,Feature request,High,Closed,Email,Product,13.6,3
+10264,2025-05-29 12:12,Bug report,Medium,Closed,Email,Tier 2,23.4,
+10265,2025-05-29 15:22,Bug report,Medium,Closed,Chat,Tier 2,52.3,
+10266,2025-05-29 09:11,Billing,Medium,Resolved,Email,Billing team,8.6,
+10267,2025-05-29 09:30,Refund,Low,Closed,Email,Billing team,41.7,5
+10268,2025-05-29 17:38,Login and access,Medium,Closed,Email,Tier 1,10.4,4
+10269,2025-05-30 11:48,Bug report,Medium,Closed,Email,Tier 2,35.5,4
+10270,2025-05-30 15:49,Shipping,High,Resolved,Chat,Tier 1,5.9,
+10271,2025-05-30 16:50,Billing,Medium,Closed,Chat,Billing team,21.0,4
+10272,2025-05-30 15:04,Billing,Low,Closed,Email,Billing team,12.9,5
+10273,2025-05-30 08:44,Shipping,Medium,Resolved,Chat,Tier 1,3.8,
+10274,2025-05-30 11:34,Login and access,Medium,Closed,Chat,Tier 1,67.8,
+10275,2025-05-30 09:25,Refund,Low,Closed,Email,Billing team,13.9,4
+10276,2025-05-30 18:01,Login and access,Medium,Closed,Email,Tier 1,31.3,3
+10277,2025-05-30 11:15,Feature request,Medium,Closed,Chat,Product,25.3,3
+10278,2025-05-31 09:34,Billing,Medium,In progress,Chat,Billing team,,
+10279,2025-05-31 12:45,Shipping,Urgent,Resolved,Chat,Tier 1,2.1,
+10280,2025-05-31 07:00,Billing,Medium,Closed,Chat,Billing team,19.2,4
+10281,2025-05-31 08:16,Login and access,High,Closed,Chat,Tier 1,3.4,5
+10282,2025-05-31 15:48,Bug report,High,Closed,Phone,Tier 2,22.6,3
+10283,2025-05-31 11:14,Shipping,Medium,Closed,Chat,Tier 1,35.0,3
+10284,2025-05-31 13:30,Billing,Low,Closed,Chat,Billing team,46.6,3
+10285,2025-06-01 07:43,Billing,Medium,Resolved,Email,Billing team,11.9,5
+10286,2025-06-01 16:51,Refund,Medium,Resolved,Chat,Billing team,19.4,
+10287,2025-06-01 14:00,Feature request,Medium,Closed,Email,Product,23.0,4
+10288,2025-06-01 19:50,Login and access,Medium,Resolved,Email,Tier 1,22.0,
+10289,2025-06-01 13:40,Billing,Urgent,Closed,Email,Billing team,12.3,5
+10290,2025-06-01 12:49,Refund,Medium,Closed,Phone,Billing team,29.5,
+10291,2025-06-01 17:50,Bug report,Low,Closed,Email,Tier 2,93.0,4
+10292,2025-06-02 07:53,Billing,Low,Resolved,Chat,Billing team,14.8,
+10293,2025-06-02 19:35,Billing,Medium,Closed,Phone,Billing team,31.0,4
+10294,2025-06-02 07:15,Billing,Medium,Resolved,Phone,Billing team,9.9,4
+10295,2025-06-02 10:46,Billing,Medium,Closed,Chat,Billing team,26.5,4
+10296,2025-06-02 17:50,Shipping,Urgent,Closed,Email,Tier 1,1.9,
+10297,2025-06-02 07:52,Shipping,Medium,Closed,Chat,Tier 1,8.3,
+10298,2025-06-02 11:14,Billing,High,Closed,Chat,Billing team,8.0,4
+10299,2025-06-02 13:36,Shipping,Medium,Closed,Chat,Tier 1,9.6,4
+10300,2025-06-02 10:48,Billing,Medium,Resolved,Chat,Billing team,35.3,4
+10301,2025-06-02 17:51,Feature request,Urgent,Resolved,Chat,Product,1.9,4
+10302,2025-06-02 08:51,Shipping,High,Resolved,Chat,Tier 1,7.5,
+10303,2025-06-02 18:53,Bug report,Urgent,Closed,Chat,Tier 2,0.8,4
+10304,2025-06-02 18:46,Refund,Low,Closed,Phone,Billing team,42.4,
+10305,2025-06-02 17:01,Bug report,Medium,Closed,Email,Tier 2,21.3,4
+10306,2025-06-02 08:01,Login and access,High,Closed,Email,Tier 1,11.0,
+10307,2025-06-02 11:26,Shipping,Medium,Closed,Email,Tier 1,22.4,
+10308,2025-06-02 15:27,Bug report,Urgent,Resolved,Chat,Tier 2,1.1,5
+10309,2025-06-02 10:44,Billing,Low,Closed,Chat,Billing team,47.6,4
+10310,2025-06-03 14:07,Feature request,High,Closed,Phone,Product,10.8,4
+10311,2025-06-03 17:21,Feature request,Medium,Resolved,Chat,Product,44.6,
+10312,2025-06-03 18:45,Billing,Medium,Resolved,Chat,Billing team,19.6,3
+10313,2025-06-03 10:17,Bug report,Urgent,Closed,Email,Tier 2,3.8,5
+10314,2025-06-03 19:35,Login and access,Medium,Resolved,Email,Tier 1,40.0,5
+10315,2025-06-03 10:57,Refund,High,Closed,Chat,Billing team,9.2,
+10316,2025-06-03 10:32,Shipping,High,Closed,Email,Tier 1,3.4,
+10317,2025-06-03 13:53,Billing,Medium,Closed,Email,Billing team,49.7,
+10318,2025-06-03 14:00,Billing,Low,Closed,Email,Billing team,12.8,
+10319,2025-06-03 20:05,Feature request,High,Resolved,Email,Product,7.1,5
+10320,2025-06-03 15:55,Login and access,Medium,Resolved,Chat,Tier 1,18.0,
+10321,2025-06-03 12:13,Billing,Low,Closed,Chat,Billing team,73.2,2
+10322,2025-06-03 10:32,Login and access,Medium,Closed,Chat,Tier 1,46.1,3
+10323,2025-06-03 10:45,Bug report,Medium,Resolved,Chat,Tier 2,49.3,5
+10324,2025-06-03 16:42,Refund,Medium,Resolved,Chat,Billing team,16.1,
+10325,2025-06-03 15:47,Bug report,High,Closed,Chat,Tier 2,24.0,4
+10326,2025-06-04 16:51,Shipping,Medium,Closed,Chat,Tier 1,2.3,4
+10327,2025-06-04 19:56,Billing,Low,Closed,Email,Billing team,58.7,
+10328,2025-06-04 19:48,Refund,Low,Resolved,Phone,Billing team,43.3,
+10329,2025-06-04 09:36,Refund,Medium,Resolved,Chat,Billing team,17.6,4
+10330,2025-06-04 20:08,Login and access,Low,Closed,Email,Tier 1,11.9,4
+10331,2025-06-04 07:24,Shipping,Low,Resolved,Email,Tier 1,4.1,
+10332,2025-06-04 12:43,Bug report,Urgent,Resolved,Chat,Tier 2,2.6,5
+10333,2025-06-04 10:42,Refund,Medium,Closed,Email,Billing team,46.7,3
+10334,2025-06-04 15:09,Shipping,High,Closed,Email,Tier 1,1.9,3
+10335,2025-06-04 09:48,Shipping,Medium,Closed,Chat,Tier 1,23.9,3
+10336,2025-06-04 13:46,Bug report,Urgent,Closed,Email,Tier 2,9.9,4
+10337,2025-06-05 18:13,Login and access,High,Closed,Chat,Tier 1,3.1,
+10338,2025-06-05 10:35,Bug report,Low,Resolved,Email,Tier 2,39.7,2
+10339,2025-06-05 19:43,Shipping,Low,Closed,Chat,Tier 1,29.0,
+10340,2025-06-05 15:12,Billing,High,In progress,Email,Billing team,,
+10341,2025-06-05 17:58,Feature request,Low,Closed,Email,Product,19.5,5
+10342,2025-06-05 19:17,Bug report,Medium,Closed,Email,Tier 2,41.1,4
+10343,2025-06-06 20:53,Bug report,Low,Closed,Email,Tier 2,17.8,3
+10344,2025-06-06 08:33,Refund,Low,Resolved,Phone,Billing team,61.0,4
+10345,2025-06-06 12:11,Refund,Medium,Resolved,Chat,Billing team,16.9,
+10346,2025-06-06 13:50,Billing,Urgent,Closed,Chat,Billing team,2.0,
+10347,2025-06-06 18:25,Shipping,High,Closed,Phone,Tier 1,5.6,
+10348,2025-06-06 11:56,Refund,Medium,Closed,Email,Billing team,3.1,
+10349,2025-06-06 10:12,Feature request,High,Closed,Email,Product,7.0,
+10350,2025-06-06 10:36,Bug report,Medium,Resolved,Email,Tier 2,10.2,4
+10351,2025-06-06 18:24,Login and access,Low,Closed,Email,Tier 1,53.1,
+10352,2025-06-06 07:25,Shipping,Medium,Resolved,Phone,Tier 1,17.7,
+10353,2025-06-06 12:39,Refund,Low,Resolved,Chat,Billing team,12.4,
+10354,2025-06-06 16:54,Shipping,Low,Resolved,Phone,Tier 1,38.9,4
+10355,2025-06-07 17:22,Refund,Low,Closed,Phone,Billing team,19.9,
+10356,2025-06-07 14:33,Login and access,Low,Closed,Email,Tier 1,106.9,
+10357,2025-06-07 11:27,Billing,High,Closed,Phone,Billing team,7.5,
+10358,2025-06-07 08:26,Login and access,High,Closed,Email,Tier 1,5.9,
+10359,2025-06-08 12:00,Login and access,High,Closed,Chat,Tier 1,8.9,4
+10360,2025-06-08 13:18,Billing,Urgent,Resolved,Phone,Billing team,3.1,4
+10361,2025-06-08 11:06,Bug report,Low,Closed,Email,Tier 2,70.7,2
+10362,2025-06-08 08:52,Shipping,Medium,Closed,Chat,Tier 1,6.9,
+10363,2025-06-08 14:51,Login and access,Medium,Closed,Email,Tier 1,7.1,
+10364,2025-06-08 08:58,Feature request,Medium,Resolved,Chat,Product,14.8,
+10365,2025-06-08 11:08,Shipping,Urgent,Closed,Chat,Tier 1,7.3,5
+10366,2025-06-08 16:14,Login and access,Medium,Closed,Chat,Tier 1,43.9,
+10367,2025-06-09 19:49,Billing,High,Resolved,Phone,Billing team,15.5,4
+10368,2025-06-09 19:21,Refund,High,Resolved,Chat,Billing team,15.3,3
+10369,2025-06-09 18:21,Feature request,High,Closed,Chat,Product,4.2,
+10370,2025-06-09 13:11,Shipping,High,Closed,Phone,Tier 1,10.3,4
+10371,2025-06-09 14:28,Login and access,Medium,Resolved,Chat,Tier 1,20.4,
+10372,2025-06-09 09:46,Feature request,Urgent,Closed,Email,Product,10.5,5
+10373,2025-06-09 14:40,Bug report,Low,Resolved,Email,Tier 2,59.2,3
+10374,2025-06-09 18:55,Feature request,Medium,Closed,Email,Product,24.1,
+10375,2025-06-09 19:39,Billing,Medium,Closed,Chat,Billing team,17.0,
+10376,2025-06-09 08:36,Bug report,Low,Closed,Email,Tier 2,72.5,3
+10377,2025-06-09 08:04,Bug report,High,Resolved,Chat,Tier 2,2.9,
+10378,2025-06-09 12:37,Bug report,Low,Resolved,Chat,Tier 2,35.8,
+10379,2025-06-09 17:47,Refund,Urgent,Resolved,Email,Billing team,4.8,
+10380,2025-06-09 19:29,Feature request,Low,Closed,Chat,Product,79.4,
+10381,2025-06-09 13:32,Shipping,High,Closed,Email,Tier 1,4.8,4
+10382,2025-06-09 17:13,Login and access,Medium,Closed,Chat,Tier 1,25.1,
+10383,2025-06-09 20:13,Bug report,Medium,Closed,Email,Tier 2,29.8,5
+10384,2025-06-10 14:59,Login and access,High,Resolved,Phone,Tier 1,4.2,
+10385,2025-06-10 16:57,Login and access,Medium,Closed,Phone,Tier 1,25.1,
+10386,2025-06-10 09:12,Login and access,Medium,Closed,Email,Tier 1,32.8,
+10387,2025-06-10 17:07,Shipping,Low,Closed,Chat,Tier 1,89.9,4
+10388,2025-06-10 08:13,Refund,Medium,Closed,Email,Billing team,22.8,5
+10389,2025-06-10 16:00,Login and access,Medium,Closed,Chat,Tier 1,6.7,4
+10390,2025-06-10 08:23,Feature request,Medium,Resolved,Chat,Product,10.5,
+10391,2025-06-10 07:33,Shipping,Urgent,Resolved,Email,Tier 1,2.9,
+10392,2025-06-11 10:43,Billing,Low,Resolved,Email,Billing team,29.1,4
+10393,2025-06-11 10:37,Refund,Medium,Closed,Email,Billing team,6.9,4
+10394,2025-06-11 08:06,Bug report,Low,Closed,Email,Tier 2,10.2,
+10395,2025-06-11 13:09,Login and access,Medium,Closed,Chat,Tier 1,5.9,5
+10396,2025-06-11 16:58,Feature request,Medium,Closed,Email,Product,12.0,4
+10397,2025-06-11 13:56,Bug report,High,In progress,Chat,Tier 2,,
+10398,2025-06-11 16:41,Billing,Low,Resolved,Chat,Billing team,23.2,3
+10399,2025-06-11 17:02,Bug report,High,Closed,Email,Tier 2,30.9,3
+10400,2025-06-11 16:05,Login and access,High,Closed,Email,Tier 1,1.8,
+10401,2025-06-12 10:21,Refund,Low,Resolved,Email,Billing team,50.4,
+10402,2025-06-12 08:27,Login and access,Low,Resolved,Email,Tier 1,6.5,
+10403,2025-06-12 18:51,Shipping,Medium,Closed,Email,Tier 1,5.8,3
+10404,2025-06-12 20:43,Shipping,Low,Closed,Phone,Tier 1,20.4,
+10405,2025-06-12 20:05,Feature request,Low,Closed,Email,Product,68.1,4
+10406,2025-06-12 13:28,Billing,High,Closed,Email,Billing team,9.6,
+10407,2025-06-12 09:42,Shipping,Low,Resolved,Email,Tier 1,53.8,3
+10408,2025-06-12 09:24,Billing,Medium,Resolved,Email,Billing team,59.9,
+10409,2025-06-12 09:32,Shipping,Low,Resolved,Chat,Tier 1,18.4,
+10410,2025-06-12 13:32,Bug report,Medium,Closed,Chat,Tier 2,33.4,4
+10411,2025-06-12 13:13,Shipping,Medium,Closed,Email,Tier 1,7.3,4
+10412,2025-06-12 08:01,Bug report,Low,Resolved,Email,Tier 2,107.5,4
+10413,2025-06-12 15:51,Login and access,Medium,Resolved,Chat,Tier 1,33.9,2
+10414,2025-06-13 20:49,Login and access,Low,Resolved,Email,Tier 1,49.9,3
+10415,2025-06-13 16:28,Feature request,High,Closed,Phone,Product,20.3,5
+10416,2025-06-13 17:47,Shipping,Low,Resolved,Email,Tier 1,33.1,
+10417,2025-06-13 12:46,Billing,Low,Closed,Chat,Billing team,70.2,3
+10418,2025-06-13 15:15,Feature request,Low,Closed,Phone,Product,70.0,5
+10419,2025-06-13 11:38,Refund,Medium,Closed,Phone,Billing team,7.5,
+10420,2025-06-13 11:59,Login and access,Low,Closed,Phone,Tier 1,3.6,5
+10421,2025-06-13 20:30,Login and access,High,Resolved,Email,Tier 1,6.8,
+10422,2025-06-14 10:17,Refund,High,Closed,Phone,Billing team,2.3,4
+10423,2025-06-14 13:12,Bug report,Medium,Closed,Email,Tier 2,26.6,4
+10424,2025-06-14 07:57,Login and access,Urgent,Resolved,Chat,Tier 1,6.1,
+10425,2025-06-14 20:39,Billing,Low,Resolved,Email,Billing team,73.2,
+10426,2025-06-14 15:21,Feature request,High,In progress,Email,Product,,
+10427,2025-06-14 07:25,Billing,Medium,Resolved,Email,Billing team,14.6,
+10428,2025-06-14 19:20,Bug report,Low,Closed,Chat,Tier 2,22.2,
+10429,2025-06-14 17:26,Login and access,High,Closed,Email,Tier 1,12.8,5
+10430,2025-06-15 11:08,Billing,Low,Resolved,Email,Billing team,27.2,
+10431,2025-06-15 14:49,Login and access,High,Resolved,Phone,Tier 1,4.8,
+10432,2025-06-15 18:22,Feature request,Medium,Closed,Email,Product,24.0,
+10433,2025-06-15 17:54,Login and access,Medium,Resolved,Phone,Tier 1,24.1,4
+10434,2025-06-15 17:38,Bug report,Low,Closed,Email,Tier 2,9.8,
+10435,2025-06-15 08:03,Login and access,Medium,Resolved,Email,Tier 1,10.4,5
+10436,2025-06-16 16:18,Bug report,Medium,Resolved,Chat,Tier 2,34.6,4
+10437,2025-06-16 08:21,Bug report,Low,Resolved,Chat,Tier 2,65.6,3
+10438,2025-06-16 14:48,Feature request,Low,Resolved,Chat,Product,95.3,
+10439,2025-06-16 16:40,Billing,Medium,Closed,Email,Billing team,24.4,5
+10440,2025-06-16 08:29,Billing,High,Closed,Email,Billing team,31.2,4
+10441,2025-06-16 20:47,Login and access,Medium,Closed,Phone,Tier 1,21.8,3
+10442,2025-06-16 16:04,Login and access,Medium,Resolved,Phone,Tier 1,39.5,
+10443,2025-06-16 08:36,Billing,Low,Closed,Email,Billing team,18.0,4
+10444,2025-06-16 10:58,Bug report,Low,Closed,Chat,Tier 2,92.8,
+10445,2025-06-16 16:29,Shipping,Low,Closed,Email,Tier 1,4.5,3
+10446,2025-06-16 17:47,Refund,High,Resolved,Chat,Billing team,9.4,
+10447,2025-06-16 14:16,Shipping,High,Closed,Email,Tier 1,12.4,4
+10448,2025-06-17 08:32,Bug report,High,Resolved,Phone,Tier 2,19.0,
+10449,2025-06-17 10:46,Billing,High,Resolved,Email,Billing team,6.1,5
+10450,2025-06-17 13:03,Login and access,High,Closed,Chat,Tier 1,5.3,
+10451,2025-06-17 17:27,Bug report,Medium,Closed,Chat,Tier 2,27.2,
+10452,2025-06-17 19:44,Login and access,Low,Closed,Chat,Tier 1,20.6,
+10453,2025-06-17 18:24,Feature request,Medium,Closed,Email,Product,15.6,4
+10454,2025-06-17 14:09,Billing,Low,Resolved,Chat,Billing team,1.0,5
+10455,2025-06-17 09:18,Refund,Urgent,Resolved,Phone,Billing team,1.9,
+10456,2025-06-17 11:29,Feature request,Low,Resolved,Email,Product,35.9,4
+10457,2025-06-17 15:18,Billing,Medium,Closed,Email,Billing team,24.5,
+10458,2025-06-17 14:06,Billing,High,Resolved,Chat,Billing team,10.8,
+10459,2025-06-17 13:21,Billing,Medium,Closed,Chat,Billing team,15.5,
+10460,2025-06-18 17:24,Bug report,High,Closed,Email,Tier 2,14.9,
+10461,2025-06-18 18:02,Login and access,High,Resolved,Email,Tier 1,16.6,5
+10462,2025-06-18 20:39,Shipping,Medium,Closed,Email,Tier 1,27.3,
+10463,2025-06-18 07:48,Shipping,High,Resolved,Email,Tier 1,26.6,4
+10464,2025-06-18 13:45,Refund,High,Resolved,Email,Billing team,7.5,4
+10465,2025-06-18 13:03,Login and access,Medium,Closed,Chat,Tier 1,53.2,
+10466,2025-06-18 17:59,Billing,Low,Closed,Chat,Billing team,34.1,3
+10467,2025-06-18 08:18,Billing,Urgent,Closed,Chat,Billing team,1.6,3
+10468,2025-06-18 09:56,Feature request,Low,Closed,Phone,Product,43.8,
+10469,2025-06-19 18:07,Refund,Medium,Closed,Chat,Billing team,12.6,4
+10470,2025-06-19 19:28,Bug report,Low,Closed,Chat,Tier 2,94.9,4
+10471,2025-06-19 08:30,Refund,High,Closed,Phone,Billing team,10.6,
+10472,2025-06-19 09:25,Refund,Medium,Closed,Phone,Billing team,14.2,5
+10473,2025-06-19 10:25,Bug report,High,Closed,Phone,Tier 2,10.2,
+10474,2025-06-19 18:28,Refund,High,Resolved,Chat,Billing team,16.7,3
+10475,2025-06-19 17:30,Bug report,Low,Closed,Email,Tier 2,17.0,
+10476,2025-06-19 17:11,Login and access,Medium,Resolved,Chat,Tier 1,4.9,5
+10477,2025-06-19 12:34,Login and access,Medium,Closed,Phone,Tier 1,7.0,
+10478,2025-06-19 19:46,Feature request,High,Resolved,Email,Product,0.7,4
+10479,2025-06-19 10:48,Login and access,Low,Closed,Email,Tier 1,19.8,3
+10480,2025-06-19 13:37,Login and access,Medium,Closed,Email,Tier 1,33.9,
+10481,2025-06-20 19:12,Login and access,Medium,Closed,Email,Tier 1,20.4,5
+10482,2025-06-20 20:44,Shipping,Medium,Closed,Email,Tier 1,26.0,5
+10483,2025-06-20 17:09,Billing,Medium,Resolved,Chat,Billing team,18.9,5
+10484,2025-06-20 11:05,Login and access,Low,Closed,Email,Tier 1,16.2,
+10485,2025-06-20 16:38,Billing,Urgent,Closed,Chat,Billing team,1.7,
+10486,2025-06-20 14:08,Refund,Medium,Resolved,Chat,Billing team,25.7,3
+10487,2025-06-21 20:22,Refund,Low,Resolved,Phone,Billing team,21.6,4
+10488,2025-06-21 08:41,Feature request,Medium,Resolved,Chat,Product,32.6,4
+10489,2025-06-21 14:45,Login and access,High,Closed,Email,Tier 1,12.2,3
+10490,2025-06-21 17:29,Shipping,Urgent,Closed,Chat,Tier 1,2.9,4
+10491,2025-06-21 07:14,Shipping,Medium,Resolved,Chat,Tier 1,30.2,
+10492,2025-06-22 14:50,Refund,Low,Resolved,Chat,Billing team,60.1,
+10493,2025-06-22 09:14,Billing,Low,Closed,Email,Billing team,17.7,2
+10494,2025-06-22 16:51,Billing,Medium,Closed,Chat,Billing team,4.2,
+10495,2025-06-22 08:10,Feature request,Low,Closed,Email,Product,11.0,
+10496,2025-06-22 07:46,Refund,Low,Closed,Email,Billing team,13.7,
+10497,2025-06-23 18:35,Refund,Urgent,Closed,Chat,Billing team,2.7,4
+10498,2025-06-23 19:58,Shipping,Urgent,Closed,Phone,Tier 1,1.5,4
+10499,2025-06-23 12:20,Refund,Low,Resolved,Email,Billing team,67.0,4
+10500,2025-06-23 08:24,Bug report,Medium,Closed,Email,Tier 2,30.7,
+10501,2025-06-23 15:53,Bug report,Medium,Resolved,Chat,Tier 2,97.9,3
+10502,2025-06-24 11:12,Bug report,High,Closed,Email,Tier 2,26.7,
+10503,2025-06-24 09:58,Bug report,Low,Resolved,Phone,Tier 2,43.4,
+10504,2025-06-24 20:26,Refund,Urgent,Closed,Email,Billing team,1.3,
+10505,2025-06-24 19:16,Bug report,Medium,Closed,Phone,Tier 2,25.8,3
+10506,2025-06-24 15:48,Login and access,High,Closed,Phone,Tier 1,15.4,3
+10507,2025-06-24 07:23,Login and access,Medium,Closed,Chat,Tier 1,54.9,
+10508,2025-06-24 08:10,Shipping,Medium,Resolved,Email,Tier 1,18.2,5
+10509,2025-06-25 13:04,Shipping,Medium,Closed,Phone,Tier 1,23.5,
+10510,2025-06-25 08:05,Bug report,Medium,Closed,Chat,Tier 2,9.3,4
+10511,2025-06-25 15:22,Bug report,Medium,Closed,Email,Tier 2,55.4,
+10512,2025-06-25 13:53,Login and access,High,Closed,Email,Tier 1,8.6,
+10513,2025-06-25 13:47,Bug report,Urgent,Closed,Chat,Tier 2,1.1,3
+10514,2025-06-25 16:14,Feature request,Medium,Closed,Chat,Product,22.2,4
+10515,2025-06-25 08:58,Billing,Medium,Resolved,Email,Billing team,14.6,
+10516,2025-06-26 08:48,Bug report,Low,Closed,Chat,Tier 2,46.6,
+10517,2025-06-26 12:42,Shipping,Medium,Closed,Chat,Tier 1,30.5,
+10518,2025-06-26 12:56,Billing,Low,Closed,Phone,Billing team,40.0,4
+10519,2025-06-26 13:21,Feature request,High,Closed,Email,Product,1.5,5
+10520,2025-06-26 07:51,Refund,Medium,Closed,Chat,Billing team,34.0,
+10521,2025-06-26 18:51,Bug report,Low,Resolved,Chat,Tier 2,49.8,3
+10522,2025-06-26 18:16,Bug report,Medium,Closed,Chat,Tier 2,39.0,
+10523,2025-06-26 17:56,Bug report,Low,Closed,Chat,Tier 2,47.8,
+10524,2025-06-26 15:53,Login and access,Medium,Resolved,Email,Tier 1,20.4,4
+10525,2025-06-26 16:31,Bug report,High,Closed,Email,Tier 2,6.6,5
+10526,2025-06-26 07:53,Refund,Low,Closed,Chat,Billing team,35.2,2
+10527,2025-06-27 10:46,Login and access,Medium,Resolved,Email,Tier 1,36.5,
+10528,2025-06-27 12:44,Shipping,Medium,Closed,Email,Tier 1,38.4,
+10529,2025-06-27 19:25,Bug report,Low,Closed,Phone,Tier 2,65.9,
+10530,2025-06-27 13:20,Billing,Medium,Resolved,Email,Billing team,1.4,
+10531,2025-06-27 16:56,Feature request,High,Closed,Phone,Product,11.8,5
+10532,2025-06-27 15:55,Billing,Medium,Closed,Email,Billing team,34.1,
+10533,2025-06-27 14:23,Bug report,High,Resolved,Chat,Tier 2,20.5,
+10534,2025-06-27 13:27,Shipping,Low,Resolved,Chat,Tier 1,37.1,
+10535,2025-06-27 20:32,Login and access,High,Resolved,Email,Tier 1,7.0,
+10536,2025-06-27 17:41,Billing,High,Resolved,Email,Billing team,9.7,
+10537,2025-06-27 13:20,Billing,Medium,Closed,Email,Billing team,9.7,
+10538,2025-06-27 15:48,Billing,Medium,Closed,Chat,Billing team,20.9,4
+10539,2025-06-27 16:37,Bug report,Urgent,Closed,Chat,Tier 2,12.3,3
+10540,2025-06-27 13:46,Billing,Low,Resolved,Email,Billing team,56.4,
+10541,2025-06-28 20:39,Login and access,High,Closed,Chat,Tier 1,11.3,
+10542,2025-06-29 19:08,Feature request,Medium,Resolved,Email,Product,29.1,3
+10543,2025-06-29 14:17,Billing,Medium,Closed,Email,Billing team,12.1,5
+10544,2025-06-29 11:08,Feature request,High,Resolved,Chat,Product,13.3,
+10545,2025-06-29 20:14,Shipping,High,Resolved,Email,Tier 1,20.5,5
+10546,2025-06-29 16:07,Bug report,Medium,Closed,Chat,Tier 2,49.8,
+10547,2025-06-30 15:10,Shipping,Low,Closed,Email,Tier 1,31.4,
+10548,2025-06-30 16:18,Billing,Low,Closed,Email,Billing team,15.1,
+10549,2025-06-30 20:25,Bug report,Medium,Closed,Email,Tier 2,49.4,4
+10550,2025-06-30 20:57,Login and access,Medium,Resolved,Email,Tier 1,8.9,4
+10551,2025-06-30 10:45,Login and access,Medium,Resolved,Email,Tier 1,35.7,
+10552,2025-06-30 08:56,Feature request,Low,Closed,Chat,Product,87.6,4
+10553,2025-06-30 10:28,Feature request,Low,Resolved,Chat,Product,63.5,3
+10554,2025-06-30 10:17,Refund,Low,Closed,Email,Billing team,24.1,
+10555,2025-06-30 09:50,Shipping,Low,Closed,Email,Tier 1,29.3,
+10556,2025-06-30 19:28,Bug report,High,Closed,Chat,Tier 2,10.1,
+10557,2025-06-30 20:21,Refund,Low,Closed,Email,Billing team,28.8,
+10558,2025-07-01 17:40,Refund,Low,Resolved,Phone,Billing team,3.9,3
+10559,2025-07-01 12:49,Billing,Low,Resolved,Phone,Billing team,13.0,
+10560,2025-07-01 08:51,Refund,Low,Closed,Email,Billing team,32.9,5
+10561,2025-07-01 10:59,Billing,High,Closed,Chat,Billing team,6.5,
+10562,2025-07-01 07:21,Billing,Low,Closed,Phone,Billing team,32.0,4
+10563,2025-07-01 17:28,Shipping,Medium,Closed,Email,Tier 1,27.6,
+10564,2025-07-01 20:53,Refund,Medium,Closed,Email,Billing team,8.9,5
+10565,2025-07-01 20:16,Refund,High,Closed,Chat,Billing team,7.5,5
+10566,2025-07-01 19:49,Billing,Low,Resolved,Chat,Billing team,81.5,2
+10567,2025-07-01 18:58,Feature request,Low,Closed,Chat,Product,33.1,
+10568,2025-07-01 14:06,Login and access,Medium,Closed,Email,Tier 1,22.2,5
+10569,2025-07-01 18:04,Login and access,Medium,Resolved,Email,Tier 1,23.0,4
+10570,2025-07-02 07:00,Bug report,High,Resolved,Chat,Tier 2,25.8,
+10571,2025-07-02 07:08,Login and access,Low,Closed,Chat,Tier 1,51.2,4
+10572,2025-07-02 08:42,Shipping,High,Resolved,Email,Tier 1,10.2,5
+10573,2025-07-02 07:57,Bug report,Urgent,Closed,Email,Tier 2,4.2,4
+10574,2025-07-02 13:50,Billing,Low,Closed,Email,Billing team,29.1,
+10575,2025-07-02 12:09,Feature request,Low,Closed,Email,Product,74.1,2
+10576,2025-07-02 10:59,Feature request,Low,Closed,Chat,Product,90.3,
+10577,2025-07-03 13:57,Bug report,High,Resolved,Chat,Tier 2,28.8,
+10578,2025-07-03 10:47,Shipping,Low,Closed,Chat,Tier 1,25.7,
+10579,2025-07-03 14:03,Refund,High,Closed,Email,Billing team,7.0,
+10580,2025-07-03 15:55,Bug report,High,Resolved,Email,Tier 2,32.0,3
+10581,2025-07-03 18:41,Bug report,Medium,Closed,Email,Tier 2,67.8,
+10582,2025-07-03 16:11,Refund,High,Resolved,Chat,Billing team,23.3,
+10583,2025-07-03 13:30,Feature request,High,Closed,Chat,Product,4.7,
+10584,2025-07-03 20:28,Billing,High,Closed,Email,Billing team,5.0,5
+10585,2025-07-03 11:53,Shipping,Medium,Closed,Email,Tier 1,29.7,4
+10586,2025-07-03 13:15,Bug report,Low,Closed,Email,Tier 2,17.9,
+10587,2025-07-03 15:21,Shipping,Urgent,Closed,Email,Tier 1,1.9,4
+10588,2025-07-03 12:06,Feature request,Urgent,Resolved,Phone,Product,0.9,
+10589,2025-07-04 08:19,Refund,Medium,Resolved,Phone,Billing team,9.7,5
+10590,2025-07-04 20:40,Bug report,Low,Closed,Chat,Tier 2,91.5,4
+10591,2025-07-04 20:38,Shipping,Low,Closed,Chat,Tier 1,57.0,
+10592,2025-07-04 14:35,Refund,Medium,Closed,Email,Billing team,24.2,4
+10593,2025-07-04 18:59,Login and access,Medium,Resolved,Chat,Tier 1,12.1,4
+10594,2025-07-04 10:10,Shipping,Medium,Closed,Email,Tier 1,10.2,5
+10595,2025-07-04 20:53,Feature request,Medium,Closed,Chat,Product,43.4,3
+10596,2025-07-04 19:05,Feature request,Low,Resolved,Email,Product,26.9,
+10597,2025-07-04 09:09,Shipping,Low,Closed,Chat,Tier 1,17.7,
+10598,2025-07-05 15:34,Billing,Urgent,Closed,Email,Billing team,3.3,4
+10599,2025-07-05 10:52,Login and access,Low,Resolved,Chat,Tier 1,36.9,
+10600,2025-07-05 07:32,Login and access,Low,Resolved,Email,Tier 1,35.3,3
+10601,2025-07-05 10:12,Shipping,Low,Resolved,Chat,Tier 1,93.7,
+10602,2025-07-06 10:11,Refund,Medium,Resolved,Email,Billing team,23.8,5
+10603,2025-07-06 10:47,Shipping,High,Closed,Email,Tier 1,4.7,
+10604,2025-07-06 19:57,Login and access,Low,Closed,Chat,Tier 1,6.1,3
+10605,2025-07-06 16:11,Refund,Low,Closed,Chat,Billing team,28.4,3
+10606,2025-07-06 17:46,Shipping,Medium,Resolved,Chat,Tier 1,5.0,5
+10607,2025-07-06 10:02,Feature request,High,Closed,Chat,Product,10.9,3
+10608,2025-07-06 12:54,Bug report,Low,Resolved,Email,Tier 2,8.3,4
+10609,2025-07-06 17:27,Refund,Medium,Closed,Email,Billing team,25.1,4
+10610,2025-07-07 12:06,Billing,Medium,Resolved,Chat,Billing team,36.3,4
+10611,2025-07-07 12:49,Billing,Medium,Resolved,Email,Billing team,13.4,
+10612,2025-07-07 15:34,Bug report,Medium,Closed,Chat,Tier 2,43.5,4
+10613,2025-07-07 12:20,Feature request,Medium,Closed,Chat,Product,11.9,5
+10614,2025-07-07 16:26,Feature request,Medium,Resolved,Email,Product,9.0,
+10615,2025-07-07 15:57,Login and access,Low,Closed,Email,Tier 1,27.6,4
+10616,2025-07-07 08:30,Bug report,Low,Resolved,Email,Tier 2,99.8,4
+10617,2025-07-07 16:28,Login and access,Medium,Closed,Email,Tier 1,23.2,
+10618,2025-07-07 11:03,Refund,High,Closed,Email,Billing team,10.9,4
+10619,2025-07-07 16:07,Billing,Medium,Resolved,Chat,Billing team,21.9,
+10620,2025-07-07 13:48,Billing,High,In progress,Chat,Billing team,,
+10621,2025-07-08 10:42,Login and access,Medium,Closed,Chat,Tier 1,6.3,4
+10622,2025-07-08 17:22,Bug report,Low,Resolved,Email,Tier 2,93.0,3
+10623,2025-07-08 09:06,Refund,Medium,Closed,Email,Billing team,17.7,
+10624,2025-07-08 08:49,Shipping,Medium,Resolved,Email,Tier 1,33.5,
+10625,2025-07-08 11:41,Feature request,Medium,Resolved,Email,Product,30.3,
+10626,2025-07-08 13:29,Shipping,Medium,Closed,Chat,Tier 1,28.6,
+10627,2025-07-09 19:44,Bug report,Low,Closed,Email,Tier 2,79.7,
+10628,2025-07-09 12:30,Shipping,Medium,Closed,Email,Tier 1,24.5,
+10629,2025-07-09 07:34,Shipping,Medium,Resolved,Email,Tier 1,38.8,
+10630,2025-07-09 08:05,Login and access,Medium,Closed,Email,Tier 1,38.2,3
+10631,2025-07-09 19:43,Refund,High,Resolved,Chat,Billing team,6.7,
+10632,2025-07-09 13:20,Billing,Low,Closed,Phone,Billing team,20.7,
+10633,2025-07-09 07:50,Login and access,Low,Closed,Email,Tier 1,34.1,
+10634,2025-07-09 15:58,Billing,Medium,Closed,Email,Billing team,17.2,5
+10635,2025-07-09 08:36,Refund,Medium,Closed,Phone,Billing team,9.8,3
+10636,2025-07-09 12:44,Login and access,Low,Resolved,Email,Tier 1,35.5,5
+10637,2025-07-09 20:57,Shipping,High,Closed,Email,Tier 1,4.9,4
+10638,2025-07-09 12:17,Billing,Medium,Resolved,Email,Billing team,14.2,2
+10639,2025-07-09 08:02,Billing,Medium,Closed,Chat,Billing team,81.6,3
+10640,2025-07-10 11:39,Login and access,Medium,Resolved,Chat,Tier 1,3.5,
+10641,2025-07-10 13:39,Billing,High,Closed,Email,Billing team,30.2,4
+10642,2025-07-10 15:07,Billing,Medium,Closed,Email,Billing team,7.9,
+10643,2025-07-10 09:22,Login and access,Medium,Resolved,Chat,Tier 1,49.6,5
+10644,2025-07-10 11:35,Login and access,Medium,Closed,Chat,Tier 1,3.4,5
+10645,2025-07-10 11:28,Billing,High,Closed,Phone,Billing team,2.5,4
+10646,2025-07-10 07:59,Bug report,High,Resolved,Chat,Tier 2,15.7,4
+10647,2025-07-10 13:08,Feature request,High,Closed,Email,Product,15.2,
+10648,2025-07-11 15:01,Bug report,High,Closed,Phone,Tier 2,17.1,5
+10649,2025-07-11 20:56,Refund,Medium,Resolved,Email,Billing team,14.4,4
+10650,2025-07-11 15:16,Billing,Low,Closed,Chat,Billing team,3.9,
+10651,2025-07-11 14:50,Billing,High,Closed,Chat,Billing team,8.3,5
+10652,2025-07-11 19:35,Bug report,Low,Closed,Email,Tier 2,76.0,4
+10653,2025-07-11 13:08,Refund,High,Closed,Email,Billing team,13.8,
+10654,2025-07-11 10:37,Login and access,High,Resolved,Chat,Tier 1,24.3,5
+10655,2025-07-11 07:25,Login and access,Medium,Resolved,Email,Tier 1,36.3,4
+10656,2025-07-11 13:26,Bug report,Medium,In progress,Email,Tier 2,,
+10657,2025-07-12 09:44,Refund,Medium,Resolved,Chat,Billing team,31.0,4
+10658,2025-07-12 20:20,Feature request,Medium,Resolved,Chat,Product,9.5,3
+10659,2025-07-12 14:30,Login and access,High,Closed,Phone,Tier 1,2.0,5
+10660,2025-07-12 09:02,Login and access,Medium,Closed,Email,Tier 1,30.5,4
+10661,2025-07-12 17:21,Billing,High,Closed,Chat,Billing team,8.8,4
+10662,2025-07-13 13:52,Login and access,High,Closed,Email,Tier 1,26.5,5
+10663,2025-07-13 20:26,Billing,Low,Closed,Chat,Billing team,25.4,3
+10664,2025-07-13 17:00,Login and access,Low,Closed,Chat,Tier 1,44.7,
+10665,2025-07-13 11:08,Billing,High,Closed,Phone,Billing team,8.7,
+10666,2025-07-13 17:24,Refund,Medium,Closed,Email,Billing team,8.7,
+10667,2025-07-13 16:10,Login and access,Medium,Closed,Email,Tier 1,18.5,
+10668,2025-07-14 11:44,Billing,Low,Closed,Chat,Billing team,27.8,4
+10669,2025-07-14 10:18,Refund,Medium,Closed,Email,Billing team,26.6,
+10670,2025-07-14 08:46,Billing,Urgent,Resolved,Email,Billing team,0.6,
+10671,2025-07-14 14:42,Bug report,High,Closed,Email,Tier 2,33.4,
+10672,2025-07-14 19:06,Bug report,Medium,Resolved,Chat,Tier 2,33.3,
+10673,2025-07-14 07:15,Billing,High,Closed,Chat,Billing team,5.0,5
+10674,2025-07-14 20:13,Billing,High,Closed,Phone,Billing team,20.5,
+10675,2025-07-15 12:53,Shipping,Low,Closed,Email,Tier 1,17.1,2
+10676,2025-07-15 16:24,Billing,High,Resolved,Chat,Billing team,2.0,3
+10677,2025-07-15 09:00,Feature request,Urgent,Closed,Chat,Product,1.6,
+10678,2025-07-15 20:04,Billing,Medium,Resolved,Chat,Billing team,6.7,5
+10679,2025-07-15 07:22,Shipping,Medium,Closed,Email,Tier 1,9.1,4
+10680,2025-07-15 18:52,Login and access,Medium,Resolved,Email,Tier 1,13.9,
+10681,2025-07-15 18:02,Bug report,High,Closed,Email,Tier 2,3.8,5
+10682,2025-07-15 19:26,Shipping,Urgent,Closed,Email,Tier 1,5.2,
+10683,2025-07-15 20:08,Shipping,High,Resolved,Email,Tier 1,14.2,
+10684,2025-07-15 14:45,Shipping,Medium,Closed,Email,Tier 1,13.1,
+10685,2025-07-15 09:59,Login and access,Urgent,Closed,Chat,Tier 1,7.3,5
+10686,2025-07-15 12:35,Feature request,High,Closed,Chat,Product,12.7,
+10687,2025-07-16 12:02,Refund,Low,Resolved,Email,Billing team,76.6,5
+10688,2025-07-16 17:20,Bug report,Medium,Closed,Chat,Tier 2,28.3,
+10689,2025-07-16 16:38,Login and access,Low,Resolved,Email,Tier 1,49.7,
+10690,2025-07-16 13:01,Billing,Medium,Closed,Email,Billing team,14.8,
+10691,2025-07-16 20:33,Shipping,Medium,Closed,Email,Tier 1,7.7,5
+10692,2025-07-16 17:53,Shipping,High,Closed,Email,Tier 1,7.5,4
+10693,2025-07-16 19:42,Shipping,Low,Resolved,Chat,Tier 1,34.2,
+10694,2025-07-16 13:48,Refund,Low,Closed,Email,Billing team,26.0,
+10695,2025-07-16 11:44,Bug report,Low,Closed,Email,Tier 2,30.2,4
+10696,2025-07-16 09:16,Billing,Medium,Resolved,Chat,Billing team,7.5,4
+10697,2025-07-16 16:57,Feature request,Urgent,Resolved,Email,Product,1.2,4
+10698,2025-07-16 19:59,Billing,Medium,Resolved,Email,Billing team,15.1,3
+10699,2025-07-16 19:39,Bug report,Medium,Closed,Chat,Tier 2,35.4,4
+10700,2025-07-16 12:05,Shipping,Medium,Resolved,Email,Tier 1,11.7,
+10701,2025-07-17 15:00,Login and access,Low,Resolved,Chat,Tier 1,27.1,
+10702,2025-07-17 07:12,Login and access,Medium,Closed,Email,Tier 1,1.8,
+10703,2025-07-17 10:02,Billing,Medium,Closed,Chat,Billing team,9.8,
+10704,2025-07-17 17:28,Shipping,Low,Closed,Email,Tier 1,15.2,4
+10705,2025-07-17 14:48,Refund,Medium,Resolved,Phone,Billing team,24.7,5
+10706,2025-07-17 07:34,Refund,Medium,Resolved,Email,Billing team,20.0,
+10707,2025-07-17 18:04,Login and access,Urgent,Resolved,Email,Tier 1,0.4,4
+10708,2025-07-17 14:37,Bug report,High,Resolved,Chat,Tier 2,29.0,
+10709,2025-07-18 08:07,Refund,Medium,Resolved,Email,Billing team,7.7,
+10710,2025-07-18 14:09,Refund,High,Closed,Email,Billing team,21.2,4
+10711,2025-07-18 07:10,Login and access,High,Closed,Email,Tier 1,2.7,
+10712,2025-07-18 09:40,Bug report,Medium,Closed,Chat,Tier 2,14.6,5
+10713,2025-07-18 14:55,Feature request,Medium,Closed,Email,Product,4.1,
+10714,2025-07-18 10:17,Bug report,Medium,Closed,Phone,Tier 2,5.0,4
+10715,2025-07-18 16:51,Refund,High,Resolved,Email,Billing team,4.7,
+10716,2025-07-18 17:38,Bug report,High,Resolved,Phone,Tier 2,29.1,
+10717,2025-07-18 07:07,Billing,Low,Closed,Email,Billing team,47.4,
+10718,2025-07-18 17:52,Bug report,High,Closed,Chat,Tier 2,1.6,
+10719,2025-07-18 20:17,Refund,Medium,Resolved,Chat,Billing team,12.2,
+10720,2025-07-18 12:00,Login and access,Urgent,Resolved,Email,Tier 1,3.9,
+10721,2025-07-19 11:11,Feature request,Medium,Closed,Chat,Product,14.8,5
+10722,2025-07-19 13:07,Shipping,Medium,Closed,Phone,Tier 1,14.0,
+10723,2025-07-19 16:17,Refund,Low,Closed,Chat,Billing team,27.6,4
+10724,2025-07-20 19:59,Feature request,High,Closed,Chat,Product,2.8,4
+10725,2025-07-20 18:19,Login and access,Low,Closed,Email,Tier 1,13.3,5
+10726,2025-07-21 11:24,Login and access,High,Closed,Chat,Tier 1,6.2,5
+10727,2025-07-21 09:39,Login and access,High,Closed,Chat,Tier 1,9.7,4
+10728,2025-07-21 12:53,Billing,Low,Closed,Chat,Billing team,43.9,4
+10729,2025-07-21 13:54,Billing,Low,Resolved,Email,Billing team,4.4,
+10730,2025-07-21 18:54,Shipping,Medium,Closed,Chat,Tier 1,4.2,4
+10731,2025-07-21 14:05,Refund,Medium,Closed,Chat,Billing team,1.4,
+10732,2025-07-21 07:35,Billing,Medium,Closed,Email,Billing team,24.5,
+10733,2025-07-21 15:18,Login and access,Low,Closed,Email,Tier 1,29.8,
+10734,2025-07-21 18:56,Refund,Medium,Closed,Chat,Billing team,17.2,4
+10735,2025-07-21 14:59,Refund,Medium,Closed,Email,Billing team,12.0,5
+10736,2025-07-21 09:52,Shipping,High,Resolved,Email,Tier 1,6.5,4
+10737,2025-07-22 15:45,Refund,High,Closed,Chat,Billing team,8.3,
+10738,2025-07-22 18:22,Refund,Low,Resolved,Phone,Billing team,25.4,4
+10739,2025-07-22 17:38,Login and access,Medium,Closed,Chat,Tier 1,24.7,
+10740,2025-07-22 13:12,Billing,Low,Closed,Phone,Billing team,57.0,
+10741,2025-07-22 16:21,Billing,Medium,Resolved,Email,Billing team,13.2,5
+10742,2025-07-22 19:01,Refund,Low,Resolved,Email,Billing team,23.6,
+10743,2025-07-22 10:09,Login and access,Low,Closed,Email,Tier 1,67.5,
+10744,2025-07-22 18:02,Feature request,Medium,Resolved,Email,Product,7.9,
+10745,2025-07-22 18:40,Shipping,Medium,Closed,Chat,Tier 1,12.5,
+10746,2025-07-22 13:03,Feature request,Low,Closed,Email,Product,23.0,4
+10747,2025-07-22 14:57,Refund,Low,Closed,Phone,Billing team,14.3,
+10748,2025-07-23 17:36,Feature request,Medium,Closed,Chat,Product,25.3,2
+10749,2025-07-23 07:32,Login and access,Urgent,Resolved,Chat,Tier 1,6.4,4
+10750,2025-07-23 18:01,Billing,Medium,Resolved,Phone,Billing team,2.7,
+10751,2025-07-23 17:33,Refund,Medium,Resolved,Chat,Billing team,14.0,3
+10752,2025-07-23 09:11,Login and access,Low,Closed,Chat,Tier 1,62.0,
+10753,2025-07-23 17:53,Bug report,Low,Resolved,Chat,Tier 2,18.6,
+10754,2025-07-23 09:51,Bug report,Urgent,Resolved,Chat,Tier 2,6.6,5
+10755,2025-07-23 19:10,Billing,High,Resolved,Email,Billing team,0.8,5
+10756,2025-07-23 07:41,Bug report,Low,Closed,Email,Tier 2,29.3,
+10757,2025-07-23 11:36,Feature request,Low,Closed,Phone,Product,89.1,4
+10758,2025-07-23 19:38,Feature request,Medium,Closed,Chat,Product,16.1,
+10759,2025-07-23 19:09,Shipping,High,Closed,Chat,Tier 1,22.5,5
+10760,2025-07-24 09:33,Shipping,Low,Resolved,Email,Tier 1,91.3,
+10761,2025-07-24 16:46,Refund,Medium,Closed,Email,Billing team,21.2,
+10762,2025-07-24 15:59,Feature request,Urgent,Closed,Email,Product,0.2,
+10763,2025-07-24 17:55,Feature request,Urgent,Resolved,Chat,Product,0.8,5
+10764,2025-07-24 11:50,Bug report,Urgent,Closed,Email,Tier 2,8.0,4
+10765,2025-07-24 07:19,Billing,Medium,Closed,Email,Billing team,9.7,4
+10766,2025-07-24 16:33,Feature request,Medium,Closed,Email,Product,9.8,
+10767,2025-07-24 20:33,Bug report,Medium,Resolved,Email,Tier 2,63.2,4
+10768,2025-07-25 12:30,Refund,Low,Closed,Email,Billing team,32.2,
+10769,2025-07-25 19:56,Bug report,Low,Closed,Email,Tier 2,46.9,
+10770,2025-07-25 07:31,Bug report,Medium,Resolved,Chat,Tier 2,16.3,
+10771,2025-07-25 16:11,Billing,Urgent,Closed,Phone,Billing team,2.8,4
+10772,2025-07-25 17:21,Refund,Medium,Resolved,Chat,Billing team,11.4,
+10773,2025-07-25 14:26,Login and access,Medium,Resolved,Email,Tier 1,73.3,2
+10774,2025-07-25 18:05,Refund,Medium,Resolved,Email,Billing team,7.1,
+10775,2025-07-25 15:59,Bug report,Medium,Closed,Phone,Tier 2,19.0,
+10776,2025-07-25 16:26,Login and access,Urgent,Closed,Chat,Tier 1,0.4,5
+10777,2025-07-25 16:37,Shipping,Urgent,Resolved,Chat,Tier 1,2.1,4
+10778,2025-07-25 20:11,Bug report,High,Resolved,Phone,Tier 2,5.1,4
+10779,2025-07-25 11:33,Billing,Medium,Resolved,Chat,Billing team,2.4,
+10780,2025-07-25 17:20,Shipping,Medium,Resolved,Email,Tier 1,9.1,
+10781,2025-07-25 20:29,Login and access,Urgent,Closed,Chat,Tier 1,5.4,
+10782,2025-07-26 11:11,Refund,Medium,Closed,Email,Billing team,18.7,3
+10783,2025-07-26 15:29,Bug report,Low,Closed,Email,Tier 2,45.8,4
+10784,2025-07-26 11:18,Refund,Medium,Closed,Email,Billing team,50.9,3
+10785,2025-07-26 16:11,Feature request,Low,Closed,Email,Product,34.5,5
+10786,2025-07-27 10:12,Refund,High,Resolved,Chat,Billing team,20.8,4
+10787,2025-07-27 07:11,Bug report,Medium,Closed,Chat,Tier 2,24.3,4
+10788,2025-07-27 17:24,Login and access,Low,Closed,Chat,Tier 1,8.0,5
+10789,2025-07-27 13:57,Shipping,Medium,Closed,Email,Tier 1,3.3,5
+10790,2025-07-27 07:05,Shipping,High,Resolved,Email,Tier 1,5.1,5
+10791,2025-07-27 12:19,Feature request,Low,Closed,Phone,Product,28.9,
+10792,2025-07-28 13:02,Feature request,Low,Closed,Phone,Product,64.1,4
+10793,2025-07-28 18:29,Refund,Urgent,Closed,Email,Billing team,4.7,
+10794,2025-07-28 10:29,Shipping,High,Closed,Chat,Tier 1,12.2,3
+10795,2025-07-28 18:08,Bug report,High,Closed,Email,Tier 2,15.5,
+10796,2025-07-28 17:58,Refund,Medium,Resolved,Chat,Billing team,19.7,
+10797,2025-07-28 14:36,Shipping,High,Closed,Chat,Tier 1,12.1,4
+10798,2025-07-28 14:12,Billing,Medium,Resolved,Email,Billing team,3.1,
+10799,2025-07-28 11:24,Refund,Low,Closed,Chat,Billing team,25.0,
+10800,2025-07-28 10:36,Feature request,Low,Closed,Email,Product,13.0,
+10801,2025-07-28 11:03,Refund,Medium,Resolved,Chat,Billing team,27.7,4
+10802,2025-07-28 13:50,Bug report,High,Resolved,Email,Tier 2,7.4,4
+10803,2025-07-28 13:44,Refund,Low,Closed,Email,Billing team,26.3,
+10804,2025-07-29 10:55,Login and access,Medium,Resolved,Email,Tier 1,8.3,
+10805,2025-07-29 09:21,Billing,Low,Closed,Chat,Billing team,19.0,5
+10806,2025-07-29 09:18,Billing,Low,Closed,Email,Billing team,69.3,1
+10807,2025-07-30 13:34,Feature request,Medium,Closed,Chat,Product,9.7,
+10808,2025-07-30 20:51,Bug report,Medium,Closed,Chat,Tier 2,47.8,4
+10809,2025-07-30 07:50,Billing,Low,Resolved,Email,Billing team,7.1,4
+10810,2025-07-30 17:55,Feature request,High,Closed,Chat,Product,11.3,
+10811,2025-07-30 08:59,Refund,High,Resolved,Email,Billing team,5.6,4
+10812,2025-07-30 09:12,Feature request,High,Resolved,Chat,Product,3.2,
+10813,2025-07-30 10:30,Login and access,Medium,In progress,Chat,Tier 1,,
+10814,2025-07-30 09:34,Billing,Urgent,Closed,Email,Billing team,3.6,3
+10815,2025-07-30 14:01,Billing,Medium,Closed,Email,Billing team,28.6,4
+10816,2025-07-30 07:26,Billing,Low,Closed,Email,Billing team,21.6,5
+10817,2025-07-30 11:28,Billing,High,Closed,Phone,Billing team,2.9,5
+10818,2025-07-30 17:45,Bug report,Medium,Closed,Email,Tier 2,46.7,
+10819,2025-07-30 07:48,Login and access,High,Closed,Phone,Tier 1,1.8,
+10820,2025-07-31 18:05,Login and access,Medium,Closed,Email,Tier 1,46.3,4
+10821,2025-07-31 17:46,Refund,Medium,Resolved,Chat,Billing team,22.4,3
+10822,2025-07-31 09:48,Login and access,Low,Closed,Email,Tier 1,11.5,
+10823,2025-07-31 11:30,Refund,High,Closed,Phone,Billing team,15.9,
+10824,2025-07-31 18:33,Bug report,High,Resolved,Phone,Tier 2,5.6,5
+10825,2025-07-31 07:29,Shipping,Low,Resolved,Chat,Tier 1,25.7,
+10826,2025-07-31 13:42,Bug report,High,Resolved,Email,Tier 2,13.8,
+10827,2025-07-31 16:44,Login and access,Medium,In progress,Chat,Tier 1,,
+10828,2025-07-31 12:32,Refund,Low,Closed,Email,Billing team,12.1,5
+10829,2025-07-31 20:02,Billing,Low,Closed,Email,Billing team,29.5,
+10830,2025-07-31 09:16,Shipping,Low,Closed,Chat,Tier 1,20.0,
+10831,2025-08-01 09:29,Login and access,Medium,Closed,Email,Tier 1,31.5,4
+10832,2025-08-01 13:27,Bug report,Medium,Closed,Email,Tier 2,7.0,
+10833,2025-08-01 18:28,Bug report,Medium,Closed,Email,Tier 2,40.8,3
+10834,2025-08-01 12:56,Refund,Medium,Closed,Email,Billing team,12.1,
+10835,2025-08-01 07:10,Feature request,High,Closed,Chat,Product,10.3,5
+10836,2025-08-01 18:46,Shipping,Medium,Closed,Email,Tier 1,6.4,
+10837,2025-08-01 13:23,Billing,Medium,Closed,Email,Billing team,9.8,4
+10838,2025-08-01 14:22,Shipping,Low,Resolved,Email,Tier 1,18.9,3
+10839,2025-08-01 12:03,Shipping,High,Resolved,Chat,Tier 1,7.9,4
+10840,2025-08-01 16:37,Billing,High,Closed,Chat,Billing team,8.7,
+10841,2025-08-01 15:11,Refund,High,Closed,Email,Billing team,5.7,3
+10842,2025-08-02 14:42,Billing,Low,Resolved,Chat,Billing team,53.1,4
+10843,2025-08-02 07:21,Refund,Medium,Closed,Chat,Billing team,24.2,
+10844,2025-08-02 15:18,Billing,Low,Closed,Chat,Billing team,50.7,
+10845,2025-08-02 15:00,Refund,Medium,Closed,Phone,Billing team,22.8,3
+10846,2025-08-03 11:36,Billing,Low,Closed,Chat,Billing team,7.3,
+10847,2025-08-03 09:31,Shipping,High,Resolved,Phone,Tier 1,18.1,
+10848,2025-08-03 15:33,Login and access,Urgent,Closed,Phone,Tier 1,3.8,
+10849,2025-08-03 08:49,Shipping,High,Closed,Phone,Tier 1,6.8,
+10850,2025-08-03 07:38,Refund,Medium,Closed,Chat,Billing team,20.0,
+10851,2025-08-03 07:04,Billing,Medium,Closed,Email,Billing team,19.7,3
+10852,2025-08-03 09:59,Bug report,High,Closed,Email,Tier 2,3.2,4
+10853,2025-08-03 10:02,Refund,Medium,Closed,Email,Billing team,23.4,4
+10854,2025-08-04 16:55,Login and access,Low,Closed,Chat,Tier 1,30.6,
+10855,2025-08-04 18:14,Bug report,Urgent,Closed,Email,Tier 2,1.4,
+10856,2025-08-04 13:35,Login and access,High,Resolved,Phone,Tier 1,7.1,
+10857,2025-08-04 15:04,Refund,Medium,Closed,Email,Billing team,7.0,4
+10858,2025-08-04 07:06,Login and access,Medium,Closed,Chat,Tier 1,41.7,5
+10859,2025-08-04 19:42,Shipping,Medium,Closed,Email,Tier 1,15.7,
+10860,2025-08-04 13:09,Login and access,Low,Resolved,Chat,Tier 1,25.5,4
+10861,2025-08-04 13:25,Refund,Urgent,Resolved,Chat,Billing team,3.2,5
+10862,2025-08-04 08:04,Shipping,Urgent,Closed,Chat,Tier 1,5.1,
+10863,2025-08-04 20:05,Billing,High,Resolved,Email,Billing team,2.1,
+10864,2025-08-04 12:30,Billing,Urgent,Closed,Email,Billing team,1.7,4
+10865,2025-08-04 18:42,Shipping,Medium,Closed,Email,Tier 1,6.5,4
+10866,2025-08-04 19:53,Bug report,Low,In progress,Chat,Tier 2,,
+10867,2025-08-04 16:16,Billing,Medium,Closed,Email,Billing team,6.6,
+10868,2025-08-04 20:44,Shipping,Medium,Closed,Chat,Tier 1,81.8,4
+10869,2025-08-04 20:18,Shipping,Low,Closed,Email,Tier 1,15.4,4
+10870,2025-08-04 17:02,Bug report,Medium,Closed,Chat,Tier 2,9.4,5
+10871,2025-08-05 18:09,Billing,Medium,Resolved,Email,Billing team,5.2,
+10872,2025-08-05 16:12,Shipping,Medium,Closed,Chat,Tier 1,23.4,
+10873,2025-08-05 18:42,Login and access,High,Closed,Email,Tier 1,15.6,
+10874,2025-08-05 15:18,Shipping,Low,Resolved,Email,Tier 1,16.7,
+10875,2025-08-05 10:50,Login and access,High,Resolved,Email,Tier 1,4.2,
+10876,2025-08-05 11:19,Refund,Low,Closed,Email,Billing team,56.8,
+10877,2025-08-05 14:29,Shipping,Medium,Resolved,Phone,Tier 1,27.9,
+10878,2025-08-05 12:31,Billing,Medium,Closed,Chat,Billing team,38.8,4
+10879,2025-08-05 15:47,Billing,Medium,Resolved,Phone,Billing team,26.4,4
+10880,2025-08-05 14:46,Feature request,Medium,Closed,Chat,Product,5.2,
+10881,2025-08-05 11:36,Shipping,High,Closed,Email,Tier 1,17.2,5
+10882,2025-08-05 10:09,Shipping,Urgent,Resolved,Chat,Tier 1,4.2,5
+10883,2025-08-05 07:07,Refund,High,Closed,Chat,Billing team,15.3,
+10884,2025-08-05 12:14,Billing,Low,Closed,Chat,Billing team,18.2,3
+10885,2025-08-05 18:06,Bug report,Medium,Resolved,Phone,Tier 2,73.9,
+10886,2025-08-05 10:26,Bug report,Medium,Closed,Chat,Tier 2,33.1,5
+10887,2025-08-06 13:30,Billing,Low,Closed,Phone,Billing team,57.9,
+10888,2025-08-06 17:19,Billing,Medium,Closed,Email,Billing team,24.9,
+10889,2025-08-06 17:39,Bug report,Medium,In progress,Email,Tier 2,,
+10890,2025-08-06 07:54,Login and access,High,Resolved,Email,Tier 1,4.7,
+10891,2025-08-06 19:04,Billing,High,Closed,Email,Billing team,16.9,
+10892,2025-08-06 09:37,Shipping,High,Closed,Email,Tier 1,5.3,4
+10893,2025-08-06 10:35,Bug report,Low,Resolved,Chat,Tier 2,36.6,
+10894,2025-08-06 17:26,Billing,Medium,Resolved,Email,Billing team,12.1,
+10895,2025-08-06 10:10,Login and access,Medium,Closed,Email,Tier 1,13.9,
+10896,2025-08-06 15:04,Login and access,Medium,Closed,Chat,Tier 1,20.0,
+10897,2025-08-07 12:16,Bug report,Low,Resolved,Chat,Tier 2,81.0,3
+10898,2025-08-07 12:23,Refund,Urgent,Closed,Email,Billing team,5.7,4
+10899,2025-08-07 11:20,Feature request,High,Resolved,Email,Product,13.5,5
+10900,2025-08-07 16:58,Bug report,High,Closed,Chat,Tier 2,13.0,
+10901,2025-08-07 14:34,Billing,Urgent,Closed,Chat,Billing team,3.3,
+10902,2025-08-07 14:15,Feature request,Low,Closed,Chat,Product,50.1,4
+10903,2025-08-07 18:24,Billing,High,Resolved,Email,Billing team,9.9,
+10904,2025-08-07 08:37,Billing,Medium,Closed,Email,Billing team,8.4,4
+10905,2025-08-07 10:19,Refund,Low,Closed,Email,Billing team,24.6,
+10906,2025-08-08 07:07,Bug report,Medium,Resolved,Phone,Tier 2,44.5,3
+10907,2025-08-08 08:47,Billing,Medium,Resolved,Chat,Billing team,28.8,5
+10908,2025-08-08 18:26,Billing,Low,Closed,Email,Billing team,138.9,1
+10909,2025-08-08 10:06,Shipping,Medium,Closed,Email,Tier 1,19.1,5
+10910,2025-08-08 13:34,Bug report,Medium,Closed,Email,Tier 2,47.0,
+10911,2025-08-08 16:15,Billing,High,Closed,Chat,Billing team,4.8,
+10912,2025-08-08 16:59,Login and access,Urgent,Resolved,Email,Tier 1,1.1,5
+10913,2025-08-08 10:41,Billing,Medium,Closed,Email,Billing team,21.6,
+10914,2025-08-08 11:03,Login and access,Medium,Closed,Email,Tier 1,8.8,
+10915,2025-08-08 20:24,Billing,Low,Closed,Chat,Billing team,30.3,5
+10916,2025-08-08 19:00,Billing,Medium,Resolved,Email,Billing team,28.2,
+10917,2025-08-09 16:08,Feature request,Medium,Closed,Email,Product,32.9,5
+10918,2025-08-09 08:10,Refund,Medium,Closed,Chat,Billing team,11.1,5
+10919,2025-08-09 08:19,Shipping,Urgent,Resolved,Chat,Tier 1,2.5,4
+10920,2025-08-09 19:30,Login and access,High,Closed,Chat,Tier 1,3.0,4
+10921,2025-08-09 10:31,Refund,Low,Closed,Email,Billing team,34.0,3
+10922,2025-08-09 19:07,Bug report,Low,Closed,Email,Tier 2,115.4,
+10923,2025-08-09 17:57,Billing,High,Resolved,Phone,Billing team,4.8,4
+10924,2025-08-09 18:32,Shipping,Medium,Resolved,Email,Tier 1,66.3,3
+10925,2025-08-09 13:27,Bug report,Medium,Closed,Phone,Tier 2,21.8,3
+10926,2025-08-10 15:14,Bug report,Urgent,Closed,Phone,Tier 2,5.8,
+10927,2025-08-10 12:01,Bug report,Medium,Resolved,Email,Tier 2,51.4,
+10928,2025-08-10 09:32,Login and access,Medium,Resolved,Email,Tier 1,14.3,
+10929,2025-08-10 08:47,Shipping,High,Resolved,Email,Tier 1,12.5,
+10930,2025-08-10 09:05,Bug report,Medium,Resolved,Chat,Tier 2,31.7,
+10931,2025-08-10 08:02,Login and access,High,Closed,Chat,Tier 1,6.2,5
+10932,2025-08-10 17:12,Billing,Medium,Closed,Email,Billing team,11.9,4
+10933,2025-08-11 14:59,Bug report,Medium,Closed,Chat,Tier 2,51.8,5
+10934,2025-08-11 13:57,Login and access,Medium,Closed,Email,Tier 1,7.2,
+10935,2025-08-11 16:56,Bug report,High,Resolved,Chat,Tier 2,8.2,
+10936,2025-08-11 13:47,Bug report,Medium,Closed,Phone,Tier 2,67.5,5
+10937,2025-08-11 13:53,Bug report,Low,Closed,Phone,Tier 2,51.0,
+10938,2025-08-11 11:55,Refund,Low,Closed,Chat,Billing team,43.2,
+10939,2025-08-11 20:40,Shipping,Medium,Resolved,Chat,Tier 1,8.2,
+10940,2025-08-11 08:56,Billing,Medium,Closed,Email,Billing team,6.6,
+10941,2025-08-11 10:31,Bug report,Medium,Resolved,Email,Tier 2,24.5,4
+10942,2025-08-11 18:38,Billing,Low,Closed,Chat,Billing team,67.0,3
+10943,2025-08-11 17:32,Shipping,Low,Closed,Chat,Tier 1,84.7,3
+10944,2025-08-11 19:19,Shipping,Medium,Closed,Phone,Tier 1,7.1,
+10945,2025-08-11 16:12,Shipping,High,Closed,Email,Tier 1,4.8,
+10946,2025-08-11 18:38,Refund,High,Resolved,Chat,Billing team,5.6,5
+10947,2025-08-12 07:21,Login and access,Medium,Resolved,Chat,Tier 1,35.6,4
+10948,2025-08-12 11:15,Billing,Medium,Resolved,Chat,Billing team,18.2,5
+10949,2025-08-12 10:09,Billing,Medium,Resolved,Email,Billing team,20.9,
+10950,2025-08-12 16:39,Login and access,Medium,Resolved,Phone,Tier 1,19.0,5
+10951,2025-08-12 19:34,Billing,Medium,Resolved,Email,Billing team,26.7,
+10952,2025-08-12 15:25,Bug report,Medium,Closed,Chat,Tier 2,49.0,3
+10953,2025-08-12 13:06,Billing,Low,Closed,Chat,Billing team,92.5,
+10954,2025-08-12 12:45,Refund,Medium,Closed,Chat,Billing team,32.3,
+10955,2025-08-12 12:34,Refund,Medium,Resolved,Email,Billing team,31.3,4
+10956,2025-08-12 19:05,Billing,Low,Resolved,Chat,Billing team,18.1,3
+10957,2025-08-12 13:11,Shipping,Urgent,Closed,Email,Tier 1,5.8,
+10958,2025-08-12 11:41,Feature request,Low,Resolved,Chat,Product,28.6,3
+10959,2025-08-12 15:11,Bug report,Medium,Resolved,Phone,Tier 2,37.8,
+10960,2025-08-12 14:37,Shipping,High,Closed,Email,Tier 1,10.9,4
+10961,2025-08-13 09:54,Refund,High,Closed,Phone,Billing team,7.0,
+10962,2025-08-13 16:55,Login and access,Medium,Closed,Chat,Tier 1,25.9,
+10963,2025-08-13 17:01,Billing,High,Closed,Email,Billing team,22.7,
+10964,2025-08-13 10:22,Billing,Medium,Closed,Chat,Billing team,9.4,4
+10965,2025-08-13 10:23,Shipping,Medium,Closed,Chat,Tier 1,76.6,3
+10966,2025-08-13 14:10,Shipping,High,Resolved,Chat,Tier 1,3.4,
+10967,2025-08-13 13:02,Refund,Low,Closed,Chat,Billing team,29.4,
+10968,2025-08-13 20:14,Feature request,High,Resolved,Phone,Product,14.6,4
+10969,2025-08-13 08:07,Shipping,Medium,In progress,Chat,Tier 1,,
+10970,2025-08-13 20:28,Login and access,Medium,Resolved,Email,Tier 1,16.9,
+10971,2025-08-13 11:32,Billing,Low,Resolved,Chat,Billing team,6.5,
+10972,2025-08-13 08:46,Billing,Low,Resolved,Phone,Billing team,27.4,
+10973,2025-08-14 20:13,Shipping,Medium,Closed,Phone,Tier 1,22.4,
+10974,2025-08-14 08:06,Refund,High,Closed,Email,Billing team,18.8,
+10975,2025-08-14 09:03,Bug report,High,Resolved,Chat,Tier 2,35.4,5
+10976,2025-08-14 19:04,Shipping,High,Closed,Chat,Tier 1,8.0,4
+10977,2025-08-14 13:09,Bug report,Medium,Closed,Email,Tier 2,54.1,3
+10978,2025-08-14 19:43,Refund,Medium,Closed,Email,Billing team,5.2,5
+10979,2025-08-14 14:47,Login and access,High,Closed,Email,Tier 1,3.8,5
+10980,2025-08-14 13:36,Billing,Medium,Closed,Email,Billing team,31.4,5
+10981,2025-08-14 13:04,Shipping,High,Closed,Email,Tier 1,21.2,
+10982,2025-08-14 16:33,Login and access,Low,Closed,Chat,Tier 1,114.1,
+10983,2025-08-15 07:07,Billing,Low,Closed,Chat,Billing team,71.3,
+10984,2025-08-15 13:16,Billing,Low,Closed,Email,Billing team,114.9,
+10985,2025-08-15 19:29,Billing,Low,Resolved,Email,Billing team,81.6,4
+10986,2025-08-15 20:24,Billing,Medium,Resolved,Email,Billing team,11.7,
+10987,2025-08-15 10:28,Refund,Medium,Closed,Phone,Billing team,14.5,5
+10988,2025-08-15 09:25,Billing,Urgent,Closed,Email,Billing team,2.2,4
+10989,2025-08-15 07:17,Shipping,Urgent,Closed,Chat,Tier 1,1.3,4
+10990,2025-08-15 14:40,Feature request,Low,Resolved,Email,Product,21.8,3
+10991,2025-08-15 20:51,Bug report,Medium,Resolved,Chat,Tier 2,145.1,4
+10992,2025-08-15 19:50,Shipping,Medium,Resolved,Chat,Tier 1,3.9,3
+10993,2025-08-15 18:29,Billing,Urgent,Closed,Email,Billing team,7.6,
+10994,2025-08-15 08:45,Bug report,Urgent,Closed,Email,Tier 2,1.0,4
+10995,2025-08-15 08:43,Billing,Medium,Closed,Email,Billing team,2.4,4
+10996,2025-08-15 16:43,Refund,High,Closed,Phone,Billing team,2.3,
+10997,2025-08-15 20:13,Bug report,Medium,Closed,Phone,Tier 2,21.4,
+10998,2025-08-16 20:19,Shipping,Low,Closed,Email,Tier 1,40.7,3
+10999,2025-08-16 20:15,Bug report,Medium,In progress,Email,Tier 2,,
+11000,2025-08-16 15:07,Feature request,Medium,Resolved,Phone,Product,2.5,5
+11001,2025-08-16 12:00,Billing,Low,Closed,Email,Billing team,47.4,
+11002,2025-08-16 13:19,Billing,High,Resolved,Phone,Billing team,3.3,3
+11003,2025-08-16 17:45,Login and access,Medium,Resolved,Email,Tier 1,16.1,
+11004,2025-08-17 14:33,Refund,High,Resolved,Email,Billing team,16.6,5
+11005,2025-08-17 14:20,Billing,Medium,Closed,Email,Billing team,7.2,
+11006,2025-08-17 07:14,Login and access,Medium,Closed,Email,Tier 1,7.8,
+11007,2025-08-17 17:05,Refund,Low,Closed,Email,Billing team,29.7,
+11008,2025-08-17 16:04,Login and access,Low,Resolved,Email,Tier 1,45.9,
+11009,2025-08-17 08:26,Billing,High,Closed,Chat,Billing team,2.3,
+11010,2025-08-17 12:30,Bug report,Low,Closed,Chat,Tier 2,66.6,
+11011,2025-08-18 08:15,Login and access,Medium,Resolved,Email,Tier 1,23.7,
+11012,2025-08-18 12:20,Billing,Urgent,Resolved,Phone,Billing team,2.1,
+11013,2025-08-18 08:30,Refund,Medium,Resolved,Email,Billing team,39.7,4
+11014,2025-08-18 20:51,Feature request,Medium,Closed,Email,Product,2.7,3
+11015,2025-08-18 15:22,Login and access,Low,Resolved,Chat,Tier 1,65.3,
+11016,2025-08-18 07:40,Billing,Low,Closed,Email,Billing team,31.0,5
+11017,2025-08-18 12:06,Bug report,Low,Closed,Chat,Tier 2,1.1,4
+11018,2025-08-18 13:03,Billing,Low,Resolved,Chat,Billing team,29.6,
+11019,2025-08-18 07:55,Billing,Low,Resolved,Email,Billing team,33.2,
+11020,2025-08-18 17:33,Feature request,Medium,Closed,Chat,Product,18.7,5
+11021,2025-08-18 14:43,Billing,High,Resolved,Email,Billing team,4.5,4
+11022,2025-08-19 10:31,Refund,High,Closed,Chat,Billing team,8.4,5
+11023,2025-08-19 17:08,Bug report,Low,Closed,Chat,Tier 2,92.5,
+11024,2025-08-19 10:32,Login and access,Low,Resolved,Email,Tier 1,32.0,4
+11025,2025-08-19 08:54,Refund,Low,Closed,Email,Billing team,29.2,4
+11026,2025-08-19 15:15,Shipping,Medium,Closed,Chat,Tier 1,19.1,5
+11027,2025-08-19 13:33,Billing,Low,Closed,Phone,Billing team,24.6,4
+11028,2025-08-19 18:19,Billing,Medium,Closed,Chat,Billing team,19.0,
+11029,2025-08-19 09:58,Billing,Medium,Closed,Chat,Billing team,31.5,5
+11030,2025-08-19 20:50,Refund,Medium,Closed,Chat,Billing team,18.6,4
+11031,2025-08-19 20:02,Shipping,Low,Closed,Chat,Tier 1,25.8,
+11032,2025-08-19 20:54,Billing,High,Closed,Phone,Billing team,7.9,4
+11033,2025-08-20 10:24,Bug report,Medium,Closed,Email,Tier 2,40.2,3
+11034,2025-08-20 13:41,Login and access,Low,Closed,Email,Tier 1,9.5,
+11035,2025-08-20 18:10,Shipping,Medium,Closed,Chat,Tier 1,19.2,5
+11036,2025-08-20 14:35,Shipping,High,Closed,Email,Tier 1,11.6,4
+11037,2025-08-20 15:55,Login and access,Low,Closed,Email,Tier 1,23.1,4
+11038,2025-08-20 10:28,Shipping,Urgent,Closed,Chat,Tier 1,2.0,
+11039,2025-08-20 07:57,Bug report,Medium,Closed,Email,Tier 2,52.8,3
+11040,2025-08-20 18:00,Billing,High,Resolved,Chat,Billing team,10.2,3
+11041,2025-08-20 19:50,Shipping,Medium,Closed,Chat,Tier 1,22.1,
+11042,2025-08-20 12:02,Feature request,Medium,Resolved,Email,Product,15.0,4
+11043,2025-08-20 18:11,Login and access,Low,Closed,Email,Tier 1,33.6,3
+11044,2025-08-20 10:32,Shipping,Low,Resolved,Chat,Tier 1,24.7,4
+11045,2025-08-20 18:39,Billing,High,Resolved,Email,Billing team,10.6,5
+11046,2025-08-20 16:45,Login and access,Medium,Closed,Phone,Tier 1,10.9,
+11047,2025-08-20 12:07,Login and access,Low,Closed,Email,Tier 1,16.4,
+11048,2025-08-20 12:01,Bug report,Low,Closed,Chat,Tier 2,53.0,5
+11049,2025-08-20 18:57,Bug report,High,Closed,Chat,Tier 2,12.0,
+11050,2025-08-21 08:58,Refund,Low,Closed,Phone,Billing team,24.3,
+11051,2025-08-21 19:09,Shipping,Medium,Resolved,Chat,Tier 1,17.8,4
+11052,2025-08-21 19:25,Billing,High,Resolved,Email,Billing team,4.6,
+11053,2025-08-21 13:26,Bug report,Low,Closed,Chat,Tier 2,55.2,4
+11054,2025-08-21 08:52,Billing,Urgent,Resolved,Email,Billing team,1.8,5
+11055,2025-08-21 13:06,Bug report,High,Resolved,Email,Tier 2,4.6,4
+11056,2025-08-21 17:41,Billing,Medium,Closed,Email,Billing team,17.3,4
+11057,2025-08-21 08:36,Refund,Low,Resolved,Phone,Billing team,16.1,4
+11058,2025-08-21 07:46,Bug report,Low,Closed,Email,Tier 2,78.4,4
+11059,2025-08-21 16:34,Bug report,Low,Resolved,Chat,Tier 2,137.9,
+11060,2025-08-21 15:22,Billing,Low,Closed,Chat,Billing team,68.6,
+11061,2025-08-21 07:54,Login and access,Low,Closed,Phone,Tier 1,45.3,
+11062,2025-08-21 19:21,Billing,Medium,Closed,Chat,Billing team,26.4,
+11063,2025-08-21 18:04,Refund,High,Resolved,Phone,Billing team,7.8,
+11064,2025-08-21 18:23,Shipping,Medium,Closed,Email,Tier 1,15.3,5
+11065,2025-08-21 11:01,Shipping,Medium,Closed,Email,Tier 1,24.4,
+11066,2025-08-22 12:40,Bug report,Medium,Closed,Phone,Tier 2,41.4,4
+11067,2025-08-22 19:13,Shipping,Urgent,Closed,Chat,Tier 1,3.1,5
+11068,2025-08-22 14:39,Billing,Low,Closed,Phone,Billing team,48.7,
+11069,2025-08-22 13:04,Billing,Low,Resolved,Chat,Billing team,64.3,3
+11070,2025-08-22 19:53,Billing,Urgent,Resolved,Email,Billing team,0.9,4
+11071,2025-08-22 14:02,Feature request,High,Resolved,Chat,Product,2.1,
+11072,2025-08-22 09:10,Shipping,Medium,Resolved,Email,Tier 1,14.7,
+11073,2025-08-22 08:26,Shipping,High,Resolved,Email,Tier 1,9.5,5
+11074,2025-08-22 14:05,Refund,Low,Closed,Chat,Billing team,20.6,
+11075,2025-08-22 17:50,Shipping,High,Resolved,Email,Tier 1,17.0,
+11076,2025-08-22 07:52,Billing,Low,Closed,Email,Billing team,20.5,
+11077,2025-08-22 08:33,Shipping,Urgent,Closed,Email,Tier 1,2.5,
+11078,2025-08-23 10:43,Billing,Low,Resolved,Email,Billing team,74.7,
+11079,2025-08-23 11:07,Refund,Medium,Resolved,Email,Billing team,34.7,
+11080,2025-08-23 13:51,Feature request,Urgent,Closed,Email,Product,1.8,
+11081,2025-08-23 15:42,Bug report,Medium,Closed,Email,Tier 2,27.0,
+11082,2025-08-23 12:58,Refund,High,Resolved,Chat,Billing team,5.2,3
+11083,2025-08-23 15:32,Refund,Urgent,Closed,Email,Billing team,2.0,4
+11084,2025-08-23 13:03,Billing,Medium,Closed,Chat,Billing team,28.3,3
+11085,2025-08-24 12:52,Login and access,High,Closed,Chat,Tier 1,8.1,
+11086,2025-08-24 14:57,Bug report,Low,Resolved,Chat,Tier 2,37.6,
+11087,2025-08-24 12:20,Feature request,High,Closed,Chat,Product,2.9,
+11088,2025-08-24 14:05,Bug report,Medium,In progress,Chat,Tier 2,,
+11089,2025-08-24 10:12,Shipping,High,Closed,Email,Tier 1,20.3,5
+11090,2025-08-24 14:32,Billing,High,Resolved,Email,Billing team,24.5,
+11091,2025-08-24 18:25,Bug report,Medium,Closed,Email,Tier 2,40.5,4
+11092,2025-08-25 12:49,Refund,Medium,Closed,Email,Billing team,14.0,4
+11093,2025-08-25 16:40,Login and access,High,Closed,Email,Tier 1,16.8,
+11094,2025-08-25 20:53,Shipping,Low,Resolved,Phone,Tier 1,75.6,
+11095,2025-08-25 13:18,Login and access,Low,Closed,Chat,Tier 1,17.5,4
+11096,2025-08-25 12:43,Shipping,Low,Closed,Email,Tier 1,21.4,4
+11097,2025-08-25 19:38,Billing,Low,Closed,Email,Billing team,11.6,
+11098,2025-08-25 08:19,Billing,Low,Resolved,Email,Billing team,16.3,
+11099,2025-08-25 18:07,Login and access,High,Closed,Chat,Tier 1,5.9,5
+11100,2025-08-25 07:03,Billing,Low,Resolved,Chat,Billing team,28.5,
+11101,2025-08-25 13:16,Shipping,Medium,Resolved,Email,Tier 1,5.1,
+11102,2025-08-25 20:33,Refund,Low,Closed,Chat,Billing team,52.6,5
+11103,2025-08-25 11:35,Shipping,High,Closed,Phone,Tier 1,4.8,5
+11104,2025-08-26 13:55,Refund,Urgent,Closed,Email,Billing team,1.4,5
+11105,2025-08-26 19:37,Bug report,High,Closed,Email,Tier 2,8.0,
+11106,2025-08-26 09:10,Bug report,Low,Resolved,Phone,Tier 2,38.7,
+11107,2025-08-26 20:54,Bug report,Medium,Resolved,Chat,Tier 2,15.0,3
+11108,2025-08-26 17:47,Shipping,High,Closed,Email,Tier 1,5.8,5
+11109,2025-08-26 12:43,Refund,Low,Resolved,Email,Billing team,9.8,3
+11110,2025-08-26 16:38,Shipping,Medium,Closed,Email,Tier 1,24.3,
+11111,2025-08-26 13:35,Refund,Low,Closed,Email,Billing team,25.9,3
+11112,2025-08-26 17:59,Shipping,Medium,Closed,Phone,Tier 1,8.0,
+11113,2025-08-26 09:15,Feature request,High,Resolved,Chat,Product,5.8,
+11114,2025-08-26 17:02,Login and access,Medium,Closed,Chat,Tier 1,22.6,
+11115,2025-08-26 07:21,Bug report,Low,Closed,Email,Tier 2,39.7,
+11116,2025-08-27 13:04,Feature request,Low,Resolved,Email,Product,24.8,
+11117,2025-08-27 15:51,Feature request,Low,Resolved,Chat,Product,12.8,5
+11118,2025-08-27 15:11,Billing,Medium,Resolved,Chat,Billing team,25.3,4
+11119,2025-08-27 10:53,Refund,Medium,In progress,Chat,Billing team,,
+11120,2025-08-27 13:02,Login and access,Low,Closed,Phone,Tier 1,50.2,4
+11121,2025-08-27 17:31,Shipping,Medium,Resolved,Chat,Tier 1,2.9,
+11122,2025-08-27 19:21,Shipping,High,Resolved,Chat,Tier 1,11.1,4
+11123,2025-08-28 10:57,Refund,Medium,Closed,Email,Billing team,9.3,3
+11124,2025-08-28 10:05,Billing,Medium,Closed,Email,Billing team,2.5,
+11125,2025-08-28 10:57,Shipping,Medium,Resolved,Email,Tier 1,46.2,5
+11126,2025-08-28 09:26,Login and access,High,Closed,Email,Tier 1,1.1,
+11127,2025-08-28 20:14,Refund,Medium,Resolved,Chat,Billing team,35.3,5
+11128,2025-08-28 10:41,Bug report,High,Closed,Chat,Tier 2,35.0,
+11129,2025-08-28 20:02,Login and access,Urgent,Resolved,Email,Tier 1,4.6,5
+11130,2025-08-28 14:11,Feature request,Medium,Resolved,Chat,Product,18.9,
+11131,2025-08-28 13:47,Shipping,Low,Resolved,Email,Tier 1,88.8,
+11132,2025-08-28 13:34,Bug report,Medium,Closed,Email,Tier 2,18.9,
+11133,2025-08-29 20:52,Feature request,High,Resolved,Chat,Product,3.9,
+11134,2025-08-29 19:25,Feature request,Medium,Closed,Email,Product,47.3,
+11135,2025-08-29 10:44,Login and access,Low,Resolved,Chat,Tier 1,64.2,5
+11136,2025-08-29 12:04,Login and access,Medium,Resolved,Chat,Tier 1,7.5,4
+11137,2025-08-29 12:18,Login and access,High,Resolved,Email,Tier 1,14.2,4
+11138,2025-08-29 18:47,Shipping,Medium,Closed,Email,Tier 1,17.5,3
+11139,2025-08-29 13:41,Bug report,Medium,Resolved,Phone,Tier 2,8.6,
+11140,2025-08-29 14:30,Login and access,Medium,Resolved,Email,Tier 1,7.5,
+11141,2025-08-29 13:36,Billing,Medium,Resolved,Email,Billing team,22.8,
+11142,2025-08-29 09:49,Login and access,High,Closed,Chat,Tier 1,6.8,
+11143,2025-08-29 11:10,Billing,Medium,Closed,Email,Billing team,28.9,2
+11144,2025-08-29 08:17,Bug report,Medium,Resolved,Email,Tier 2,20.6,5
+11145,2025-08-29 12:35,Refund,Medium,Resolved,Email,Billing team,27.7,5
+11146,2025-08-29 10:25,Refund,Low,Closed,Email,Billing team,33.8,4
+11147,2025-08-29 17:19,Shipping,Medium,Closed,Chat,Tier 1,27.6,5
+11148,2025-08-29 14:40,Refund,Urgent,Closed,Chat,Billing team,2.6,3
+11149,2025-08-29 10:47,Login and access,Medium,Resolved,Email,Tier 1,25.0,
+11150,2025-08-30 14:55,Bug report,Low,Resolved,Email,Tier 2,25.1,5
+11151,2025-08-30 16:25,Login and access,Medium,Closed,Chat,Tier 1,58.1,4
+11152,2025-08-30 19:11,Bug report,Low,Resolved,Email,Tier 2,221.4,
+11153,2025-08-31 14:04,Shipping,High,Closed,Chat,Tier 1,6.8,
+11154,2025-08-31 14:21,Billing,High,Resolved,Email,Billing team,13.8,4
+11155,2025-08-31 16:30,Shipping,Medium,Closed,Chat,Tier 1,49.7,
+11156,2025-08-31 13:17,Billing,Medium,Resolved,Email,Billing team,39.5,4
+11157,2025-08-31 12:54,Login and access,Urgent,Closed,Chat,Tier 1,0.5,5
+11158,2025-09-01 16:08,Shipping,Urgent,Resolved,Email,Tier 1,0.6,5
+11159,2025-09-01 14:27,Billing,Low,Closed,Email,Billing team,12.2,
+11160,2025-09-01 18:19,Billing,Medium,Resolved,Email,Billing team,15.3,4
+11161,2025-09-01 20:21,Billing,Low,Closed,Chat,Billing team,16.7,5
+11162,2025-09-01 19:36,Refund,Medium,Closed,Chat,Billing team,14.5,
+11163,2025-09-01 20:43,Login and access,Low,Closed,Chat,Tier 1,8.6,3
+11164,2025-09-01 20:22,Feature request,Medium,Closed,Email,Product,12.8,
+11165,2025-09-01 09:31,Bug report,High,Closed,Email,Tier 2,40.8,
+11166,2025-09-01 10:26,Login and access,Low,Closed,Email,Tier 1,6.9,4
+11167,2025-09-01 18:15,Refund,High,Resolved,Chat,Billing team,4.5,4
+11168,2025-09-02 10:27,Billing,High,Closed,Email,Billing team,6.2,
+11169,2025-09-02 19:30,Billing,Low,Closed,Chat,Billing team,82.9,5
+11170,2025-09-02 16:52,Refund,Medium,Closed,Email,Billing team,2.1,
+11171,2025-09-02 07:22,Refund,Medium,Closed,Chat,Billing team,27.3,
+11172,2025-09-02 18:02,Login and access,Low,Closed,Chat,Tier 1,19.4,4
+11173,2025-09-02 19:53,Bug report,Medium,Closed,Chat,Tier 2,7.5,3
+11174,2025-09-02 09:45,Billing,Medium,Closed,Phone,Billing team,28.2,
+11175,2025-09-02 17:02,Bug report,High,Resolved,Email,Tier 2,28.2,3
+11176,2025-09-03 18:18,Feature request,Medium,Closed,Chat,Product,31.5,
+11177,2025-09-03 09:32,Shipping,Medium,Closed,Email,Tier 1,8.9,
+11178,2025-09-03 09:08,Shipping,Low,Resolved,Email,Tier 1,20.7,3
+11179,2025-09-03 12:09,Feature request,Urgent,Closed,Email,Product,2.1,5
+11180,2025-09-03 12:20,Shipping,Urgent,Resolved,Email,Tier 1,1.5,5
+11181,2025-09-03 15:03,Billing,Low,Closed,Chat,Billing team,41.0,
+11182,2025-09-03 13:40,Bug report,Medium,Closed,Email,Tier 2,34.1,
+11183,2025-09-03 07:29,Billing,Low,Resolved,Chat,Billing team,33.7,5
+11184,2025-09-03 08:50,Refund,Medium,Closed,Chat,Billing team,3.8,
+11185,2025-09-03 14:27,Login and access,Low,Closed,Phone,Tier 1,30.6,4
+11186,2025-09-03 10:00,Billing,High,Closed,Email,Billing team,4.9,5
+11187,2025-09-04 15:18,Feature request,High,Closed,Chat,Product,11.9,4
+11188,2025-09-04 15:23,Login and access,Medium,Resolved,Chat,Tier 1,33.5,5
+11189,2025-09-04 18:30,Billing,Medium,Resolved,Chat,Billing team,7.8,4
+11190,2025-09-04 12:21,Login and access,Medium,Resolved,Chat,Tier 1,14.7,4
+11191,2025-09-04 18:35,Billing,Medium,Resolved,Chat,Billing team,14.2,3
+11192,2025-09-04 16:27,Shipping,Low,Resolved,Email,Tier 1,23.7,
+11193,2025-09-04 11:11,Refund,Low,Resolved,Email,Billing team,67.4,3
+11194,2025-09-05 10:56,Login and access,Medium,Closed,Chat,Tier 1,7.5,5
+11195,2025-09-05 09:05,Billing,Medium,Resolved,Email,Billing team,5.4,
+11196,2025-09-05 20:08,Login and access,High,Closed,Chat,Tier 1,11.2,
+11197,2025-09-05 15:45,Shipping,Urgent,Closed,Email,Tier 1,8.9,5
+11198,2025-09-05 16:15,Billing,Urgent,Resolved,Email,Billing team,2.7,
+11199,2025-09-05 18:11,Shipping,Medium,Resolved,Email,Tier 1,9.4,3
+11200,2025-09-05 15:45,Billing,Medium,Resolved,Chat,Billing team,33.4,2
+11201,2025-09-06 17:58,Feature request,Low,Closed,Chat,Product,8.1,2
+11202,2025-09-06 18:24,Billing,Low,Closed,Email,Billing team,18.6,
+11203,2025-09-06 17:09,Bug report,Medium,Closed,Chat,Tier 2,9.6,
+11204,2025-09-06 09:45,Billing,Low,Closed,Email,Billing team,29.2,
+11205,2025-09-06 18:05,Feature request,High,Resolved,Chat,Product,4.9,
+11206,2025-09-06 08:45,Bug report,Low,Closed,Chat,Tier 2,62.6,
+11207,2025-09-07 16:06,Login and access,Low,Resolved,Chat,Tier 1,2.2,
+11208,2025-09-07 08:48,Feature request,High,Closed,Chat,Product,7.3,4
+11209,2025-09-07 19:08,Bug report,Medium,Closed,Chat,Tier 2,34.9,
+11210,2025-09-07 09:10,Login and access,Low,Resolved,Phone,Tier 1,25.6,
+11211,2025-09-08 15:39,Billing,Medium,Closed,Email,Billing team,45.0,
+11212,2025-09-08 08:35,Shipping,Medium,Resolved,Email,Tier 1,24.9,
+11213,2025-09-08 08:35,Bug report,Medium,Closed,Email,Tier 2,61.6,
+11214,2025-09-08 10:49,Shipping,Low,Resolved,Phone,Tier 1,23.7,
+11215,2025-09-08 15:33,Bug report,High,Closed,Chat,Tier 2,16.3,
+11216,2025-09-08 13:35,Refund,Low,Closed,Email,Billing team,13.7,
+11217,2025-09-08 19:51,Feature request,High,Closed,Phone,Product,14.3,
+11218,2025-09-08 20:59,Bug report,Medium,Closed,Email,Tier 2,20.0,4
+11219,2025-09-08 16:07,Refund,Medium,Closed,Email,Billing team,33.4,4
+11220,2025-09-09 19:48,Shipping,Medium,Resolved,Chat,Tier 1,59.3,3
+11221,2025-09-09 19:21,Shipping,High,Resolved,Email,Tier 1,7.5,
+11222,2025-09-09 11:04,Login and access,Medium,Closed,Email,Tier 1,38.1,3
+11223,2025-09-09 11:25,Bug report,Medium,Resolved,Chat,Tier 2,26.1,4
+11224,2025-09-09 09:06,Refund,Medium,Closed,Email,Billing team,74.9,
+11225,2025-09-09 07:19,Login and access,High,Resolved,Chat,Tier 1,2.1,
+11226,2025-09-09 14:10,Billing,High,Closed,Chat,Billing team,6.2,4
+11227,2025-09-09 15:23,Shipping,Medium,Resolved,Email,Tier 1,15.9,4
+11228,2025-09-09 08:48,Billing,Medium,Closed,Chat,Billing team,12.8,5
+11229,2025-09-09 09:34,Bug report,Medium,Resolved,Chat,Tier 2,30.7,4
+11230,2025-09-09 11:38,Login and access,Medium,Resolved,Chat,Tier 1,27.5,4
+11231,2025-09-09 10:24,Bug report,Medium,Resolved,Email,Tier 2,73.0,
+11232,2025-09-10 15:08,Billing,Medium,Closed,Email,Billing team,24.3,4
+11233,2025-09-10 15:47,Refund,Low,Closed,Chat,Billing team,48.6,4
+11234,2025-09-10 12:00,Refund,Medium,Closed,Chat,Billing team,22.3,5
+11235,2025-09-10 17:04,Billing,Low,Resolved,Chat,Billing team,13.5,
+11236,2025-09-10 20:27,Shipping,Medium,Closed,Email,Tier 1,28.3,
+11237,2025-09-10 16:11,Billing,Medium,Closed,Email,Billing team,19.2,
+11238,2025-09-10 19:09,Bug report,Low,Resolved,Email,Tier 2,95.7,
+11239,2025-09-10 14:32,Refund,Low,Resolved,Email,Billing team,37.9,
+11240,2025-09-10 08:52,Bug report,High,Resolved,Chat,Tier 2,28.0,
+11241,2025-09-10 09:39,Bug report,Low,Resolved,Email,Tier 2,56.3,
+11242,2025-09-10 12:48,Shipping,Medium,Resolved,Email,Tier 1,4.0,
+11243,2025-09-10 09:48,Shipping,High,Closed,Email,Tier 1,10.5,
+11244,2025-09-11 18:04,Bug report,Medium,Closed,Email,Tier 2,67.4,4
+11245,2025-09-11 19:36,Billing,Low,Closed,Chat,Billing team,92.6,2
+11246,2025-09-11 13:28,Login and access,High,Closed,Email,Tier 1,8.0,4
+11247,2025-09-11 13:32,Billing,Medium,Closed,Email,Billing team,15.5,
+11248,2025-09-11 11:38,Login and access,Low,Closed,Chat,Tier 1,15.1,
+11249,2025-09-11 09:49,Bug report,High,Closed,Phone,Tier 2,12.2,5
+11250,2025-09-11 15:36,Bug report,Low,Closed,Chat,Tier 2,98.2,
+11251,2025-09-11 16:46,Bug report,Low,Resolved,Email,Tier 2,54.6,3
+11252,2025-09-11 12:41,Feature request,Low,Closed,Phone,Product,4.5,
+11253,2025-09-11 19:01,Shipping,Low,Resolved,Chat,Tier 1,20.9,
+11254,2025-09-11 18:27,Shipping,High,Closed,Email,Tier 1,11.3,
+11255,2025-09-11 14:26,Billing,High,Resolved,Email,Billing team,5.2,
+11256,2025-09-11 09:21,Bug report,High,Closed,Chat,Tier 2,29.1,4
+11257,2025-09-11 17:44,Bug report,Low,Resolved,Chat,Tier 2,59.2,3
+11258,2025-09-11 15:51,Billing,Medium,Closed,Email,Billing team,13.8,
+11259,2025-09-12 14:58,Feature request,Urgent,Resolved,Email,Product,1.4,4
+11260,2025-09-12 16:46,Feature request,Medium,Resolved,Phone,Product,4.2,
+11261,2025-09-12 13:22,Login and access,Low,Closed,Chat,Tier 1,26.8,3
+11262,2025-09-12 10:20,Login and access,Low,Resolved,Chat,Tier 1,105.5,2
+11263,2025-09-12 11:14,Refund,Urgent,Closed,Chat,Billing team,2.4,5
+11264,2025-09-12 10:06,Billing,Medium,Closed,Phone,Billing team,43.2,
+11265,2025-09-12 09:52,Refund,Medium,Closed,Chat,Billing team,22.6,
+11266,2025-09-12 14:02,Refund,Medium,Resolved,Chat,Billing team,23.3,
+11267,2025-09-12 16:15,Login and access,Medium,Resolved,Chat,Tier 1,25.2,4
+11268,2025-09-12 18:11,Refund,Low,Closed,Email,Billing team,87.5,
+11269,2025-09-12 16:47,Refund,Medium,Resolved,Email,Billing team,6.6,5
+11270,2025-09-12 09:37,Feature request,High,Closed,Chat,Product,0.4,
+11271,2025-09-13 10:35,Shipping,Low,Closed,Email,Tier 1,48.4,4
+11272,2025-09-13 09:56,Billing,High,In progress,Email,Billing team,,
+11273,2025-09-13 14:13,Bug report,Low,Resolved,Chat,Tier 2,30.7,
+11274,2025-09-13 08:04,Refund,Low,Closed,Chat,Billing team,18.7,
+11275,2025-09-13 13:07,Bug report,Low,Resolved,Chat,Tier 2,40.5,5
+11276,2025-09-13 14:53,Bug report,Urgent,Resolved,Chat,Tier 2,3.4,5
+11277,2025-09-13 17:03,Shipping,Low,Resolved,Chat,Tier 1,34.0,
+11278,2025-09-13 10:18,Bug report,High,Resolved,Chat,Tier 2,14.1,3
+11279,2025-09-13 13:36,Billing,Medium,Closed,Chat,Billing team,94.3,1
+11280,2025-09-13 10:27,Bug report,Medium,Resolved,Chat,Tier 2,32.8,
+11281,2025-09-13 19:28,Login and access,Low,Resolved,Phone,Tier 1,20.9,
+11282,2025-09-14 16:27,Refund,Low,Closed,Email,Billing team,43.2,
+11283,2025-09-14 15:09,Billing,Medium,Closed,Phone,Billing team,6.5,
+11284,2025-09-14 19:34,Billing,Medium,Closed,Email,Billing team,6.1,
+11285,2025-09-14 12:41,Login and access,Low,Closed,Phone,Tier 1,50.7,3
+11286,2025-09-14 11:20,Feature request,Urgent,Closed,Phone,Product,0.8,3
+11287,2025-09-14 08:29,Refund,Low,Closed,Chat,Billing team,63.9,
+11288,2025-09-14 15:25,Billing,High,Closed,Phone,Billing team,4.1,
+11289,2025-09-15 07:30,Login and access,High,Closed,Email,Tier 1,9.9,4
+11290,2025-09-15 17:29,Bug report,Medium,Closed,Email,Tier 2,40.3,5
+11291,2025-09-15 12:28,Shipping,Medium,Resolved,Email,Tier 1,18.7,
+11292,2025-09-15 13:51,Billing,Medium,Closed,Phone,Billing team,24.7,4
+11293,2025-09-15 18:53,Refund,Low,Closed,Phone,Billing team,29.1,4
+11294,2025-09-15 20:20,Shipping,Low,Closed,Email,Tier 1,7.4,
+11295,2025-09-15 20:38,Feature request,Medium,Resolved,Email,Product,14.5,
+11296,2025-09-15 10:50,Shipping,Medium,Resolved,Chat,Tier 1,3.6,
+11297,2025-09-15 15:47,Billing,Low,Closed,Email,Billing team,42.4,4
+11298,2025-09-15 10:45,Shipping,High,Resolved,Chat,Tier 1,6.2,
+11299,2025-09-15 20:33,Refund,Low,Resolved,Chat,Billing team,43.0,
+11300,2025-09-15 20:16,Billing,Medium,Resolved,Email,Billing team,26.1,
+11301,2025-09-15 19:25,Billing,Medium,Resolved,Chat,Billing team,3.8,
+11302,2025-09-15 14:44,Refund,High,Resolved,Email,Billing team,19.2,4
+11303,2025-09-15 12:27,Shipping,Low,Closed,Phone,Tier 1,40.6,
+11304,2025-09-16 13:11,Feature request,High,Closed,Email,Product,3.3,
+11305,2025-09-16 11:47,Bug report,Medium,Resolved,Email,Tier 2,49.6,
+11306,2025-09-16 13:41,Shipping,Medium,Closed,Phone,Tier 1,11.7,
+11307,2025-09-16 09:19,Feature request,High,Closed,Chat,Product,3.7,4
+11308,2025-09-16 12:53,Feature request,Urgent,Resolved,Email,Product,3.8,4
+11309,2025-09-16 20:56,Bug report,Medium,Closed,Email,Tier 2,64.5,
+11310,2025-09-16 08:03,Login and access,Urgent,Closed,Email,Tier 1,0.2,5
+11311,2025-09-16 14:46,Shipping,Medium,Closed,Email,Tier 1,2.6,5
+11312,2025-09-16 16:19,Login and access,Medium,Resolved,Chat,Tier 1,40.8,4
+11313,2025-09-16 15:52,Refund,Medium,Closed,Chat,Billing team,51.9,4
+11314,2025-09-16 14:24,Feature request,Low,Closed,Chat,Product,36.9,3
+11315,2025-09-16 16:50,Login and access,Medium,Closed,Chat,Tier 1,14.8,4
+11316,2025-09-17 15:47,Login and access,Medium,Resolved,Email,Tier 1,20.7,4
+11317,2025-09-17 16:14,Refund,High,Closed,Email,Billing team,1.6,
+11318,2025-09-17 15:28,Billing,Medium,Closed,Chat,Billing team,26.6,4
+11319,2025-09-17 08:24,Refund,Medium,Resolved,Email,Billing team,3.0,
+11320,2025-09-17 19:00,Login and access,Medium,Resolved,Email,Tier 1,25.3,5
+11321,2025-09-17 12:31,Bug report,Medium,Resolved,Chat,Tier 2,19.8,
+11322,2025-09-17 11:06,Login and access,Medium,Closed,Chat,Tier 1,44.2,5
+11323,2025-09-17 18:57,Refund,Low,Resolved,Chat,Billing team,17.8,5
+11324,2025-09-17 07:27,Feature request,Low,Resolved,Email,Product,28.2,5
+11325,2025-09-17 08:04,Shipping,Medium,Resolved,Email,Tier 1,8.5,4
+11326,2025-09-17 17:54,Shipping,Medium,Closed,Email,Tier 1,20.5,4
+11327,2025-09-17 15:51,Login and access,Low,Resolved,Email,Tier 1,48.0,
+11328,2025-09-17 09:54,Shipping,Low,Resolved,Email,Tier 1,56.9,4
+11329,2025-09-17 12:43,Shipping,Urgent,Resolved,Email,Tier 1,2.7,
+11330,2025-09-17 18:07,Bug report,Low,Closed,Email,Tier 2,24.3,
+11331,2025-09-18 18:31,Billing,Urgent,Closed,Chat,Billing team,1.9,
+11332,2025-09-18 17:36,Shipping,Low,Closed,Chat,Tier 1,11.1,
+11333,2025-09-18 07:47,Shipping,High,Closed,Chat,Tier 1,1.2,
+11334,2025-09-18 13:32,Login and access,High,Closed,Chat,Tier 1,15.3,3
+11335,2025-09-18 14:53,Bug report,High,Closed,Email,Tier 2,10.7,4
+11336,2025-09-18 15:09,Billing,Medium,Closed,Email,Billing team,9.0,3
+11337,2025-09-18 18:13,Bug report,Medium,Resolved,Chat,Tier 2,15.8,5
+11338,2025-09-18 16:46,Billing,Medium,Closed,Chat,Billing team,50.8,4
+11339,2025-09-18 11:44,Billing,High,Closed,Phone,Billing team,9.9,4
+11340,2025-09-18 15:08,Login and access,Urgent,Resolved,Chat,Tier 1,13.4,4
+11341,2025-09-19 19:06,Login and access,High,Closed,Chat,Tier 1,4.2,4
+11342,2025-09-19 13:35,Shipping,High,Resolved,Chat,Tier 1,8.8,
+11343,2025-09-19 09:20,Login and access,High,Closed,Email,Tier 1,5.8,5
+11344,2025-09-19 11:04,Refund,Low,Resolved,Phone,Billing team,62.3,
+11345,2025-09-19 15:14,Bug report,Low,Closed,Email,Tier 2,20.5,4
+11346,2025-09-19 16:34,Shipping,Medium,Resolved,Email,Tier 1,43.4,5
+11347,2025-09-19 10:26,Bug report,Medium,Closed,Chat,Tier 2,91.8,4
+11348,2025-09-19 18:05,Feature request,Medium,Closed,Chat,Product,8.3,3
+11349,2025-09-19 15:59,Bug report,Medium,Closed,Email,Tier 2,60.0,4
+11350,2025-09-19 11:40,Bug report,Medium,Resolved,Chat,Tier 2,30.7,5
+11351,2025-09-19 08:40,Login and access,High,Closed,Email,Tier 1,2.5,
+11352,2025-09-19 14:06,Bug report,Low,Resolved,Email,Tier 2,78.2,3
+11353,2025-09-20 10:35,Login and access,Low,Closed,Email,Tier 1,65.1,4
+11354,2025-09-20 15:37,Login and access,Medium,Closed,Chat,Tier 1,5.8,
+11355,2025-09-20 18:04,Shipping,High,Closed,Chat,Tier 1,3.4,
+11356,2025-09-20 19:49,Billing,High,Closed,Chat,Billing team,28.6,4
+11357,2025-09-20 15:05,Shipping,Low,Closed,Chat,Tier 1,86.0,4
+11358,2025-09-20 14:13,Bug report,Medium,Closed,Chat,Tier 2,27.8,
+11359,2025-09-20 18:58,Shipping,Low,Closed,Phone,Tier 1,51.8,4
+11360,2025-09-20 14:14,Shipping,Medium,Resolved,Chat,Tier 1,16.0,5
+11361,2025-09-21 08:49,Shipping,Low,Resolved,Email,Tier 1,27.8,
+11362,2025-09-21 15:41,Login and access,High,Closed,Email,Tier 1,4.5,
+11363,2025-09-21 18:10,Refund,Low,Closed,Chat,Billing team,45.3,
+11364,2025-09-21 14:12,Billing,Low,Closed,Chat,Billing team,20.5,4
+11365,2025-09-21 20:13,Shipping,Low,Closed,Phone,Tier 1,107.6,2
+11366,2025-09-21 13:06,Login and access,Low,Resolved,Chat,Tier 1,93.3,
+11367,2025-09-21 07:35,Shipping,Low,Closed,Email,Tier 1,24.8,
+11368,2025-09-21 07:33,Shipping,High,Resolved,Chat,Tier 1,9.8,4
+11369,2025-09-21 16:46,Bug report,Low,Closed,Email,Tier 2,14.2,
+11370,2025-09-21 17:09,Shipping,Low,Resolved,Chat,Tier 1,14.5,4
+11371,2025-09-21 09:49,Login and access,Medium,Closed,Chat,Tier 1,18.3,4
+11372,2025-09-21 15:08,Login and access,Medium,Resolved,Email,Tier 1,3.4,5
+11373,2025-09-22 16:03,Bug report,Medium,Closed,Email,Tier 2,35.7,
+11374,2025-09-22 12:29,Billing,High,Resolved,Chat,Billing team,10.0,
+11375,2025-09-22 14:42,Bug report,Medium,Resolved,Phone,Tier 2,45.6,3
+11376,2025-09-22 15:00,Login and access,Low,Closed,Phone,Tier 1,18.0,
+11377,2025-09-22 15:07,Login and access,Medium,Closed,Email,Tier 1,8.5,5
+11378,2025-09-22 16:18,Refund,Medium,Resolved,Chat,Billing team,19.4,3
+11379,2025-09-22 11:45,Login and access,Urgent,Closed,Email,Tier 1,0.5,4
+11380,2025-09-22 20:37,Bug report,Urgent,Closed,Email,Tier 2,13.1,4
+11381,2025-09-22 09:19,Shipping,Medium,Closed,Chat,Tier 1,15.9,
+11382,2025-09-22 07:03,Login and access,Medium,Resolved,Email,Tier 1,36.9,
+11383,2025-09-22 19:53,Login and access,Low,Closed,Email,Tier 1,11.8,3
+11384,2025-09-22 09:24,Feature request,Medium,Resolved,Phone,Product,9.8,
+11385,2025-09-23 19:13,Login and access,Low,Resolved,Phone,Tier 1,14.0,4
+11386,2025-09-23 10:39,Login and access,Low,Resolved,Chat,Tier 1,44.4,3
+11387,2025-09-23 11:50,Feature request,Low,Closed,Chat,Product,22.9,4
+11388,2025-09-23 12:14,Billing,Medium,Closed,Email,Billing team,30.3,5
+11389,2025-09-23 14:50,Login and access,Low,Resolved,Chat,Tier 1,37.9,
+11390,2025-09-23 20:26,Bug report,Urgent,Resolved,Chat,Tier 2,4.0,
+11391,2025-09-23 11:26,Feature request,High,Resolved,Chat,Product,7.2,5
+11392,2025-09-24 11:31,Feature request,High,Closed,Phone,Product,8.2,4
+11393,2025-09-24 16:56,Bug report,Medium,Resolved,Phone,Tier 2,8.0,4
+11394,2025-09-24 17:03,Feature request,Urgent,Closed,Email,Product,8.1,
+11395,2025-09-24 16:17,Shipping,Medium,Closed,Chat,Tier 1,26.0,
+11396,2025-09-24 18:26,Bug report,High,Resolved,Email,Tier 2,16.5,4
+11397,2025-09-24 07:11,Feature request,Urgent,Resolved,Chat,Product,1.7,4
+11398,2025-09-24 16:46,Billing,Medium,Closed,Phone,Billing team,11.2,
+11399,2025-09-24 13:22,Billing,Medium,Closed,Phone,Billing team,9.7,3
+11400,2025-09-24 14:28,Billing,Medium,Closed,Chat,Billing team,19.1,4
+11401,2025-09-24 17:41,Billing,Low,Closed,Email,Billing team,21.9,
+11402,2025-09-25 20:46,Bug report,High,Closed,Chat,Tier 2,9.4,4
+11403,2025-09-25 14:20,Bug report,Low,Closed,Chat,Tier 2,24.6,
+11404,2025-09-25 11:58,Login and access,Medium,Closed,Phone,Tier 1,29.7,2
+11405,2025-09-25 19:42,Shipping,Low,Resolved,Email,Tier 1,35.9,
+11406,2025-09-25 07:34,Billing,Medium,Closed,Chat,Billing team,19.1,
+11407,2025-09-25 15:24,Bug report,High,Closed,Phone,Tier 2,16.0,
+11408,2025-09-25 12:45,Feature request,Urgent,Resolved,Chat,Product,1.2,
+11409,2025-09-25 19:13,Login and access,Low,Closed,Email,Tier 1,22.7,5
+11410,2025-09-25 16:29,Billing,Medium,Closed,Chat,Billing team,36.2,4
+11411,2025-09-25 17:48,Shipping,Medium,Resolved,Email,Tier 1,31.5,
+11412,2025-09-25 20:23,Bug report,Low,Closed,Email,Tier 2,49.1,
+11413,2025-09-25 12:30,Bug report,Low,Closed,Chat,Tier 2,69.8,
+11414,2025-09-26 11:22,Shipping,Low,Closed,Chat,Tier 1,62.3,
+11415,2025-09-26 13:02,Refund,Medium,Closed,Chat,Billing team,25.3,5
+11416,2025-09-26 16:57,Billing,High,Closed,Email,Billing team,1.5,5
+11417,2025-09-26 10:17,Feature request,Urgent,Closed,Chat,Product,8.8,
+11418,2025-09-26 12:49,Login and access,Medium,Resolved,Phone,Tier 1,59.6,4
+11419,2025-09-26 20:50,Refund,Urgent,Closed,Email,Billing team,3.4,4
+11420,2025-09-26 07:20,Refund,Urgent,Closed,Email,Billing team,6.0,5
+11421,2025-09-26 07:02,Bug report,Low,Closed,Email,Tier 2,64.5,
+11422,2025-09-26 12:07,Feature request,Medium,Resolved,Email,Product,6.2,
+11423,2025-09-26 16:19,Login and access,Low,Closed,Chat,Tier 1,112.0,
+11424,2025-09-27 18:45,Feature request,Medium,Closed,Chat,Product,36.3,5
+11425,2025-09-27 19:19,Bug report,Low,Closed,Chat,Tier 2,92.3,5
+11426,2025-09-27 14:09,Login and access,High,Resolved,Phone,Tier 1,12.9,
+11427,2025-09-27 20:43,Login and access,Medium,Closed,Email,Tier 1,26.3,
+11428,2025-09-27 19:36,Login and access,Medium,Closed,Chat,Tier 1,17.3,3
+11429,2025-09-28 09:51,Shipping,Medium,Resolved,Email,Tier 1,6.1,
+11430,2025-09-28 10:56,Refund,Low,Closed,Phone,Billing team,10.5,3
+11431,2025-09-28 11:57,Feature request,Medium,Resolved,Chat,Product,17.5,
+11432,2025-09-28 18:49,Feature request,High,Closed,Email,Product,7.8,5
+11433,2025-09-28 15:38,Bug report,Medium,Closed,Email,Tier 2,23.5,
+11434,2025-09-29 20:26,Billing,High,Closed,Email,Billing team,15.8,
+11435,2025-09-29 14:18,Billing,High,Closed,Chat,Billing team,7.6,
+11436,2025-09-29 13:28,Login and access,Medium,Closed,Chat,Tier 1,21.2,3
+11437,2025-09-29 18:47,Login and access,Medium,Resolved,Email,Tier 1,2.9,
+11438,2025-09-29 19:22,Bug report,Low,Closed,Chat,Tier 2,31.7,3
+11439,2025-09-29 19:01,Billing,Medium,Resolved,Chat,Billing team,8.0,
+11440,2025-09-29 16:36,Bug report,Urgent,Closed,Chat,Tier 2,7.5,3
+11441,2025-09-29 13:32,Shipping,Medium,Closed,Chat,Tier 1,42.2,4
+11442,2025-09-29 09:40,Billing,Medium,Closed,Email,Billing team,9.9,
+11443,2025-09-29 08:40,Shipping,Medium,Closed,Email,Tier 1,20.0,3
+11444,2025-09-29 17:34,Billing,Medium,Closed,Email,Billing team,43.1,3
+11445,2025-09-29 12:27,Refund,Medium,Closed,Chat,Billing team,18.3,4
+11446,2025-09-29 16:29,Refund,Medium,Closed,Email,Billing team,8.8,5
+11447,2025-09-29 07:51,Bug report,High,Closed,Email,Tier 2,22.7,
+11448,2025-09-29 10:22,Bug report,Medium,Closed,Email,Tier 2,44.3,3
+11449,2025-09-29 12:24,Login and access,High,Resolved,Email,Tier 1,2.3,
+11450,2025-09-30 20:00,Feature request,Low,Resolved,Email,Product,33.3,4
+11451,2025-09-30 08:57,Billing,Low,Resolved,Chat,Billing team,44.9,3
+11452,2025-09-30 18:41,Shipping,High,Closed,Chat,Tier 1,8.2,4
+11453,2025-09-30 15:47,Feature request,Urgent,Closed,Email,Product,1.3,
+11454,2025-09-30 10:57,Billing,High,Resolved,Email,Billing team,5.6,4
+11455,2025-09-30 09:35,Shipping,Medium,Closed,Email,Tier 1,31.5,
+11456,2025-09-30 07:30,Login and access,High,Resolved,Chat,Tier 1,12.1,
+11457,2025-09-30 07:21,Bug report,Low,Closed,Chat,Tier 2,31.5,
+11458,2025-09-30 17:01,Login and access,Medium,Resolved,Email,Tier 1,37.6,5
+11459,2025-10-01 14:39,Billing,Medium,Closed,Chat,Billing team,24.5,4
+11460,2025-10-01 14:11,Bug report,Low,Closed,Chat,Tier 2,50.4,
+11461,2025-10-01 14:37,Login and access,Medium,Resolved,Phone,Tier 1,8.7,4
+11462,2025-10-01 10:03,Billing,High,Closed,Chat,Billing team,5.8,4
+11463,2025-10-01 19:16,Refund,Medium,Closed,Email,Billing team,30.4,4
+11464,2025-10-01 13:37,Login and access,High,Closed,Email,Tier 1,4.0,5
+11465,2025-10-01 08:09,Login and access,Medium,Resolved,Email,Tier 1,41.2,5
+11466,2025-10-01 10:28,Billing,Low,Closed,Email,Billing team,20.7,
+11467,2025-10-01 07:50,Billing,High,Resolved,Chat,Billing team,7.6,
+11468,2025-10-01 07:09,Shipping,Medium,Closed,Email,Tier 1,19.6,
+11469,2025-10-01 08:36,Shipping,Low,Closed,Phone,Tier 1,8.7,
+11470,2025-10-01 19:49,Billing,High,Closed,Chat,Billing team,8.7,
+11471,2025-10-01 16:22,Login and access,Urgent,Closed,Email,Tier 1,4.3,
+11472,2025-10-01 08:56,Login and access,Low,Closed,Email,Tier 1,4.8,
+11473,2025-10-01 18:31,Billing,Medium,Closed,Email,Billing team,14.0,
+11474,2025-10-01 13:49,Shipping,Low,Closed,Email,Tier 1,28.1,
+11475,2025-10-01 10:31,Refund,High,Closed,Phone,Billing team,9.1,4
+11476,2025-10-01 20:23,Billing,Low,Closed,Chat,Billing team,14.6,4
+11477,2025-10-01 11:33,Billing,Medium,Resolved,Email,Billing team,40.4,2
+11478,2025-10-01 13:50,Bug report,Low,Resolved,Email,Tier 2,9.4,5
+11479,2025-10-01 18:43,Billing,Low,Closed,Chat,Billing team,19.8,2
+11480,2025-10-01 20:42,Refund,Low,Closed,Email,Billing team,11.1,
+11481,2025-10-02 20:06,Billing,Low,Resolved,Email,Billing team,17.2,3
+11482,2025-10-02 20:06,Billing,Medium,Closed,Email,Billing team,49.7,
+11483,2025-10-02 12:49,Refund,Medium,Resolved,Phone,Billing team,8.7,
+11484,2025-10-02 07:57,Refund,Low,Closed,Chat,Billing team,100.3,2
+11485,2025-10-02 19:49,Billing,Medium,Closed,Email,Billing team,14.4,3
+11486,2025-10-02 16:56,Billing,Low,Resolved,Email,Billing team,75.9,
+11487,2025-10-02 07:16,Feature request,Medium,Closed,Email,Product,35.9,
+11488,2025-10-02 18:42,Login and access,Medium,Resolved,Chat,Tier 1,7.4,5
+11489,2025-10-02 16:30,Billing,High,Resolved,Chat,Billing team,11.9,5
+11490,2025-10-02 16:51,Bug report,High,Closed,Email,Tier 2,8.5,
+11491,2025-10-02 07:07,Billing,Medium,Closed,Email,Billing team,41.2,3
+11492,2025-10-02 18:51,Refund,Urgent,Resolved,Email,Billing team,8.2,
+11493,2025-10-02 16:33,Login and access,Urgent,Resolved,Chat,Tier 1,5.1,5
+11494,2025-10-02 17:02,Billing,Low,Resolved,Chat,Billing team,66.7,
+11495,2025-10-03 19:25,Billing,Medium,Closed,Email,Billing team,9.1,4
+11496,2025-10-03 16:25,Bug report,Low,Closed,Email,Tier 2,1.1,
+11497,2025-10-03 20:45,Shipping,Low,Resolved,Chat,Tier 1,53.6,4
+11498,2025-10-03 12:28,Bug report,Low,Closed,Email,Tier 2,16.5,
+11499,2025-10-03 09:13,Billing,Low,Closed,Phone,Billing team,31.3,5
+11500,2025-10-03 09:28,Feature request,Low,Resolved,Email,Product,62.5,4
+11501,2025-10-03 17:08,Shipping,High,Resolved,Email,Tier 1,2.6,4
+11502,2025-10-03 14:54,Billing,Medium,Resolved,Chat,Billing team,16.8,3
+11503,2025-10-03 15:35,Billing,Low,Closed,Chat,Billing team,55.9,
+11504,2025-10-03 16:03,Refund,Urgent,Closed,Chat,Billing team,4.4,
+11505,2025-10-03 20:17,Bug report,Medium,Closed,Email,Tier 2,26.4,
+11506,2025-10-03 13:48,Billing,High,Closed,Email,Billing team,22.0,
+11507,2025-10-03 14:28,Billing,Medium,Closed,Chat,Billing team,22.2,
+11508,2025-10-04 18:44,Refund,Low,Closed,Email,Billing team,89.6,
+11509,2025-10-04 19:21,Refund,Medium,Closed,Chat,Billing team,28.7,
+11510,2025-10-04 19:04,Refund,Medium,In progress,Email,Billing team,,
+11511,2025-10-05 20:29,Billing,Low,Closed,Email,Billing team,96.3,3
+11512,2025-10-05 17:46,Shipping,Medium,Closed,Email,Tier 1,2.5,
+11513,2025-10-05 20:38,Billing,Medium,Resolved,Chat,Billing team,12.4,4
+11514,2025-10-05 10:31,Shipping,Medium,Closed,Email,Tier 1,37.6,
+11515,2025-10-05 14:26,Billing,Medium,Resolved,Email,Billing team,12.0,4
+11516,2025-10-05 13:40,Refund,Low,Resolved,Email,Billing team,76.4,3
+11517,2025-10-05 12:47,Bug report,Medium,Closed,Email,Tier 2,114.7,
+11518,2025-10-05 09:46,Billing,Low,Resolved,Email,Billing team,116.2,3
+11519,2025-10-05 08:20,Bug report,High,Closed,Chat,Tier 2,7.7,
+11520,2025-10-05 10:52,Billing,Medium,Closed,Email,Billing team,39.2,
+11521,2025-10-06 11:57,Shipping,Low,Closed,Chat,Tier 1,42.8,3
+11522,2025-10-06 10:57,Refund,Low,Resolved,Email,Billing team,32.0,5
+11523,2025-10-06 15:27,Refund,Medium,Resolved,Chat,Billing team,18.7,
+11524,2025-10-06 15:43,Refund,Medium,Closed,Email,Billing team,30.5,
+11525,2025-10-06 16:34,Shipping,Low,Resolved,Phone,Tier 1,14.0,
+11526,2025-10-06 18:49,Shipping,Medium,Closed,Phone,Tier 1,9.7,3
+11527,2025-10-06 18:12,Billing,Medium,Closed,Email,Billing team,17.5,
+11528,2025-10-06 07:16,Billing,High,Closed,Phone,Billing team,11.7,
+11529,2025-10-06 13:19,Billing,Urgent,Closed,Chat,Billing team,2.8,4
+11530,2025-10-06 14:43,Billing,Medium,Resolved,Email,Billing team,4.0,4
+11531,2025-10-06 13:11,Refund,Urgent,Resolved,Phone,Billing team,14.4,5
+11532,2025-10-06 10:16,Billing,Low,Closed,Email,Billing team,8.2,
+11533,2025-10-06 10:52,Login and access,High,Closed,Email,Tier 1,11.9,
+11534,2025-10-07 18:37,Billing,Medium,Closed,Phone,Billing team,10.6,3
+11535,2025-10-07 09:42,Bug report,Urgent,Resolved,Email,Tier 2,12.2,5
+11536,2025-10-07 11:20,Login and access,High,Closed,Email,Tier 1,2.3,5
+11537,2025-10-07 12:02,Billing,High,Resolved,Email,Billing team,2.4,
+11538,2025-10-07 12:38,Login and access,Medium,Closed,Chat,Tier 1,21.5,
+11539,2025-10-07 19:01,Billing,Low,Closed,Chat,Billing team,35.5,2
+11540,2025-10-07 10:18,Login and access,Medium,Closed,Chat,Tier 1,21.7,
+11541,2025-10-07 09:17,Login and access,Urgent,Resolved,Chat,Tier 1,4.2,
+11542,2025-10-07 14:11,Feature request,Medium,Closed,Email,Product,12.1,4
+11543,2025-10-07 08:51,Shipping,High,Closed,Email,Tier 1,16.4,
+11544,2025-10-07 15:51,Billing,Medium,Resolved,Chat,Billing team,21.1,4
+11545,2025-10-07 18:20,Billing,Low,Closed,Email,Billing team,2.2,4
+11546,2025-10-07 15:41,Bug report,Medium,Closed,Chat,Tier 2,32.0,4
+11547,2025-10-07 17:52,Bug report,Low,Closed,Email,Tier 2,99.7,3
+11548,2025-10-08 15:09,Login and access,Medium,Closed,Phone,Tier 1,14.7,
+11549,2025-10-08 15:10,Bug report,Medium,Closed,Chat,Tier 2,29.6,
+11550,2025-10-08 13:28,Bug report,Low,Resolved,Email,Tier 2,149.8,2
+11551,2025-10-08 14:49,Billing,Low,In progress,Phone,Billing team,,
+11552,2025-10-08 12:43,Billing,Medium,Resolved,Email,Billing team,14.4,
+11553,2025-10-08 07:10,Billing,Medium,Closed,Phone,Billing team,19.2,4
+11554,2025-10-08 10:45,Bug report,Medium,Resolved,Chat,Tier 2,25.9,
+11555,2025-10-08 16:11,Billing,Urgent,Resolved,Email,Billing team,1.6,5
+11556,2025-10-08 18:59,Refund,Medium,Closed,Chat,Billing team,3.6,3
+11557,2025-10-08 07:45,Refund,Low,Resolved,Email,Billing team,22.3,
+11558,2025-10-08 16:17,Feature request,Low,Closed,Chat,Product,131.2,
+11559,2025-10-08 19:02,Billing,Urgent,Resolved,Email,Billing team,6.5,5
+11560,2025-10-08 12:02,Feature request,Low,Resolved,Email,Product,7.5,5
+11561,2025-10-08 15:46,Billing,Medium,Closed,Phone,Billing team,17.2,
+11562,2025-10-09 09:27,Login and access,Medium,Resolved,Email,Tier 1,36.4,
+11563,2025-10-09 08:54,Bug report,Medium,Closed,Email,Tier 2,17.9,5
+11564,2025-10-09 15:15,Shipping,High,Resolved,Chat,Tier 1,27.9,4
+11565,2025-10-09 18:29,Billing,Medium,Resolved,Chat,Billing team,24.3,4
+11566,2025-10-09 09:10,Login and access,Medium,Resolved,Chat,Tier 1,55.1,3
+11567,2025-10-09 14:22,Billing,Low,Closed,Chat,Billing team,63.3,4
+11568,2025-10-09 14:16,Billing,Low,Resolved,Email,Billing team,19.7,4
+11569,2025-10-09 07:18,Refund,High,Closed,Chat,Billing team,19.0,
+11570,2025-10-09 11:43,Billing,Low,Closed,Phone,Billing team,7.5,
+11571,2025-10-09 15:41,Billing,Medium,Closed,Email,Billing team,9.5,
+11572,2025-10-09 20:18,Billing,High,Closed,Chat,Billing team,4.8,
+11573,2025-10-09 15:47,Bug report,High,Resolved,Chat,Tier 2,8.3,
+11574,2025-10-09 14:31,Bug report,High,Closed,Chat,Tier 2,17.3,4
+11575,2025-10-09 15:10,Login and access,Low,Resolved,Chat,Tier 1,11.7,
+11576,2025-10-10 20:04,Shipping,Medium,Resolved,Email,Tier 1,11.1,
+11577,2025-10-10 11:35,Bug report,Medium,Closed,Email,Tier 2,23.2,
+11578,2025-10-10 10:49,Login and access,Low,Closed,Chat,Tier 1,46.4,
+11579,2025-10-10 14:40,Feature request,Medium,Closed,Chat,Product,11.4,5
+11580,2025-10-10 15:59,Feature request,High,Resolved,Email,Product,4.9,4
+11581,2025-10-10 09:30,Billing,Urgent,Resolved,Email,Billing team,1.2,
+11582,2025-10-10 16:34,Billing,Medium,In progress,Phone,Billing team,,
+11583,2025-10-10 16:04,Billing,Low,Closed,Email,Billing team,127.0,
+11584,2025-10-10 13:35,Login and access,Medium,Closed,Phone,Tier 1,54.4,
+11585,2025-10-10 17:22,Shipping,Medium,Closed,Email,Tier 1,33.8,
+11586,2025-10-10 18:56,Billing,Low,Closed,Email,Billing team,7.6,
+11587,2025-10-10 18:23,Billing,Medium,Closed,Chat,Billing team,9.8,4
+11588,2025-10-11 18:37,Login and access,Medium,Closed,Email,Tier 1,19.6,4
+11589,2025-10-11 08:10,Billing,Medium,Closed,Email,Billing team,0.9,3
+11590,2025-10-11 12:57,Shipping,High,Closed,Email,Tier 1,4.3,5
+11591,2025-10-11 15:19,Billing,Medium,Resolved,Email,Billing team,14.2,3
+11592,2025-10-11 16:03,Shipping,Low,Closed,Phone,Tier 1,41.3,4
+11593,2025-10-11 10:33,Login and access,Medium,Resolved,Email,Tier 1,18.4,5
+11594,2025-10-11 17:20,Bug report,High,Resolved,Chat,Tier 2,15.4,
+11595,2025-10-11 07:18,Refund,Low,Resolved,Chat,Billing team,25.3,
+11596,2025-10-11 16:58,Billing,Medium,Resolved,Email,Billing team,14.3,4
+11597,2025-10-11 16:46,Billing,Low,Closed,Chat,Billing team,28.6,5
+11598,2025-10-11 10:48,Refund,Low,Resolved,Email,Billing team,37.1,
+11599,2025-10-11 11:26,Bug report,Medium,Resolved,Chat,Tier 2,24.6,5
+11600,2025-10-12 17:50,Refund,High,Resolved,Chat,Billing team,3.0,
+11601,2025-10-12 07:14,Login and access,Urgent,Closed,Email,Tier 1,4.8,
+11602,2025-10-12 19:22,Bug report,Medium,Closed,Chat,Tier 2,21.3,5
+11603,2025-10-12 09:09,Bug report,Urgent,Resolved,Phone,Tier 2,1.4,
+11604,2025-10-12 17:13,Shipping,Medium,Closed,Email,Tier 1,34.5,5
+11605,2025-10-12 07:49,Billing,Low,Resolved,Email,Billing team,5.6,3
+11606,2025-10-12 09:01,Refund,Medium,Closed,Chat,Billing team,14.6,3
+11607,2025-10-12 15:50,Bug report,Medium,Resolved,Phone,Tier 2,17.6,5
+11608,2025-10-12 20:15,Billing,High,Resolved,Email,Billing team,10.7,
+11609,2025-10-12 11:12,Billing,Low,Closed,Email,Billing team,46.6,3
+11610,2025-10-13 14:43,Shipping,Medium,Closed,Email,Tier 1,51.2,2
+11611,2025-10-13 07:25,Billing,Medium,Closed,Email,Billing team,24.9,3
+11612,2025-10-13 13:45,Billing,Medium,Resolved,Email,Billing team,5.2,
+11613,2025-10-13 14:52,Billing,Low,Closed,Chat,Billing team,10.8,
+11614,2025-10-13 15:00,Bug report,High,Resolved,Chat,Tier 2,13.3,
+11615,2025-10-13 11:46,Feature request,Low,Closed,Email,Product,18.3,4
+11616,2025-10-13 13:53,Billing,High,Resolved,Email,Billing team,10.5,
+11617,2025-10-13 10:14,Bug report,Low,Resolved,Chat,Tier 2,47.5,3
+11618,2025-10-13 15:38,Bug report,Low,Closed,Chat,Tier 2,38.1,
+11619,2025-10-13 08:17,Billing,Medium,Resolved,Email,Billing team,9.6,
+11620,2025-10-14 19:29,Billing,High,Closed,Email,Billing team,5.5,3
+11621,2025-10-14 09:38,Feature request,Medium,Closed,Chat,Product,71.7,
+11622,2025-10-14 08:03,Billing,High,Resolved,Phone,Billing team,2.4,3
+11623,2025-10-14 18:02,Bug report,High,Resolved,Email,Tier 2,2.7,4
+11624,2025-10-14 10:34,Bug report,High,Resolved,Email,Tier 2,16.3,
+11625,2025-10-14 18:04,Bug report,Medium,Closed,Chat,Tier 2,61.9,3
+11626,2025-10-14 20:28,Shipping,Medium,Closed,Email,Tier 1,16.0,
+11627,2025-10-14 16:17,Billing,High,In progress,Chat,Billing team,,
+11628,2025-10-14 20:48,Login and access,Low,Closed,Email,Tier 1,23.2,4
+11629,2025-10-14 08:07,Billing,High,Closed,Email,Billing team,21.1,2
+11630,2025-10-14 09:53,Billing,Low,Closed,Phone,Billing team,59.0,4
+11631,2025-10-14 20:21,Login and access,Low,Closed,Email,Tier 1,8.4,
+11632,2025-10-14 20:40,Shipping,Medium,Closed,Phone,Tier 1,7.1,
+11633,2025-10-15 08:02,Shipping,Medium,Closed,Chat,Tier 1,26.6,
+11634,2025-10-15 14:37,Billing,Low,Closed,Email,Billing team,101.2,2
+11635,2025-10-15 14:43,Bug report,Low,Resolved,Chat,Tier 2,54.9,4
+11636,2025-10-15 17:48,Billing,High,Resolved,Phone,Billing team,9.0,3
+11637,2025-10-15 19:43,Feature request,Low,Resolved,Phone,Product,14.9,4
+11638,2025-10-15 17:24,Bug report,Low,Closed,Email,Tier 2,41.6,4
+11639,2025-10-15 19:39,Billing,Low,Closed,Email,Billing team,101.8,3
+11640,2025-10-15 19:25,Billing,Medium,Closed,Email,Billing team,30.3,
+11641,2025-10-15 20:58,Billing,Medium,Closed,Email,Billing team,8.2,
+11642,2025-10-15 10:36,Refund,Medium,Resolved,Chat,Billing team,14.9,
+11643,2025-10-16 12:54,Billing,High,Closed,Email,Billing team,14.7,3
+11644,2025-10-16 08:10,Login and access,Low,Resolved,Email,Tier 1,12.2,4
+11645,2025-10-16 14:14,Billing,Medium,Resolved,Chat,Billing team,15.9,5
+11646,2025-10-16 15:21,Bug report,High,Resolved,Phone,Tier 2,19.5,
+11647,2025-10-16 16:26,Bug report,Low,Resolved,Chat,Tier 2,23.2,4
+11648,2025-10-16 14:38,Billing,High,Closed,Phone,Billing team,1.7,
+11649,2025-10-16 07:19,Billing,Low,Closed,Email,Billing team,6.2,
+11650,2025-10-16 19:22,Shipping,High,Closed,Email,Tier 1,9.1,
+11651,2025-10-16 19:09,Login and access,Urgent,Closed,Email,Tier 1,3.3,
+11652,2025-10-16 16:22,Login and access,Low,Closed,Chat,Tier 1,77.4,
+11653,2025-10-16 14:13,Bug report,Low,Resolved,Chat,Tier 2,14.9,3
+11654,2025-10-16 10:51,Feature request,Medium,Closed,Chat,Product,11.1,
+11655,2025-10-16 14:09,Billing,Low,Resolved,Email,Billing team,12.9,2
+11656,2025-10-16 17:10,Bug report,Low,Resolved,Email,Tier 2,62.1,
+11657,2025-10-16 11:32,Bug report,Low,Closed,Email,Tier 2,65.0,3
+11658,2025-10-17 14:01,Refund,High,Closed,Chat,Billing team,1.0,5
+11659,2025-10-17 14:40,Login and access,Low,Closed,Phone,Tier 1,27.7,
+11660,2025-10-17 20:23,Shipping,Medium,Resolved,Chat,Tier 1,51.7,4
+11661,2025-10-17 08:35,Bug report,Medium,Closed,Email,Tier 2,10.6,
+11662,2025-10-17 17:26,Refund,Medium,Closed,Chat,Billing team,23.5,4
+11663,2025-10-17 10:54,Shipping,Low,Closed,Chat,Tier 1,61.7,
+11664,2025-10-17 07:19,Login and access,Medium,Closed,Chat,Tier 1,29.6,
+11665,2025-10-17 20:31,Billing,Medium,Closed,Chat,Billing team,9.9,
+11666,2025-10-17 19:10,Login and access,Medium,Closed,Phone,Tier 1,10.5,5
+11667,2025-10-17 10:53,Billing,Medium,Resolved,Email,Billing team,89.7,3
+11668,2025-10-17 17:51,Billing,High,Resolved,Email,Billing team,4.7,
+11669,2025-10-18 20:51,Billing,High,Closed,Chat,Billing team,8.5,4
+11670,2025-10-18 14:40,Bug report,Medium,Closed,Chat,Tier 2,151.0,
+11671,2025-10-18 13:11,Shipping,Medium,Closed,Email,Tier 1,22.9,
+11672,2025-10-18 17:22,Shipping,Low,Closed,Email,Tier 1,25.9,
+11673,2025-10-18 10:18,Billing,Medium,Closed,Chat,Billing team,34.0,
+11674,2025-10-18 16:40,Refund,Medium,Closed,Chat,Billing team,3.8,4
+11675,2025-10-18 16:47,Billing,Low,Closed,Phone,Billing team,23.4,
+11676,2025-10-19 07:54,Refund,Low,Closed,Phone,Billing team,8.8,
+11677,2025-10-19 12:25,Shipping,Medium,Closed,Email,Tier 1,15.4,
+11678,2025-10-19 08:38,Bug report,Medium,Resolved,Email,Tier 2,10.9,
+11679,2025-10-19 12:19,Billing,Medium,Resolved,Email,Billing team,5.7,4
+11680,2025-10-19 16:56,Feature request,Medium,Closed,Email,Product,23.8,4
+11681,2025-10-19 17:53,Billing,High,Closed,Chat,Billing team,26.1,3
+11682,2025-10-19 17:54,Feature request,Low,Resolved,Chat,Product,23.9,4
+11683,2025-10-19 09:22,Refund,High,Resolved,Email,Billing team,13.2,
+11684,2025-10-19 20:25,Billing,Medium,Closed,Email,Billing team,13.7,3
+11685,2025-10-19 08:11,Bug report,Urgent,Closed,Email,Tier 2,0.6,
+11686,2025-10-20 15:07,Refund,Medium,Closed,Email,Billing team,19.7,
+11687,2025-10-20 13:00,Billing,High,Closed,Email,Billing team,31.9,
+11688,2025-10-20 11:25,Refund,Low,Resolved,Phone,Billing team,45.7,
+11689,2025-10-20 15:28,Feature request,Low,Resolved,Email,Product,5.6,5
+11690,2025-10-20 12:42,Billing,Medium,Resolved,Chat,Billing team,30.9,4
+11691,2025-10-20 07:44,Login and access,Medium,Closed,Email,Tier 1,13.3,4
+11692,2025-10-20 10:14,Feature request,Low,Closed,Chat,Product,3.0,5
+11693,2025-10-20 16:14,Shipping,High,Resolved,Chat,Tier 1,18.5,4
+11694,2025-10-20 07:06,Feature request,Medium,Closed,Email,Product,17.7,4
+11695,2025-10-20 17:22,Billing,Medium,Resolved,Email,Billing team,16.0,5
+11696,2025-10-20 07:09,Bug report,Low,Resolved,Email,Tier 2,131.7,
+11697,2025-10-20 20:59,Billing,Low,Closed,Email,Billing team,27.2,
+11698,2025-10-20 16:52,Billing,Medium,Resolved,Chat,Billing team,21.0,
+11699,2025-10-20 13:44,Bug report,Urgent,Resolved,Email,Tier 2,9.9,5
+11700,2025-10-20 13:38,Billing,Low,Resolved,Chat,Billing team,68.3,3
+11701,2025-10-20 17:55,Bug report,Medium,Closed,Phone,Tier 2,46.2,3
+11702,2025-10-21 15:24,Billing,High,Closed,Email,Billing team,7.9,3
+11703,2025-10-21 18:06,Shipping,Urgent,Resolved,Email,Tier 1,3.4,
+11704,2025-10-21 11:56,Billing,High,Resolved,Email,Billing team,6.6,3
+11705,2025-10-21 18:54,Billing,Medium,Resolved,Chat,Billing team,7.3,
+11706,2025-10-21 08:29,Shipping,Low,Closed,Chat,Tier 1,10.1,5
+11707,2025-10-21 08:07,Bug report,Medium,Closed,Chat,Tier 2,17.6,
+11708,2025-10-21 10:24,Billing,Medium,Closed,Email,Billing team,1.5,4
+11709,2025-10-21 13:35,Billing,Urgent,Closed,Email,Billing team,4.2,
+11710,2025-10-21 17:07,Billing,Low,Closed,Phone,Billing team,46.3,4
+11711,2025-10-21 16:45,Billing,High,Closed,Chat,Billing team,3.8,
+11712,2025-10-21 09:15,Billing,High,Closed,Email,Billing team,1.0,
+11713,2025-10-21 09:40,Billing,Medium,Closed,Email,Billing team,22.6,
+11714,2025-10-21 08:01,Feature request,Medium,Resolved,Email,Product,21.8,5
+11715,2025-10-21 09:00,Refund,Medium,Resolved,Chat,Billing team,18.0,3
+11716,2025-10-21 19:21,Billing,Low,Closed,Email,Billing team,27.4,
+11717,2025-10-21 20:27,Feature request,Low,Resolved,Phone,Product,59.1,
+11718,2025-10-21 10:10,Billing,Medium,Resolved,Email,Billing team,14.8,
+11719,2025-10-21 19:15,Feature request,Medium,Closed,Email,Product,11.1,4
+11720,2025-10-21 11:12,Billing,High,Resolved,Chat,Billing team,12.5,
+11721,2025-10-21 19:36,Login and access,Low,Resolved,Email,Tier 1,61.1,
+11722,2025-10-21 15:18,Billing,Low,Resolved,Email,Billing team,17.4,3
+11723,2025-10-21 13:15,Bug report,Low,Closed,Chat,Tier 2,16.6,
+11724,2025-10-21 14:43,Billing,Medium,Closed,Phone,Billing team,10.8,4
+11725,2025-10-22 11:20,Refund,Medium,Closed,Chat,Billing team,28.0,3
+11726,2025-10-22 08:28,Refund,Low,Closed,Email,Billing team,20.1,
+11727,2025-10-22 15:29,Refund,Medium,Resolved,Email,Billing team,9.6,5
+11728,2025-10-22 12:28,Login and access,High,Closed,Email,Tier 1,1.0,4
+11729,2025-10-22 16:43,Billing,Low,Closed,Email,Billing team,64.9,2
+11730,2025-10-22 16:10,Refund,Medium,Closed,Chat,Billing team,29.0,3
+11731,2025-10-22 14:20,Shipping,Low,Resolved,Chat,Tier 1,9.0,
+11732,2025-10-22 16:38,Bug report,Medium,Closed,Chat,Tier 2,38.9,3
+11733,2025-10-22 07:17,Refund,Medium,Resolved,Chat,Billing team,16.1,4
+11734,2025-10-22 14:30,Shipping,Urgent,Resolved,Chat,Tier 1,2.4,5
+11735,2025-10-22 08:18,Shipping,High,Closed,Email,Tier 1,18.0,4
+11736,2025-10-22 07:47,Bug report,High,Resolved,Email,Tier 2,41.4,
+11737,2025-10-22 20:51,Shipping,Low,Closed,Email,Tier 1,11.2,
+11738,2025-10-22 20:38,Bug report,Medium,Closed,Email,Tier 2,11.4,
+11739,2025-10-23 18:19,Bug report,Medium,Closed,Email,Tier 2,13.1,5
+11740,2025-10-23 16:54,Feature request,Low,Closed,Chat,Product,38.6,
+11741,2025-10-23 19:08,Billing,Medium,Closed,Email,Billing team,22.8,
+11742,2025-10-23 08:44,Billing,Low,Resolved,Phone,Billing team,35.4,
+11743,2025-10-23 14:35,Login and access,Low,Resolved,Email,Tier 1,69.3,5
+11744,2025-10-23 10:50,Bug report,Low,Closed,Email,Tier 2,26.4,
+11745,2025-10-23 16:32,Billing,Low,Resolved,Email,Billing team,4.3,
+11746,2025-10-23 15:18,Refund,Medium,In progress,Email,Billing team,,
+11747,2025-10-23 18:33,Billing,Low,Closed,Email,Billing team,36.9,3
+11748,2025-10-23 19:11,Bug report,Low,Closed,Chat,Tier 2,75.2,5
+11749,2025-10-23 20:37,Billing,Low,Resolved,Chat,Billing team,138.3,
+11750,2025-10-23 14:32,Billing,Urgent,Closed,Email,Billing team,0.5,5
+11751,2025-10-23 09:54,Shipping,Urgent,Resolved,Email,Tier 1,1.7,
+11752,2025-10-23 15:27,Feature request,Low,Closed,Chat,Product,34.3,5
+11753,2025-10-23 08:27,Shipping,Low,Resolved,Email,Tier 1,40.0,
+11754,2025-10-23 18:49,Refund,Low,Closed,Chat,Billing team,20.5,
+11755,2025-10-23 20:59,Billing,Low,Resolved,Chat,Billing team,74.0,4
+11756,2025-10-23 12:00,Login and access,High,Closed,Chat,Tier 1,6.1,
+11757,2025-10-23 16:58,Shipping,High,Resolved,Chat,Tier 1,5.1,
+11758,2025-10-23 17:35,Bug report,Low,Resolved,Phone,Tier 2,94.6,
+11759,2025-10-23 15:13,Bug report,Medium,Closed,Chat,Tier 2,54.2,
+11760,2025-10-23 07:42,Billing,Urgent,Closed,Email,Billing team,1.7,
+11761,2025-10-23 13:46,Billing,High,Resolved,Phone,Billing team,16.9,4
+11762,2025-10-23 18:33,Login and access,High,Resolved,Phone,Tier 1,1.6,5
+11763,2025-10-24 07:23,Billing,Low,Resolved,Email,Billing team,32.7,2
+11764,2025-10-24 15:22,Billing,Urgent,Closed,Email,Billing team,1.9,
+11765,2025-10-24 18:11,Billing,Medium,Closed,Chat,Billing team,15.3,3
+11766,2025-10-24 15:35,Bug report,High,Closed,Chat,Tier 2,11.2,3
+11767,2025-10-24 18:27,Bug report,Urgent,Resolved,Chat,Tier 2,1.1,
+11768,2025-10-24 19:55,Billing,Medium,Closed,Chat,Billing team,15.0,4
+11769,2025-10-24 16:31,Billing,Medium,Resolved,Phone,Billing team,31.0,3
+11770,2025-10-24 10:00,Billing,Medium,Closed,Phone,Billing team,34.0,3
+11771,2025-10-24 12:57,Shipping,High,Closed,Email,Tier 1,9.5,
+11772,2025-10-24 09:25,Billing,Low,Closed,Email,Billing team,15.9,3
+11773,2025-10-24 18:15,Bug report,Urgent,Closed,Chat,Tier 2,4.3,
+11774,2025-10-24 18:27,Billing,Medium,Closed,Chat,Billing team,21.0,5
+11775,2025-10-25 07:46,Billing,Low,Resolved,Email,Billing team,15.9,3
+11776,2025-10-25 17:40,Feature request,High,Closed,Phone,Product,3.4,5
+11777,2025-10-25 18:55,Billing,Urgent,Closed,Chat,Billing team,3.3,
+11778,2025-10-25 09:04,Billing,High,Closed,Email,Billing team,4.0,
+11779,2025-10-25 19:29,Billing,High,Closed,Email,Billing team,27.5,
+11780,2025-10-25 16:57,Bug report,Low,Closed,Email,Tier 2,122.1,
+11781,2025-10-25 13:28,Shipping,Medium,Resolved,Chat,Tier 1,18.6,
+11782,2025-10-25 09:05,Feature request,Low,Closed,Phone,Product,48.8,5
+11783,2025-10-25 09:16,Shipping,High,Closed,Email,Tier 1,24.3,4
+11784,2025-10-25 16:07,Billing,Medium,Resolved,Phone,Billing team,29.2,
+11785,2025-10-25 12:27,Feature request,Low,Closed,Chat,Product,22.7,4
+11786,2025-10-25 17:22,Login and access,Low,Resolved,Phone,Tier 1,44.0,2
+11787,2025-10-25 17:46,Refund,Urgent,Closed,Chat,Billing team,0.5,5
+11788,2025-10-26 09:36,Billing,High,Closed,Email,Billing team,11.9,
+11789,2025-10-26 10:34,Shipping,Medium,Resolved,Chat,Tier 1,56.6,5
+11790,2025-10-26 20:21,Shipping,Medium,Closed,Chat,Tier 1,19.1,
+11791,2025-10-27 20:54,Shipping,High,Closed,Email,Tier 1,19.6,
+11792,2025-10-27 19:57,Bug report,High,Closed,Email,Tier 2,1.8,5
+11793,2025-10-27 09:00,Login and access,High,Resolved,Email,Tier 1,12.4,
+11794,2025-10-27 16:38,Login and access,Medium,Closed,Chat,Tier 1,6.9,
+11795,2025-10-27 11:45,Billing,Medium,Closed,Phone,Billing team,18.4,
+11796,2025-10-27 19:10,Billing,Low,Closed,Phone,Billing team,14.6,4
+11797,2025-10-27 13:39,Feature request,Low,Closed,Email,Product,50.7,
+11798,2025-10-27 10:12,Login and access,Medium,Closed,Chat,Tier 1,19.7,
+11799,2025-10-27 20:26,Feature request,Medium,Resolved,Chat,Product,15.0,
+11800,2025-10-27 14:20,Billing,High,Closed,Email,Billing team,4.9,
+11801,2025-10-27 17:24,Shipping,High,Closed,Phone,Tier 1,10.5,
+11802,2025-10-27 15:53,Shipping,Medium,Resolved,Chat,Tier 1,21.0,5
+11803,2025-10-27 15:25,Billing,Medium,In progress,Phone,Billing team,,
+11804,2025-10-27 09:10,Shipping,Low,In progress,Email,Tier 1,,
+11805,2025-10-27 10:13,Login and access,Medium,Resolved,Email,Tier 1,16.9,3
+11806,2025-10-27 10:13,Login and access,High,Closed,Email,Tier 1,8.4,5
+11807,2025-10-27 10:58,Shipping,Low,Closed,Email,Tier 1,7.2,4
+11808,2025-10-27 16:44,Billing,Low,Closed,Chat,Billing team,63.2,
+11809,2025-10-27 19:18,Billing,Low,Resolved,Chat,Billing team,30.0,
+11810,2025-10-28 12:21,Billing,Low,Closed,Email,Billing team,44.4,
+11811,2025-10-28 16:02,Bug report,High,Closed,Email,Tier 2,4.0,5
+11812,2025-10-28 09:10,Login and access,High,Closed,Chat,Tier 1,17.2,
+11813,2025-10-28 08:36,Bug report,Medium,Closed,Email,Tier 2,10.6,
+11814,2025-10-28 12:28,Refund,Low,Resolved,Chat,Billing team,14.2,5
+11815,2025-10-28 12:00,Login and access,High,Resolved,Chat,Tier 1,9.4,
+11816,2025-10-28 14:17,Login and access,Medium,Resolved,Email,Tier 1,28.0,4
+11817,2025-10-28 14:23,Billing,Low,Resolved,Phone,Billing team,3.9,
+11818,2025-10-28 20:47,Billing,Low,Closed,Email,Billing team,9.0,
+11819,2025-10-28 08:07,Shipping,Low,Closed,Email,Tier 1,29.3,4
+11820,2025-10-28 18:35,Shipping,Medium,Resolved,Phone,Tier 1,10.5,
+11821,2025-10-28 20:11,Billing,High,Resolved,Email,Billing team,17.0,4
+11822,2025-10-28 18:18,Billing,High,Resolved,Chat,Billing team,4.1,5
+11823,2025-10-28 19:59,Billing,Medium,Resolved,Email,Billing team,23.5,4
+11824,2025-10-28 11:56,Bug report,Low,Closed,Phone,Tier 2,76.0,
+11825,2025-10-28 18:10,Billing,High,Closed,Chat,Billing team,14.1,3
+11826,2025-10-28 10:30,Billing,Urgent,Closed,Phone,Billing team,7.3,
+11827,2025-10-28 13:05,Shipping,Medium,Closed,Chat,Tier 1,10.4,5
+11828,2025-10-29 12:28,Billing,High,Closed,Phone,Billing team,11.0,3
+11829,2025-10-29 17:26,Billing,Medium,Closed,Email,Billing team,12.4,4
+11830,2025-10-29 14:43,Billing,Medium,Resolved,Chat,Billing team,26.8,3
+11831,2025-10-29 13:23,Billing,Low,Resolved,Chat,Billing team,27.3,
+11832,2025-10-29 19:50,Login and access,Low,Resolved,Email,Tier 1,27.6,
+11833,2025-10-29 13:19,Bug report,Low,Closed,Chat,Tier 2,53.1,3
+11834,2025-10-29 09:26,Billing,Medium,Closed,Chat,Billing team,59.1,
+11835,2025-10-29 16:35,Refund,Urgent,Resolved,Email,Billing team,5.3,
+11836,2025-10-29 11:14,Bug report,Low,Closed,Phone,Tier 2,28.8,3
+11837,2025-10-29 09:33,Billing,Low,Resolved,Email,Billing team,22.4,
+11838,2025-10-29 18:23,Billing,Low,Closed,Email,Billing team,112.6,
+11839,2025-10-29 14:49,Refund,Low,Closed,Email,Billing team,100.0,2
+11840,2025-10-29 13:36,Billing,Medium,Resolved,Email,Billing team,19.2,
+11841,2025-10-29 20:43,Feature request,Medium,In progress,Chat,Product,,
+11842,2025-10-30 19:54,Login and access,Medium,Resolved,Chat,Tier 1,12.9,4
+11843,2025-10-30 13:37,Bug report,Medium,In progress,Chat,Tier 2,,
+11844,2025-10-30 10:19,Refund,High,Resolved,Chat,Billing team,21.5,4
+11845,2025-10-30 20:52,Bug report,Low,Closed,Email,Tier 2,53.1,4
+11846,2025-10-30 15:38,Billing,Low,Closed,Email,Billing team,53.0,3
+11847,2025-10-30 14:31,Bug report,High,Closed,Email,Tier 2,30.4,4
+11848,2025-10-30 08:55,Shipping,Low,Closed,Chat,Tier 1,68.9,
+11849,2025-10-30 13:25,Bug report,Urgent,Resolved,Email,Tier 2,2.2,
+11850,2025-10-30 17:05,Login and access,Low,Closed,Phone,Tier 1,23.7,3
+11851,2025-10-30 10:10,Shipping,Medium,Resolved,Chat,Tier 1,33.6,3
+11852,2025-10-30 11:57,Bug report,Medium,Resolved,Email,Tier 2,37.8,
+11853,2025-10-31 20:27,Feature request,Low,Closed,Email,Product,56.5,3
+11854,2025-10-31 10:02,Login and access,Low,Closed,Email,Tier 1,11.3,
+11855,2025-10-31 18:54,Login and access,Medium,Closed,Email,Tier 1,33.5,
+11856,2025-10-31 17:56,Billing,Urgent,Resolved,Email,Billing team,5.0,
+11857,2025-10-31 17:02,Feature request,Low,Resolved,Email,Product,47.3,3
+11858,2025-10-31 18:19,Billing,High,Closed,Email,Billing team,19.2,
+11859,2025-10-31 07:26,Billing,Medium,In progress,Email,Billing team,,
+11860,2025-10-31 11:19,Bug report,Low,Closed,Chat,Tier 2,42.4,
+11861,2025-10-31 14:45,Shipping,Medium,Closed,Email,Tier 1,28.7,4
+11862,2025-10-31 19:47,Billing,High,Resolved,Email,Billing team,0.6,
+11863,2025-10-31 12:13,Shipping,Medium,Resolved,Phone,Tier 1,9.3,5
+11864,2025-10-31 07:14,Shipping,High,Closed,Chat,Tier 1,2.0,4
+11865,2025-11-01 13:14,Refund,Medium,Closed,Chat,Billing team,18.1,
+11866,2025-11-01 10:29,Bug report,High,Closed,Chat,Tier 2,23.4,4
+11867,2025-11-01 14:02,Bug report,Medium,Closed,Email,Tier 2,65.4,3
+11868,2025-11-01 19:58,Shipping,Medium,Closed,Email,Tier 1,6.6,4
+11869,2025-11-01 13:23,Shipping,Medium,Resolved,Email,Tier 1,15.1,5
+11870,2025-11-02 09:52,Shipping,Medium,Closed,Chat,Tier 1,8.7,4
+11871,2025-11-02 15:41,Bug report,Medium,Closed,Chat,Tier 2,17.3,
+11872,2025-11-02 17:16,Feature request,Medium,Closed,Chat,Product,1.6,4
+11873,2025-11-02 10:35,Bug report,Medium,Closed,Email,Tier 2,42.7,
+11874,2025-11-02 16:44,Billing,Medium,Closed,Chat,Billing team,5.5,5
+11875,2025-11-02 07:01,Billing,Medium,Closed,Phone,Billing team,15.4,5
+11876,2025-11-03 15:44,Billing,Medium,Closed,Email,Billing team,9.2,
+11877,2025-11-03 20:53,Shipping,Medium,Resolved,Chat,Tier 1,7.5,4
+11878,2025-11-03 07:43,Bug report,Medium,Closed,Email,Tier 2,29.1,
+11879,2025-11-03 19:39,Feature request,High,Resolved,Chat,Product,5.2,
+11880,2025-11-03 20:59,Login and access,Urgent,Resolved,Email,Tier 1,1.3,
+11881,2025-11-03 09:31,Login and access,Medium,Closed,Email,Tier 1,4.0,5
+11882,2025-11-03 18:34,Bug report,Medium,Closed,Email,Tier 2,33.3,5
+11883,2025-11-03 10:51,Billing,High,Resolved,Email,Billing team,22.2,4
+11884,2025-11-03 10:28,Billing,Medium,Closed,Chat,Billing team,40.5,5
+11885,2025-11-03 16:24,Login and access,Medium,Closed,Email,Tier 1,68.8,3
+11886,2025-11-03 16:55,Billing,High,Closed,Email,Billing team,11.6,4
+11887,2025-11-03 17:10,Billing,Medium,Closed,Email,Billing team,71.1,4
+11888,2025-11-03 09:58,Feature request,Medium,Resolved,Email,Product,12.2,5
+11889,2025-11-03 13:04,Bug report,Medium,Closed,Email,Tier 2,8.2,
+11890,2025-11-03 10:19,Bug report,High,Resolved,Email,Tier 2,12.2,
+11891,2025-11-04 14:17,Login and access,Low,Closed,Email,Tier 1,54.4,
+11892,2025-11-04 16:31,Billing,Low,Closed,Email,Billing team,9.7,3
+11893,2025-11-04 18:00,Feature request,Medium,Resolved,Chat,Product,14.8,5
+11894,2025-11-04 17:28,Refund,High,Resolved,Email,Billing team,10.7,5
+11895,2025-11-04 08:00,Bug report,Low,Closed,Phone,Tier 2,66.4,2
+11896,2025-11-04 19:25,Shipping,High,Closed,Phone,Tier 1,7.8,
+11897,2025-11-04 19:00,Login and access,High,Closed,Email,Tier 1,2.3,
+11898,2025-11-04 09:42,Feature request,Medium,Resolved,Email,Product,21.3,
+11899,2025-11-04 07:00,Shipping,High,Closed,Email,Tier 1,21.2,5
+11900,2025-11-04 07:32,Billing,Medium,Closed,Email,Billing team,51.8,5
+11901,2025-11-04 18:26,Billing,Low,Closed,Chat,Billing team,22.7,4
+11902,2025-11-04 18:39,Login and access,Low,Resolved,Phone,Tier 1,52.1,4
+11903,2025-11-04 16:05,Billing,Low,Resolved,Email,Billing team,57.8,3
+11904,2025-11-04 10:00,Bug report,High,Resolved,Chat,Tier 2,19.0,4
+11905,2025-11-04 09:39,Billing,High,Closed,Chat,Billing team,2.6,5
+11906,2025-11-04 09:12,Feature request,Low,Closed,Email,Product,57.5,3
+11907,2025-11-04 11:55,Login and access,Low,Resolved,Chat,Tier 1,25.8,
+11908,2025-11-04 12:13,Login and access,Medium,Closed,Chat,Tier 1,95.6,3
+11909,2025-11-05 17:29,Billing,Low,Closed,Phone,Billing team,72.9,
+11910,2025-11-05 07:19,Bug report,High,Closed,Email,Tier 2,8.3,5
+11911,2025-11-05 14:24,Billing,High,Resolved,Email,Billing team,12.3,5
+11912,2025-11-05 11:27,Login and access,Low,Closed,Email,Tier 1,14.3,4
+11913,2025-11-05 19:31,Billing,Low,Closed,Chat,Billing team,54.4,4
+11914,2025-11-05 10:19,Billing,Low,Closed,Email,Billing team,55.1,
+11915,2025-11-05 11:41,Feature request,Medium,Resolved,Email,Product,21.1,
+11916,2025-11-05 08:04,Shipping,High,Closed,Phone,Tier 1,4.6,
+11917,2025-11-05 14:06,Bug report,Medium,Closed,Chat,Tier 2,20.6,4
+11918,2025-11-05 11:25,Shipping,High,Resolved,Chat,Tier 1,9.3,5
+11919,2025-11-05 10:25,Login and access,High,Resolved,Email,Tier 1,4.5,
+11920,2025-11-05 18:06,Billing,Urgent,Closed,Chat,Billing team,1.1,4
+11921,2025-11-05 10:54,Refund,Medium,Closed,Chat,Billing team,39.9,4
+11922,2025-11-05 07:32,Billing,Medium,Closed,Phone,Billing team,40.5,
+11923,2025-11-05 08:16,Refund,Low,Resolved,Chat,Billing team,54.3,
+11924,2025-11-05 20:49,Bug report,Medium,Resolved,Email,Tier 2,39.7,
+11925,2025-11-06 14:10,Shipping,Medium,Closed,Chat,Tier 1,1.3,4
+11926,2025-11-06 20:38,Login and access,Low,Closed,Chat,Tier 1,108.8,3
+11927,2025-11-06 19:42,Bug report,Medium,Resolved,Phone,Tier 2,20.3,3
+11928,2025-11-06 20:20,Refund,Low,Resolved,Chat,Billing team,16.7,
+11929,2025-11-06 16:36,Feature request,Low,Closed,Phone,Product,54.3,4
+11930,2025-11-06 15:01,Bug report,Medium,Closed,Email,Tier 2,26.9,
+11931,2025-11-06 18:27,Billing,Medium,Resolved,Chat,Billing team,10.0,5
+11932,2025-11-06 07:51,Refund,Medium,Closed,Chat,Billing team,15.2,4
+11933,2025-11-06 18:08,Shipping,Urgent,Resolved,Chat,Tier 1,4.0,5
+11934,2025-11-06 07:54,Billing,Medium,Closed,Chat,Billing team,18.4,3
+11935,2025-11-06 10:49,Bug report,Low,Resolved,Chat,Tier 2,24.5,4
+11936,2025-11-07 08:10,Feature request,Low,Resolved,Chat,Product,44.3,
+11937,2025-11-07 08:47,Billing,Low,Closed,Email,Billing team,60.8,5
+11938,2025-11-07 14:10,Feature request,Medium,Closed,Chat,Product,23.0,3
+11939,2025-11-07 16:31,Login and access,Urgent,Resolved,Chat,Tier 1,4.8,
+11940,2025-11-07 20:17,Bug report,Medium,Resolved,Chat,Tier 2,47.4,3
+11941,2025-11-07 08:31,Bug report,Medium,Resolved,Phone,Tier 2,10.9,4
+11942,2025-11-07 12:33,Shipping,Low,Resolved,Email,Tier 1,25.2,4
+11943,2025-11-08 16:03,Bug report,High,Closed,Chat,Tier 2,1.4,
+11944,2025-11-08 14:29,Bug report,Medium,Resolved,Chat,Tier 2,33.1,
+11945,2025-11-08 18:57,Shipping,Low,Resolved,Email,Tier 1,35.9,3
+11946,2025-11-08 11:55,Bug report,High,Resolved,Email,Tier 2,24.8,
+11947,2025-11-08 18:51,Billing,Low,Resolved,Email,Billing team,66.1,
+11948,2025-11-09 12:26,Login and access,Low,Closed,Phone,Tier 1,35.8,4
+11949,2025-11-09 18:10,Refund,Medium,Closed,Email,Billing team,51.2,4
+11950,2025-11-09 19:37,Billing,Medium,Resolved,Chat,Billing team,13.6,5
+11951,2025-11-09 13:10,Refund,High,Closed,Chat,Billing team,8.3,5
+11952,2025-11-09 17:18,Bug report,Low,Resolved,Phone,Tier 2,122.9,2
+11953,2025-11-09 20:08,Refund,Low,Closed,Chat,Billing team,39.0,5
+11954,2025-11-09 17:34,Billing,Low,Resolved,Chat,Billing team,81.3,
+11955,2025-11-09 07:59,Bug report,Medium,Resolved,Email,Tier 2,11.4,
+11956,2025-11-09 17:12,Billing,Medium,Resolved,Phone,Billing team,23.2,4
+11957,2025-11-09 13:39,Login and access,Medium,Closed,Chat,Tier 1,22.4,4
+11958,2025-11-09 13:45,Billing,High,Closed,Email,Billing team,23.4,
+11959,2025-11-09 12:36,Billing,Medium,Closed,Email,Billing team,15.0,4
+11960,2025-11-09 11:59,Login and access,High,Closed,Email,Tier 1,6.5,4
+11961,2025-11-09 09:28,Login and access,High,Closed,Phone,Tier 1,4.0,5
+11962,2025-11-10 17:26,Refund,Medium,Resolved,Email,Billing team,18.8,5
+11963,2025-11-10 10:07,Refund,Urgent,Closed,Email,Billing team,3.1,
+11964,2025-11-10 15:57,Feature request,Medium,Resolved,Email,Product,6.1,5
+11965,2025-11-10 13:03,Login and access,Medium,Resolved,Chat,Tier 1,8.6,
+11966,2025-11-10 19:01,Refund,Medium,Resolved,Email,Billing team,5.8,5
+11967,2025-11-10 09:17,Billing,Medium,Closed,Chat,Billing team,6.3,5
+11968,2025-11-10 20:01,Billing,Low,Closed,Email,Billing team,63.4,
+11969,2025-11-11 12:08,Login and access,Low,Resolved,Phone,Tier 1,90.5,
+11970,2025-11-11 17:41,Login and access,Medium,Closed,Email,Tier 1,16.6,
+11971,2025-11-11 08:58,Billing,High,Closed,Chat,Billing team,26.0,
+11972,2025-11-11 16:46,Login and access,High,Closed,Email,Tier 1,6.4,4
+11973,2025-11-11 09:09,Bug report,Low,Closed,Phone,Tier 2,52.2,
+11974,2025-11-11 18:39,Bug report,High,Closed,Chat,Tier 2,7.4,
+11975,2025-11-11 19:49,Billing,Medium,Closed,Email,Billing team,8.4,5
+11976,2025-11-11 09:42,Refund,Medium,Closed,Chat,Billing team,17.9,
+11977,2025-11-11 09:39,Login and access,Medium,Closed,Email,Tier 1,19.9,
+11978,2025-11-11 20:47,Feature request,Medium,Resolved,Chat,Product,51.2,
+11979,2025-11-11 08:42,Feature request,Medium,Closed,Chat,Product,15.5,4
+11980,2025-11-11 15:20,Billing,Medium,Closed,Chat,Billing team,29.3,
+11981,2025-11-11 19:56,Login and access,High,Closed,Email,Tier 1,5.7,5
+11982,2025-11-11 18:04,Billing,Medium,Closed,Chat,Billing team,6.9,5
+11983,2025-11-11 08:15,Refund,High,Resolved,Email,Billing team,2.5,
+11984,2025-11-11 18:01,Shipping,Urgent,Resolved,Chat,Tier 1,1.0,5
+11985,2025-11-11 11:16,Feature request,Low,Resolved,Email,Product,45.1,4
+11986,2025-11-11 19:47,Login and access,Urgent,Closed,Phone,Tier 1,3.8,
+11987,2025-11-11 08:04,Login and access,Low,Resolved,Chat,Tier 1,27.0,3
+11988,2025-11-11 07:24,Login and access,Medium,Closed,Chat,Tier 1,4.9,3
+11989,2025-11-11 07:42,Login and access,Medium,Closed,Email,Tier 1,14.9,4
+11990,2025-11-11 11:48,Billing,Medium,Resolved,Chat,Billing team,14.4,4
+11991,2025-11-12 14:22,Billing,Medium,Closed,Chat,Billing team,22.1,
+11992,2025-11-12 16:29,Billing,Medium,Resolved,Phone,Billing team,45.4,
+11993,2025-11-12 11:40,Login and access,Low,Resolved,Chat,Tier 1,9.5,
+11994,2025-11-12 18:40,Login and access,Low,Resolved,Phone,Tier 1,138.4,2
+11995,2025-11-12 08:12,Refund,Medium,Closed,Phone,Billing team,60.4,4
+11996,2025-11-12 10:46,Feature request,Low,Resolved,Email,Product,24.4,
+11997,2025-11-12 12:33,Bug report,Medium,Closed,Email,Tier 2,57.0,3
+11998,2025-11-12 17:29,Billing,High,Closed,Email,Billing team,1.1,4
+11999,2025-11-12 18:52,Billing,Medium,Closed,Email,Billing team,9.8,4
+12000,2025-11-12 17:41,Refund,Low,Resolved,Email,Billing team,35.3,5
+12001,2025-11-12 14:44,Bug report,Medium,Closed,Chat,Tier 2,45.1,
+12002,2025-11-12 13:28,Billing,Medium,Closed,Email,Billing team,5.4,
+12003,2025-11-12 10:40,Feature request,Low,Closed,Phone,Product,29.1,
+12004,2025-11-13 09:05,Feature request,High,Resolved,Chat,Product,9.3,5
+12005,2025-11-13 12:29,Login and access,Low,Resolved,Phone,Tier 1,29.5,
+12006,2025-11-13 12:01,Billing,Urgent,Resolved,Email,Billing team,1.8,
+12007,2025-11-13 15:14,Shipping,Medium,Closed,Email,Tier 1,9.9,5
+12008,2025-11-13 20:22,Shipping,High,Closed,Phone,Tier 1,16.0,4
+12009,2025-11-13 20:02,Refund,Low,Closed,Phone,Billing team,74.3,3
+12010,2025-11-13 20:36,Billing,Medium,Resolved,Phone,Billing team,62.1,4
+12011,2025-11-13 08:16,Shipping,Medium,Resolved,Phone,Tier 1,7.1,
+12012,2025-11-13 20:16,Billing,Medium,Closed,Email,Billing team,19.0,4
+12013,2025-11-13 14:21,Refund,Medium,Resolved,Chat,Billing team,13.4,4
+12014,2025-11-13 16:37,Login and access,High,Closed,Chat,Tier 1,10.8,4
+12015,2025-11-14 15:27,Feature request,High,Closed,Chat,Product,4.2,4
+12016,2025-11-14 17:17,Refund,High,Closed,Email,Billing team,5.6,
+12017,2025-11-14 16:03,Billing,Low,Closed,Email,Billing team,16.5,4
+12018,2025-11-14 16:32,Shipping,Medium,Closed,Phone,Tier 1,23.3,
+12019,2025-11-14 19:52,Bug report,Medium,Closed,Email,Tier 2,48.6,3
+12020,2025-11-14 08:45,Billing,Medium,Closed,Phone,Billing team,9.6,5
+12021,2025-11-14 11:42,Billing,Medium,Resolved,Email,Billing team,10.3,
+12022,2025-11-14 14:49,Shipping,High,Closed,Chat,Tier 1,8.8,5
+12023,2025-11-14 16:41,Login and access,Low,Closed,Chat,Tier 1,65.7,
+12024,2025-11-14 08:39,Feature request,Medium,Closed,Chat,Product,4.5,
+12025,2025-11-14 12:35,Login and access,Low,Closed,Email,Tier 1,1.4,3
+12026,2025-11-14 19:22,Shipping,Medium,Closed,Email,Tier 1,25.9,4
+12027,2025-11-15 14:33,Feature request,High,Closed,Chat,Product,34.7,4
+12028,2025-11-15 14:00,Login and access,Medium,Resolved,Chat,Tier 1,6.7,4
+12029,2025-11-15 07:47,Shipping,Medium,Resolved,Email,Tier 1,22.1,5
+12030,2025-11-15 18:33,Billing,Low,Resolved,Email,Billing team,2.4,3
+12031,2025-11-15 12:25,Bug report,Low,Resolved,Chat,Tier 2,47.8,4
+12032,2025-11-15 15:49,Billing,Low,Resolved,Chat,Billing team,22.4,4
+12033,2025-11-15 08:55,Shipping,Medium,Resolved,Chat,Tier 1,18.3,
+12034,2025-11-15 07:23,Feature request,High,Resolved,Chat,Product,4.8,5
+12035,2025-11-15 16:34,Shipping,Medium,Closed,Chat,Tier 1,14.6,
+12036,2025-11-15 13:01,Feature request,Low,Resolved,Email,Product,7.8,
+12037,2025-11-15 20:15,Billing,Low,Closed,Chat,Billing team,61.0,3
+12038,2025-11-16 08:46,Shipping,Medium,Closed,Chat,Tier 1,18.3,5
+12039,2025-11-16 16:53,Bug report,Medium,Resolved,Chat,Tier 2,66.6,3
+12040,2025-11-16 07:00,Login and access,High,Closed,Phone,Tier 1,3.9,5
+12041,2025-11-17 11:46,Login and access,Medium,Resolved,Chat,Tier 1,12.6,
+12042,2025-11-17 09:20,Bug report,Low,Closed,Phone,Tier 2,49.1,4
+12043,2025-11-17 16:58,Billing,Low,Closed,Email,Billing team,14.2,
+12044,2025-11-17 15:49,Shipping,High,Resolved,Email,Tier 1,4.5,4
+12045,2025-11-17 11:05,Feature request,Medium,Resolved,Email,Product,37.9,4
+12046,2025-11-17 07:53,Login and access,Medium,Closed,Email,Tier 1,19.8,4
+12047,2025-11-17 19:09,Bug report,High,Resolved,Phone,Tier 2,18.2,4
+12048,2025-11-17 13:31,Billing,Medium,Closed,Chat,Billing team,12.8,5
+12049,2025-11-17 11:55,Refund,Medium,Closed,Email,Billing team,38.4,
+12050,2025-11-17 16:54,Feature request,Medium,Resolved,Email,Product,55.4,
+12051,2025-11-17 07:49,Bug report,Medium,Closed,Chat,Tier 2,50.2,4
+12052,2025-11-18 14:17,Feature request,Urgent,Resolved,Chat,Product,6.1,5
+12053,2025-11-18 15:49,Bug report,High,Closed,Email,Tier 2,15.5,4
+12054,2025-11-18 18:57,Login and access,High,Closed,Chat,Tier 1,15.3,
+12055,2025-11-18 08:15,Billing,Medium,Closed,Email,Billing team,19.1,3
+12056,2025-11-18 15:49,Bug report,High,Resolved,Email,Tier 2,4.8,4
+12057,2025-11-18 16:30,Refund,Urgent,Closed,Email,Billing team,2.1,4
+12058,2025-11-18 07:01,Billing,Medium,Resolved,Email,Billing team,5.7,
+12059,2025-11-18 13:48,Bug report,High,Closed,Email,Tier 2,6.4,
+12060,2025-11-18 07:35,Refund,Urgent,Closed,Chat,Billing team,2.9,
+12061,2025-11-18 13:46,Bug report,Low,Closed,Email,Tier 2,41.4,
+12062,2025-11-18 18:23,Refund,Medium,Closed,Chat,Billing team,13.0,
+12063,2025-11-18 14:55,Login and access,Medium,Closed,Chat,Tier 1,10.0,4
+12064,2025-11-18 14:14,Shipping,High,Closed,Chat,Tier 1,25.6,3
+12065,2025-11-18 17:03,Refund,Medium,In progress,Chat,Billing team,,
+12066,2025-11-18 10:04,Shipping,Low,Closed,Chat,Tier 1,39.4,4
+12067,2025-11-18 18:37,Billing,Medium,Resolved,Phone,Billing team,10.4,3
+12068,2025-11-18 12:00,Billing,Low,Closed,Email,Billing team,38.2,4
+12069,2025-11-19 08:24,Login and access,Medium,Closed,Email,Tier 1,63.8,4
+12070,2025-11-19 17:51,Shipping,Urgent,Resolved,Email,Tier 1,3.8,3
+12071,2025-11-19 13:07,Refund,Low,Closed,Email,Billing team,19.6,
+12072,2025-11-19 09:13,Refund,Medium,Resolved,Chat,Billing team,34.4,
+12073,2025-11-19 09:12,Billing,Medium,Resolved,Email,Billing team,17.5,3
+12074,2025-11-19 18:40,Login and access,High,Closed,Chat,Tier 1,8.9,4
+12075,2025-11-19 15:21,Feature request,Low,Closed,Email,Product,29.0,
+12076,2025-11-19 20:00,Feature request,Low,Resolved,Email,Product,20.5,
+12077,2025-11-19 11:34,Billing,Medium,Closed,Chat,Billing team,68.7,
+12078,2025-11-19 08:53,Feature request,Medium,Closed,Phone,Product,12.2,5
+12079,2025-11-19 15:25,Bug report,High,Resolved,Phone,Tier 2,5.1,4
+12080,2025-11-19 17:27,Shipping,Medium,Closed,Email,Tier 1,0.9,
+12081,2025-11-19 17:53,Billing,Urgent,Resolved,Email,Billing team,5.9,
+12082,2025-11-19 15:03,Bug report,Low,Closed,Chat,Tier 2,45.3,
+12083,2025-11-19 08:37,Refund,Medium,Closed,Email,Billing team,4.8,
+12084,2025-11-20 07:33,Billing,Urgent,Closed,Email,Billing team,6.0,4
+12085,2025-11-20 16:58,Login and access,Medium,Closed,Chat,Tier 1,47.8,4
+12086,2025-11-20 20:14,Refund,Low,Closed,Email,Billing team,42.0,
+12087,2025-11-20 10:07,Billing,Medium,Resolved,Email,Billing team,27.3,
+12088,2025-11-20 09:52,Billing,Medium,Closed,Phone,Billing team,27.6,4
+12089,2025-11-20 08:00,Bug report,Medium,Resolved,Chat,Tier 2,93.0,
+12090,2025-11-20 07:15,Shipping,High,Resolved,Chat,Tier 1,7.7,3
+12091,2025-11-20 17:26,Refund,Low,Resolved,Email,Billing team,13.0,
+12092,2025-11-20 07:16,Feature request,High,Resolved,Email,Product,3.4,3
+12093,2025-11-20 17:54,Bug report,Low,Closed,Chat,Tier 2,49.6,
+12094,2025-11-20 12:10,Refund,Medium,Resolved,Email,Billing team,28.6,3
+12095,2025-11-20 18:17,Shipping,Low,Closed,Chat,Tier 1,37.7,3
+12096,2025-11-20 08:28,Login and access,Low,Resolved,Email,Tier 1,17.7,5
+12097,2025-11-20 10:13,Shipping,Medium,Closed,Email,Tier 1,15.4,
+12098,2025-11-20 18:36,Login and access,High,Resolved,Chat,Tier 1,12.9,5
+12099,2025-11-21 17:33,Login and access,Urgent,Closed,Email,Tier 1,0.6,
+12100,2025-11-21 08:09,Shipping,Low,Resolved,Phone,Tier 1,56.5,3
+12101,2025-11-21 09:13,Bug report,Medium,Closed,Chat,Tier 2,51.4,
+12102,2025-11-21 18:14,Billing,Medium,Closed,Chat,Billing team,10.4,5
+12103,2025-11-21 17:15,Bug report,Medium,Resolved,Chat,Tier 2,23.0,4
+12104,2025-11-21 10:32,Shipping,High,Open,Chat,Tier 1,,
+12105,2025-11-22 18:52,Billing,Low,Resolved,Chat,Billing team,23.7,4
+12106,2025-11-22 17:47,Login and access,High,In progress,Email,Tier 1,,
+12107,2025-11-22 11:22,Shipping,High,In progress,Email,Tier 1,,
+12108,2025-11-22 15:06,Billing,Medium,Open,Chat,Billing team,,
+12109,2025-11-22 12:49,Bug report,High,In progress,Email,Tier 2,,
+12110,2025-11-22 15:35,Feature request,Low,In progress,Email,Product,,
+12111,2025-11-22 08:18,Billing,Medium,Resolved,Email,Billing team,21.7,5
+12112,2025-11-22 12:51,Billing,Medium,Resolved,Email,Billing team,31.5,
+12113,2025-11-23 17:04,Billing,High,Resolved,Chat,Billing team,10.9,3
+12114,2025-11-23 08:13,Feature request,Low,In progress,Email,Product,,
+12115,2025-11-23 14:44,Login and access,Low,Resolved,Email,Tier 1,41.8,
+12116,2025-11-23 10:29,Billing,Urgent,Closed,Chat,Billing team,1.9,
+12117,2025-11-23 19:20,Shipping,Medium,Resolved,Chat,Tier 1,27.5,4
+12118,2025-11-23 19:51,Bug report,Low,In progress,Chat,Tier 2,,
+12119,2025-11-23 13:30,Shipping,Low,Open,Email,Tier 1,,
+12120,2025-11-23 08:52,Shipping,Medium,Resolved,Email,Tier 1,2.1,
+12121,2025-11-24 17:17,Billing,High,Resolved,Email,Billing team,7.3,
+12122,2025-11-24 19:33,Billing,Low,Closed,Chat,Billing team,17.9,4
+12123,2025-11-24 07:45,Bug report,Medium,Closed,Email,Tier 2,12.0,
+12124,2025-11-24 15:23,Refund,Low,Resolved,Email,Billing team,113.2,
+12125,2025-11-24 07:41,Login and access,Medium,Closed,Phone,Tier 1,18.8,
+12126,2025-11-24 14:16,Bug report,Medium,Resolved,Chat,Tier 2,6.2,
+12127,2025-11-24 13:42,Refund,High,Resolved,Phone,Billing team,12.5,
+12128,2025-11-24 09:46,Bug report,Medium,Resolved,Email,Tier 2,21.8,3
+12129,2025-11-24 14:50,Shipping,Medium,Resolved,Email,Tier 1,9.5,
+12130,2025-11-25 18:06,Billing,Urgent,Closed,Phone,Billing team,7.0,4
+12131,2025-11-25 11:42,Login and access,Low,Open,Chat,Tier 1,,
+12132,2025-11-25 15:24,Login and access,Medium,Resolved,Email,Tier 1,6.7,4
+12133,2025-11-25 14:09,Billing,Low,Closed,Chat,Billing team,21.8,4
+12134,2025-11-25 10:04,Refund,Low,In progress,Chat,Billing team,,
+12135,2025-11-25 18:38,Refund,Medium,In progress,Phone,Billing team,,
+12136,2025-11-25 11:06,Login and access,Low,In progress,Phone,Tier 1,,
+12137,2025-11-25 18:51,Login and access,High,Resolved,Email,Tier 1,21.6,
+12138,2025-11-25 20:25,Login and access,Medium,Resolved,Email,Tier 1,5.6,5
+12139,2025-11-26 14:36,Refund,High,In progress,Chat,Billing team,,
+12140,2025-11-26 20:37,Shipping,Medium,In progress,Email,Tier 1,,
+12141,2025-11-26 09:39,Refund,Low,Resolved,Email,Billing team,22.6,3
+12142,2025-11-26 15:15,Billing,Medium,Resolved,Phone,Billing team,20.6,
+12143,2025-11-26 19:14,Refund,Low,In progress,Phone,Billing team,,
+12144,2025-11-26 07:16,Feature request,High,In progress,Email,Product,,
+12145,2025-11-26 16:23,Feature request,High,Resolved,Chat,Product,7.3,4
+12146,2025-11-26 08:56,Bug report,Medium,In progress,Phone,Tier 2,,
+12147,2025-11-26 13:10,Refund,Low,Resolved,Chat,Billing team,13.1,4
+12148,2025-11-26 08:36,Shipping,Low,Closed,Email,Tier 1,38.8,3
+12149,2025-11-26 09:21,Billing,Low,Resolved,Chat,Billing team,19.8,4
+12150,2025-11-27 14:49,Shipping,Medium,Resolved,Email,Tier 1,53.0,
+12151,2025-11-27 19:26,Bug report,Low,In progress,Email,Tier 2,,
+12152,2025-11-27 12:31,Bug report,Medium,Closed,Chat,Tier 2,15.4,5
+12153,2025-11-27 17:12,Billing,Low,Closed,Email,Billing team,30.2,3
+12154,2025-11-27 18:46,Login and access,Medium,In progress,Phone,Tier 1,,
+12155,2025-11-27 14:18,Refund,Low,In progress,Email,Billing team,,
+12156,2025-11-27 12:30,Shipping,High,Closed,Chat,Tier 1,11.8,5
+12157,2025-11-27 16:15,Shipping,High,Resolved,Phone,Tier 1,19.2,
+12158,2025-11-27 11:57,Login and access,Urgent,In progress,Chat,Tier 1,,
+12159,2025-11-27 20:59,Billing,Medium,In progress,Chat,Billing team,,
+12160,2025-11-27 12:57,Login and access,High,Open,Email,Tier 1,,
+12161,2025-11-28 08:57,Feature request,Urgent,Open,Phone,Product,,
+12162,2025-11-28 15:31,Bug report,Low,Open,Chat,Tier 2,,
+12163,2025-11-28 07:45,Feature request,Medium,In progress,Email,Product,,
+12164,2025-11-28 13:43,Login and access,Medium,Open,Email,Tier 1,,
+12165,2025-11-28 16:33,Bug report,High,Open,Email,Tier 2,,
+12166,2025-11-28 17:33,Billing,Medium,In progress,Email,Billing team,,
+12167,2025-11-28 07:39,Refund,Low,Open,Chat,Billing team,,
+12168,2025-11-28 12:21,Shipping,Medium,Open,Phone,Tier 1,,
+12169,2025-11-28 19:07,Shipping,Low,Open,Chat,Tier 1,,
+12170,2025-11-29 20:21,Shipping,Medium,In progress,Chat,Tier 1,,
+12171,2025-11-29 19:22,Billing,High,Open,Email,Billing team,,
+12172,2025-11-29 15:15,Shipping,Medium,Open,Email,Tier 1,,
+12173,2025-11-29 08:05,Refund,Low,Open,Chat,Billing team,,
+12174,2025-11-29 14:16,Bug report,Low,Open,Chat,Tier 2,,
+12175,2025-11-29 14:36,Shipping,High,In progress,Email,Tier 1,,
+12176,2025-11-30 08:17,Login and access,Medium,Open,Email,Tier 1,,
+12177,2025-11-30 07:06,Shipping,Medium,Open,Phone,Tier 1,,
+12178,2025-11-30 14:05,Shipping,Medium,In progress,Phone,Tier 1,,
+12179,2025-11-30 15:40,Bug report,High,Open,Chat,Tier 2,,
+12180,2025-11-30 12:18,Bug report,Low,Open,Chat,Tier 2,,
+12181,2025-11-30 13:50,Feature request,High,Open,Phone,Product,,
+12182,2025-11-30 19:54,Shipping,Low,In progress,Chat,Tier 1,,
+12183,2025-11-30 09:23,Shipping,Medium,Open,Email,Tier 1,,
+12184,2025-11-30 18:55,Shipping,Low,Open,Chat,Tier 1,,
+12185,2025-11-30 18:56,Bug report,Medium,In progress,Chat,Tier 2,,

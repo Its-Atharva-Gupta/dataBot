@@ -1,0 +1,113 @@
+{
+  "planned_by": "DeepSeek Flash",
+  "spec": {
+    "title": "Support Ticket Resolution Overview",
+    "measure": {
+      "column": "resolution_hours",
+      "agg": "mean"
+    },
+    "date": "created_at",
+    "filters": [
+      "category",
+      "priority",
+      "channel"
+    ],
+    "blocks": [
+      {
+        "size": "full",
+        "question": "Where do things stand?",
+        "measure": null,
+        "id": "kpi_row-995b0dfe",
+        "type": "kpi_row",
+        "kpis": [
+          "average",
+          "count",
+          "change"
+        ]
+      },
+      {
+        "size": "full",
+        "question": "How has average resolution time moved over time?",
+        "measure": null,
+        "id": "trend-dff5c728",
+        "type": "trend",
+        "date": "created_at",
+        "split": null
+      },
+      {
+        "size": "half",
+        "question": "Which categories raise the most tickets?",
+        "measure": {
+          "column": null,
+          "agg": "count"
+        },
+        "id": "bar-0d2ff30f",
+        "type": "bar",
+        "category": "category",
+        "top": 10
+      },
+      {
+        "size": "half",
+        "question": "How are tickets split across priorities?",
+        "measure": {
+          "column": null,
+          "agg": "count"
+        },
+        "id": "donut-4b234d9b",
+        "type": "donut",
+        "category": "priority"
+      },
+      {
+        "size": "two-thirds",
+        "question": "Which channels do the different categories come through?",
+        "measure": {
+          "column": null,
+          "agg": "count"
+        },
+        "id": "stacked-ed48a147",
+        "type": "stacked",
+        "x": "category",
+        "series": "channel"
+      },
+      {
+        "size": "third",
+        "question": "How spread out are resolution times?",
+        "measure": null,
+        "id": "histogram-caeb02fe",
+        "type": "histogram",
+        "column": "resolution_hours"
+      },
+      {
+        "size": "half",
+        "question": "Do slower resolutions drag down satisfaction?",
+        "measure": null,
+        "id": "scatter-35895cea",
+        "type": "scatter",
+        "x": "resolution_hours",
+        "y": "csat_score",
+        "color": "channel"
+      },
+      {
+        "size": "half",
+        "question": "Which teams resolve tickets fastest and slowest?",
+        "measure": null,
+        "id": "performers-19087320",
+        "type": "performers",
+        "category": "team",
+        "n": 5
+      },
+      {
+        "size": "full",
+        "question": "When during the week do tickets arrive?",
+        "measure": null,
+        "id": "heatmap-bde0ea42",
+        "type": "heatmap",
+        "rows": "created_at",
+        "cols": null,
+        "mode": "weekday_hour"
+      }
+    ],
+    "planner": "ai",
+    "notes": []
+  }
+}

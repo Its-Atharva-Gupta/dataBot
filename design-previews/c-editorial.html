@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style preview C: editorial · dataBot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/*
+  Direction: editorial, after nomadgroup.io (the owner's reference). Dials ENERGY 2 / RHYTHM 2 / MOTION 1.
+  Why each choice (R-31):
+  - Ink sections and warm paper alternate: ink frames the "front page" (upload, summary), paper holds
+    the working dashboard where reading long numbers matters.
+  - Newsreader 300 for display and big figures: a typeface drawn for reading the news, and the app's
+    job is to report what changed. Italic picks out the phrase that matters.
+  - IBM Plex Sans for prose, IBM Plex Mono for every data label and number in tables: Plex was drawn
+    for business software, and the mono's even figures keep columns aligned.
+  - Small uppercase mono labels are used only as data-sheet labels (field names), never as decoration.
+  - One accent, highlighter yellow-green #d4df45: it marks the data that matters (latest period,
+    figures the checker verified) and nothing else.
+  - Square corners and hairline rules: a printed data sheet, not floating app cards. No shadows.
+  - Fixed two-tone theme instead of a toggle: the ink/paper contrast *is* the identity (R-21).
+  - Motion: hover and focus states only.
+*/
+:root {
+  --ink: #0c0c0d; --ink-2: #161618; --on-ink: #eeede8; --on-ink-2: #9d9a93; --rule-ink: rgba(238,237,232,.14);
+  --paper: #f4f2ec; --paper-2: #ebe8df; --on-paper: #0d0d0e; --on-paper-2: #5f5c56; --rule-paper: #d3cfc4;
+  --accent: #d4df45;
+  --down-paper: #a63d1c; --up-paper: #4d6a12; --down-ink: #ff9b7d; --up-ink: #d4df45;
+  --s1: #3e64c4; --s2: #8a9410; --s3: #7a4f9f; --s4: #c3502f; --bar: #2b2b2e; --other: #b9b5ab;
+  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { margin: 0; font: 400 16px/1.6 var(--sans); color: var(--on-paper); background: var(--paper); }
+a[href], button, select, label[for], summary { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+.ink { background: var(--ink); color: var(--on-ink); }
+.ink :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.paper :focus-visible, dialog :focus-visible { outline: 2px solid var(--on-paper); outline-offset: 3px; }
+
+.label { font: 500 11.5px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--on-paper-2); }
+.ink .label { color: var(--on-ink-2); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+/* buttons: square, hairline. Primary is a solid slab, secondary an outline. */
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 1px; font: 500 15px/1 var(--sans); text-decoration: none; border: 1px solid transparent; transition: background-color .15s, color .15s, border-color .15s; }
+.ink .btn-primary { background: var(--on-ink); color: var(--ink); }
+.ink .btn-primary:hover { background: #ffffff; }
+.ink .btn-ghost { border-color: rgba(238,237,232,.45); color: var(--on-ink); background: transparent; }
+.ink .btn-ghost:hover { border-color: var(--on-ink); background: rgba(238,237,232,.06); }
+.paper .btn-ghost { border-color: var(--rule-paper); color: var(--on-paper); background: transparent; }
+.paper .btn-ghost:hover { border-color: var(--on-paper); }
+.btn:active { transform: translateY(1px); }
+.textlink { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.ink .textlink { text-decoration-color: var(--accent); }
+.textlink:hover { text-decoration-thickness: 2px; }
+
+/* top bar */
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 68px; }
+.wordmark { font: 600 21px/1 var(--sans); letter-spacing: -.02em; color: var(--on-ink); text-decoration: none; }
+.wordmark span { font: italic 400 23px/1 var(--serif); letter-spacing: -.01em; }
+.top nav { display: flex; align-items: center; gap: 28px; font-size: 14.5px; }
+.top nav a:not(.btn) { color: var(--on-ink); text-decoration: none; padding: 12px 0; }
+.top nav a:not(.btn):hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-color: var(--accent); }
+.top .btn { min-height: 40px; padding: 0 16px; font-size: 14px; }
+
+/* hero = upload. The one job of the first screen. */
+.hero { padding: 72px 0 0; }
+.hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: end; }
+h1 { font: 300 clamp(46px, 7.2vw, 96px)/.96 var(--serif); letter-spacing: -.038em; margin: 0; }
+h1 em { font-style: italic; }
+.hero .lede { margin: 28px 0 0; max-width: 34em; font-size: 19px; line-height: 1.55; color: rgba(238,237,232,.82); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+.fineprint { margin: 18px 0 0; font: 400 12.5px/1.6 var(--mono); color: var(--on-ink-2); }
+.upload-msg { margin: 14px 0 0; font: 400 13px/1.5 var(--mono); color: var(--accent); min-height: 1.5em; }
+.hero-chart { position: relative; }
+.hero-chart figcaption { margin-top: 10px; }
+.strip { margin-top: 64px; border-top: 1px solid var(--rule-ink); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 36px; padding: 20px 0 22px; font: 400 13px/1.5 var(--mono); color: var(--on-ink-2); }
+.strip b { color: var(--on-ink); font-weight: 500; }
+.strip .end { margin-left: auto; }
+.strip .end a { color: var(--on-ink); }
+
+/* dashboard */
+.dash { padding: 72px 0 24px; }
+.dash-head { display: grid; grid-template-columns: 1fr auto; gap: 24px 48px; align-items: end; }
+h2 { font: 300 clamp(36px, 4.6vw, 60px)/1 var(--serif); letter-spacing: -.03em; margin: 12px 0 0; }
+h2 em { font-style: italic; }
+.detected { margin: 32px 0 0; display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--on-paper); }
+.detected div { padding: 12px 14px 14px 0; border-bottom: 1px solid var(--rule-paper); }
+.detected div + div { padding-left: 14px; border-left: 1px solid var(--rule-paper); }
+.detected strong { display: block; font: 500 15px/1.3 var(--sans); }
+.detected .t { font: 400 12px/1.5 var(--mono); color: var(--on-paper-2); }
+
+.filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap: 12px; align-items: end; margin: 28px 0 0; }
+.filters label { display: grid; gap: 6px; }
+.filters select { width: 100%; min-height: 46px; padding: 0 12px; font: 400 15px var(--sans); color: var(--on-paper); background: var(--paper); border: 1px solid var(--rule-paper); border-radius: 1px; }
+.filters select:hover { border-color: var(--on-paper-2); }
+.filters select.on { border-color: var(--on-paper); box-shadow: inset 0 -3px 0 var(--accent); }
+
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); margin: 40px 0 0; border-top: 1px solid var(--on-paper); border-bottom: 1px solid var(--rule-paper); }
+.kpi { padding: 16px 20px 22px; border-left: 1px solid var(--rule-paper); min-width: 0; }
+.kpi:first-child { border-left: 0; padding-left: 0; }
+.kpi .v { display: block; margin-top: 10px; font: 300 clamp(38px, 4.4vw, 60px)/1 var(--serif); letter-spacing: -.03em; font-variant-numeric: lining-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kpi .sub { display: block; margin-top: 10px; font: 400 12.5px/1.5 var(--mono); color: var(--on-paper-2); }
+.down { color: var(--down-paper); } .up { color: var(--up-paper); }
+
+.block { padding: 48px 0 0; }
+.block-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 24px; border-top: 1px solid var(--rule-paper); padding-top: 16px; }
+h3 { font: 400 28px/1.15 var(--serif); letter-spacing: -.015em; margin: 0; }
+.q { margin: 0; color: var(--on-paper-2); font-size: 15px; }
+.chart { position: relative; margin-top: 20px; }
+.chart svg { display: block; width: 100%; }
+.chart svg text { font: 400 12px var(--mono); fill: var(--on-paper-2); }
+.ink .chart svg text { fill: var(--on-ink-2); }
+.tip { position: absolute; top: 0; pointer-events: none; background: var(--ink); color: var(--on-ink); padding: 8px 10px; font: 400 12.5px/1.45 var(--mono); white-space: nowrap; transform: translateX(-50%); opacity: 0; }
+.tip b { font-weight: 500; }
+.tip.show { opacity: 1; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; margin: 14px 0 0; padding: 0; font: 400 12.5px var(--mono); color: var(--on-paper-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; margin-right: 7px; vertical-align: -1px; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+caption { text-align: left; padding: 0 0 8px; }
+th, td { text-align: right; padding: 11px 0 11px 12px; border-bottom: 1px solid var(--rule-paper); font: 400 14px/1.3 var(--mono); font-variant-numeric: tabular-nums; }
+th:first-child, td:first-child { text-align: left; padding-left: 0; font-family: var(--sans); }
+thead th { font: 500 11.5px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--on-paper-2); border-bottom-color: var(--on-paper); }
+.rank { color: var(--on-paper-2); margin-right: 10px; font-family: var(--mono); font-size: 12px; }
+
+/* summary: back to ink, set like a pull quote. Highlighter marks = figures the checker verified. */
+.summary { margin-top: 72px; padding: 72px 0 76px; }
+.sum-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; }
+.summary h2 { margin-top: 12px; }
+.summary .note { margin: 18px 0 0; color: var(--on-ink-2); font-size: 15px; max-width: 26em; }
+.bullets { list-style: none; margin: 0; padding: 0; counter-reset: b; }
+.bullets li { counter-increment: b; display: grid; grid-template-columns: 44px 1fr; padding: 18px 0 20px; border-top: 1px solid var(--rule-ink); font: 300 clamp(21px, 2.2vw, 27px)/1.35 var(--serif); letter-spacing: -.01em; }
+.bullets li::before { content: "0" counter(b); font: 400 12px/2.6 var(--mono); color: var(--on-ink-2); }
+mark { background: linear-gradient(transparent 12%, var(--accent) 12%, var(--accent) 88%, transparent 88%); color: var(--ink); padding: 0 .12em; font-variant-numeric: lining-nums; }
+.how { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
+.how .btn { min-height: 46px; }
+
+dialog { max-width: 760px; width: calc(100% - 32px); padding: 0; border: 0; border-radius: 1px; background: var(--paper); color: var(--on-paper); }
+dialog::backdrop { background: rgba(12,12,13,.72); }
+.dlg-head { display: flex; justify-content: space-between; align-items: start; gap: 16px; padding: 24px 28px 18px; border-bottom: 1px solid var(--on-paper); }
+.dlg-head h2 { font-size: 34px; margin: 6px 0 0; }
+.dlg-body { padding: 8px 28px 28px; max-height: 70vh; overflow: auto; }
+.dlg-body p { color: var(--on-paper-2); font-size: 15px; }
+.fact { display: grid; grid-template-columns: 1fr auto; gap: 2px 20px; padding: 14px 0; border-bottom: 1px solid var(--rule-paper); }
+.fact .val { font: 500 15px var(--mono); text-align: right; }
+.fact .f { grid-column: 1 / -1; font: 400 12.5px/1.5 var(--mono); color: var(--on-paper-2); }
+.close { min-width: 44px; min-height: 44px; border: 1px solid var(--rule-paper); background: transparent; font: 400 22px/1 var(--sans); color: var(--on-paper); }
+.close:hover { border-color: var(--on-paper); }
+
+footer { padding: 36px 0 44px; border-top: 1px solid var(--rule-ink); font-size: 14.5px; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; }
+footer p { margin: 0; }
+footer .muted { color: var(--on-ink-2); font: 400 12.5px/1.6 var(--mono); }
+
+.preview-note { background: var(--accent); color: var(--ink); font: 400 12.5px/1.5 var(--mono); }
+.preview-note p { margin: 0; padding: 8px 0; }
+
+@media (max-width: 900px) {
+  .wrap { padding: 0 20px; }
+  .top nav a:not(.btn) { display: none; }
+  .hero { padding-top: 44px; }
+  .hero-grid, .sum-grid, .two, .dash-head { grid-template-columns: 1fr; gap: 36px; }
+  .strip { gap: 8px 24px; margin-top: 40px; }
+  .strip .end { margin-left: 0; }
+  .detected { grid-template-columns: repeat(2, 1fr); }
+  .detected div, .detected div + div { padding: 10px 10px 12px 0; border-left: 0; }
+  .detected div:nth-child(even) { padding-left: 12px; border-left: 1px solid var(--rule-paper); }
+  .filters { grid-template-columns: 1fr 1fr; }
+  .filters .reset { grid-column: 1 / -1; }
+  .kpis { grid-template-columns: 1fr 1fr; }
+  .kpi { padding: 14px 12px 18px; }
+  .kpi:nth-child(3) { border-left: 0; padding-left: 0; }
+  .kpi:nth-child(n+3) { border-top: 1px solid var(--rule-paper); }
+  .kpi .v { font-size: 34px; }
+  .dash { padding-top: 52px; }
+  .summary { margin-top: 56px; padding: 52px 0 56px; }
+  .dlg-head, .dlg-body { padding-left: 20px; padding-right: 20px; }
+}
+</style>
+</head>
+<body>
+<div class="preview-note" role="note"><div class="wrap"><p>Style preview C. Every figure is calculated live from a synthetic sample embedded in this page. File upload arrives in build step 8.</p></div></div>
+
+<header class="top ink">
+  <div class="wrap">
+    <a class="wordmark" href="#main" aria-label="dataBot, back to top">data<span>Bot</span></a>
+    <nav aria-label="Page">
+      <a href="#dashboard">Sample dashboard</a>
+      <a href="#summary">How figures are checked</a>
+      <button class="btn btn-primary" type="button" data-upload>Upload a file</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero ink" aria-labelledby="h-hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1 id="h-hero">Drop in a spreadsheet. <em>See what changed.</em></h1>
+          <p class="lede">dataBot reads your CSV or Excel file, works out which columns are dates, numbers and categories, and builds the dashboard. The written summary only uses figures it calculated, and you can check every one.</p>
+          <div class="actions">
+            <button class="btn btn-primary" type="button" data-upload>Choose a CSV or Excel file</button>
+            <a class="btn btn-ghost" href="#dashboard">Open the retail sample</a>
+          </div>
+          <input type="file" id="file" accept=".csv,.xlsx" hidden>
+          <p class="fineprint">Up to 10 MB and 50,000 rows · Read in memory and deleted within an hour · Nothing is stored</p>
+          <p class="upload-msg" id="upload-msg" role="status"></p>
+        </div>
+        <figure class="hero-chart chart" style="margin:0">
+          <svg id="hero-svg" height="300" role="img" aria-label="Monthly sales in the retail sample, January to December"></svg>
+          <figcaption class="label" id="hero-cap">Retail sample · monthly sales, all regions</figcaption>
+        </figure>
+      </div>
+      <div class="strip" id="strip" aria-label="Headline figures from the retail sample"></div>
+    </div>
+  </section>
+
+  <section class="dash paper" id="dashboard" aria-labelledby="h-dash" tabindex="-1">
+    <div class="wrap">
+      <div class="dash-head">
+        <div>
+          <span class="label">Dashboard · synthetic sample data</span>
+          <h2 id="h-dash">Retail sales, <em>by region and month.</em></h2>
+        </div>
+        <p class="q num" id="rowcount"></p>
+      </div>
+
+      <div class="detected" aria-label="Detected column types">
+        <div><span class="label">Date</span><strong>Month</strong><span class="t">2025-01 … 2025-12</span></div>
+        <div><span class="label">Category</span><strong>Region</strong><span class="t">4 values</span></div>
+        <div><span class="label">Category</span><strong>Channel</strong><span class="t">3 values</span></div>
+        <div><span class="label">Number · main</span><strong>Sales</strong><span class="t">summed</span></div>
+        <div><span class="label">Number</span><strong>Orders</strong><span class="t">summed</span></div>
+      </div>
+
+      <form class="filters" id="filters" aria-label="Filters" onsubmit="return false">
+        <label for="f-from"><span class="label">From</span><select id="f-from"></select></label>
+        <label for="f-to"><span class="label">To</span><select id="f-to"></select></label>
+        <label for="f-region"><span class="label">Region</span><select id="f-region"><option value="">All regions</option></select></label>
+        <label for="f-channel"><span class="label">Channel</span><select id="f-channel"><option value="">All channels</option></select></label>
+        <button class="btn btn-ghost reset" type="button" id="reset" disabled>Clear filters</button>
+      </form>
+
+      <dl class="kpis" id="kpis" aria-live="polite"></dl>
+
+      <div class="block">
+        <div class="block-head"><h3>Sales by month</h3><p class="q">Is the business growing?</p></div>
+        <div class="chart" id="trend-wrap">
+          <svg id="trend-svg" height="300" tabindex="0" role="img" aria-label="Line chart of sales by month. Use left and right arrow keys to read each month."></svg>
+          <div class="tip" id="trend-tip"></div>
+        </div>
+      </div>
+
+      <div class="two">
+        <div class="block">
+          <div class="block-head"><h3>By region</h3><p class="q">Who carries the total?</p></div>
+          <div class="chart"><svg id="bars-svg" role="img" aria-label="Bar chart of sales by region"></svg></div>
+        </div>
+        <div class="block">
+          <div class="block-head"><h3>Region by month</h3><p class="q">Where did the change come from?</p></div>
+          <div class="chart" id="stack-wrap"><svg id="stack-svg" height="240" role="img" aria-label="Stacked bars of sales by region for the last six months in range"></svg><div class="tip" id="stack-tip"></div></div>
+          <ul class="legend" id="stack-legend"></ul>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><h3>Top and bottom performers</h3><p class="q">Region and channel, ranked by sales</p></div>
+        <div class="two" id="perf"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="summary ink" id="summary" aria-labelledby="h-sum">
+    <div class="wrap sum-grid">
+      <div>
+        <span class="label">Summary</span>
+        <h2 id="h-sum">What changed, <em>in plain words.</em></h2>
+        <p class="note">In the app an AI writes these lines from the calculated figures only. A checker then matches every number against them. Highlighted figures passed the check. In this preview a template writes them.</p>
+      </div>
+      <div>
+        <ol class="bullets" id="bullets"></ol>
+        <div class="how">
+          <button class="btn btn-ghost" type="button" id="open-how">How this was calculated</button>
+          <span class="label" id="fact-count"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="how" aria-labelledby="h-how">
+  <div class="dlg-head">
+    <div><span class="label">Figures used in the summary</span><h2 id="h-how">How this was calculated</h2></div>
+    <button class="close" type="button" id="close-how" aria-label="Close">×</button>
+  </div>
+  <div class="dlg-body">
+    <p id="how-scope"></p>
+    <div id="facts"></div>
+  </div>
+</dialog>
+
+<footer class="ink">
+  <div class="wrap">
+    <!-- TODO(build step 11): the WhatsApp link comes from VITE_WHATSAPP_NUMBER; hidden when unset -->
+    <p>Demo · Want a custom dashboard for your business? <span class="label">WhatsApp link set in .env</span></p>
+    <p class="muted">Demo only; check important figures against your source data.</p>
+  </div>
+</footer>
+
+<script>
+/* ---------- synthetic sample (seeded, so the numbers never change between loads) ---------- */
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const rand = rng(20251231);
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const REGIONS = { North: 41000, South: 52000, East: 31000, West: 37000 };
+const CHANNELS = { Store: [0.58, -0.012, 47], Online: [0.27, 0.035, 34], Wholesale: [0.15, 0.0, 210] };
+const SEASON = [0.86, 0.84, 0.95, 0.98, 1.02, 1.0, 0.97, 1.0, 1.04, 1.07, 1.16, 1.09];
+const ROWS = [];
+MONTHS.forEach((m, i) => {
+  for (const [r, base] of Object.entries(REGIONS)) for (const [c, [share, trend, aov]] of Object.entries(CHANNELS)) {
+    let v = base * share * SEASON[i] * (1 + trend * i) * (0.93 + rand() * 0.14);
+    if (r === "North" && i === 11) v *= 0.72;          // a December dip in the North, so the sample has a story
+    const sales = Math.round(v);
+    ROWS.push({ m: i, month: m, region: r, channel: c, sales, orders: Math.max(1, Math.round(sales / (aov * (0.95 + rand() * 0.1)))) });
+  }
+});
+
+/* ---------- helpers ---------- */
+const $ = id => document.getElementById(id);
+const fmt = n => Math.round(n).toLocaleString("en-US");
+const pct = n => (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n).toFixed(1) + "%";
+const signed = n => (n > 0 ? "+" : n < 0 ? "−" : "") + fmt(Math.abs(n));
+const sum = (rows, k) => rows.reduce((a, r) => a + r[k], 0);
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+const txt = (parent, attrs, s) => { const t = el("text", attrs, parent); t.textContent = s; return t; };
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const niceMax = v => { const p = Math.pow(10, Math.floor(Math.log10(v))); return Math.ceil(v / p) * p; };
+function niceScale(min, max) {
+  const span = Math.max(max - min, Math.abs(max) * 0.05 || 1), raw = span / 4, p = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * p).find(s => s >= raw);
+  return { lo: Math.floor(min / step) * step, hi: Math.ceil(max / step) * step, step };
+}
+const short = n => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
+
+/* ---------- filters ---------- */
+const state = { from: 0, to: 11, region: "", channel: "" };
+MONTHS.forEach((m, i) => { $("f-from").add(new Option(m + " 2025", i)); $("f-to").add(new Option(m + " 2025", i)); });
+$("f-to").value = 11;
+Object.keys(REGIONS).forEach(r => $("f-region").add(new Option(r, r)));
+Object.keys(CHANNELS).forEach(c => $("f-channel").add(new Option(c, c)));
+function readFilters() {
+  state.from = +$("f-from").value; state.to = +$("f-to").value;
+  if (state.from > state.to) { [state.from, state.to] = [state.to, state.from]; $("f-from").value = state.from; $("f-to").value = state.to; }
+  state.region = $("f-region").value; state.channel = $("f-channel").value;
+  $("f-from").classList.toggle("on", state.from !== 0); $("f-to").classList.toggle("on", state.to !== 11);
+  $("f-region").classList.toggle("on", !!state.region); $("f-channel").classList.toggle("on", !!state.channel);
+  $("reset").disabled = state.from === 0 && state.to === 11 && !state.region && !state.channel;
+  render();
+}
+["f-from", "f-to", "f-region", "f-channel"].forEach(id => $(id).addEventListener("change", readFilters));
+$("reset").addEventListener("click", () => { $("f-from").value = 0; $("f-to").value = 11; $("f-region").value = ""; $("f-channel").value = ""; readFilters(); $("f-from").focus(); });
+
+/* ---------- the analysis: every figure on the page comes from here ---------- */
+function analyse() {
+  const dimOK = r => (!state.region || r.region === state.region) && (!state.channel || r.channel === state.channel);
+  const scoped = ROWS.filter(dimOK);                       // dims only, all months (for the previous period)
+  const rows = scoped.filter(r => r.m >= state.from && r.m <= state.to);
+  const byMonth = MONTHS.map((_, i) => sum(scoped.filter(r => r.m === i), "sales"));
+  const latestM = state.to, prevM = state.to - 1;
+  const latest = byMonth[latestM], prev = prevM >= 0 ? byMonth[prevM] : null;
+  const change = prev ? (latest - prev) / prev * 100 : null;
+  const total = sum(rows, "sales"), orders = sum(rows, "orders");
+  const regions = Object.keys(REGIONS).map(r => ({ name: r, v: sum(rows.filter(x => x.region === r), "sales") })).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
+  const segs = [];
+  for (const r of Object.keys(REGIONS)) for (const c of Object.keys(CHANNELS)) {
+    const s = rows.filter(x => x.region === r && x.channel === c); if (!s.length) continue;
+    const l = sum(scoped.filter(x => x.region === r && x.channel === c && x.m === latestM), "sales");
+    const p = prevM >= 0 ? sum(scoped.filter(x => x.region === r && x.channel === c && x.m === prevM), "sales") : 0;
+    segs.push({ name: r + " · " + c, v: sum(s, "sales"), share: sum(s, "sales") / total * 100, ch: p ? (l - p) / p * 100 : null });
+  }
+  segs.sort((a, b) => b.v - a.v);
+  const driver = prev ? Object.keys(REGIONS).map(r => {
+    const l = sum(scoped.filter(x => x.region === r && x.m === latestM), "sales"), p = sum(scoped.filter(x => x.region === r && x.m === prevM), "sales");
+    return { name: r, d: l - p };
+  }).filter(x => x.d !== 0).sort((a, b) => Math.abs(b.d) - Math.abs(a.d))[0] : null;
+  const chGrowth = state.to > state.from ? Object.keys(CHANNELS).map(c => {
+    const a = sum(scoped.filter(x => x.channel === c && x.m === state.from), "sales"), b = sum(scoped.filter(x => x.channel === c && x.m === state.to), "sales");
+    return { name: c, g: a ? (b - a) / a * 100 : null };
+  }).filter(x => x.g !== null).sort((a, b) => b.g - a.g)[0] : null;
+  return { rows, byMonth, latestM, prevM, latest, prev, change, total, orders, regions, segs, driver, chGrowth, scoped };
+}
+
+/* ---------- render ---------- */
+function render() {
+  const a = analyse(), L = MONTHS[a.latestM], P = a.prevM >= 0 ? MONTHS[a.prevM] : null;
+  const range = MONTHS[state.from] + (state.to !== state.from ? " to " + MONTHS[state.to] : "") + " 2025";
+  const scope = [state.region || "all regions", state.channel || "all channels"].join(", ");
+  $("rowcount").textContent = `${a.rows.length} of ${ROWS.length} rows · ${range} · ${scope}`;
+
+  const chCls = a.change == null ? "" : a.change < 0 ? "down" : "up";
+  const arrow = a.change == null ? "" : a.change < 0 ? "▼ " : "▲ ";
+  $("kpis").innerHTML = `
+    <div class="kpi"><dt class="label">Total sales</dt><dd style="margin:0"><span class="v num-serif">${fmt(a.total)}</span><span class="sub">${range}</span></dd></div>
+    <div class="kpi"><dt class="label">Average per order</dt><dd style="margin:0"><span class="v">${(a.total / a.orders).toFixed(2)}</span><span class="sub">${fmt(a.orders)} orders</span></dd></div>
+    <div class="kpi"><dt class="label">Latest month</dt><dd style="margin:0"><span class="v">${fmt(a.latest)}</span><span class="sub">${L} 2025</span></dd></div>
+    <div class="kpi"><dt class="label">${P ? "vs " + P : "Change"}</dt><dd style="margin:0"><span class="v ${chCls}">${a.change == null ? "n/a" : arrow + Math.abs(a.change).toFixed(1) + "%"}</span><span class="sub">${a.prev ? signed(a.latest - a.prev) + " on " + P : "No earlier month in the data"}</span></dd></div>`;
+
+  drawTrend(a); drawBars(a); drawStack(a); drawPerf(a); writeSummary(a, range, scope);
+  drawHero(); writeStrip();
+}
+
+function drawTrend(a) {
+  const svg = $("trend-svg"), W = svg.clientWidth, H = 300, T = 16, B = 30, Lp = 46, R = 12;
+  svg.replaceChildren(); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const idx = MONTHS.map((_, i) => i).filter(i => i >= state.from && i <= state.to);
+  const vals = idx.map(i => a.byMonth[i]);
+  // A line chart reads change, so the axis fits the data's range instead of starting at zero.
+  const { lo, hi, step } = niceScale(Math.min(...vals), Math.max(...vals));
+  const x = k => idx.length === 1 ? (Lp + W - R) / 2 : Lp + k * (W - Lp - R) / (idx.length - 1);
+  const y = v => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+  for (let v = lo; v <= hi + 1e-6; v += step) { el("line", { x1: Lp, x2: W - R, y1: y(v), y2: y(v), stroke: v === lo ? "#a9a497" : "#e2ded3", "stroke-width": 1 }, svg); txt(svg, { x: Lp - 8, y: y(v) + 4, "text-anchor": "end" }, short(v)); }
+  const every = W < 520 ? Math.ceil(idx.length / 4) : 1;
+  idx.forEach((i, k) => { if (k % every === 0 || k === idx.length - 1) txt(svg, { x: x(k), y: H - 8, "text-anchor": "middle" }, MONTHS[i]); });
+  el("path", { d: vals.map((v, k) => (k ? "L" : "M") + x(k) + " " + y(v)).join(" "), fill: "none", stroke: css("--on-paper"), "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+  const cross = el("line", { y1: T, y2: H - B, stroke: "#8f8a7d", "stroke-dasharray": "3 3", opacity: 0 }, svg);
+  const dot = el("circle", { r: 5, fill: css("--on-paper"), stroke: css("--paper"), "stroke-width": 2, opacity: 0 }, svg);
+  const k0 = vals.length - 1;
+  el("circle", { cx: x(k0), cy: y(vals[k0]), r: 6.5, fill: css("--accent"), stroke: css("--on-paper"), "stroke-width": 2 }, svg);
+  const tip = $("trend-tip");
+  let cur = -1;
+  function show(k) {
+    cur = k; const i = idx[k]; const prev = i > 0 ? a.byMonth[i - 1] : null;
+    cross.setAttribute("x1", x(k)); cross.setAttribute("x2", x(k)); cross.setAttribute("opacity", 1);
+    dot.setAttribute("cx", x(k)); dot.setAttribute("cy", y(vals[k])); dot.setAttribute("opacity", 1);
+    tip.innerHTML = `<b>${MONTHS[i]} 2025</b><br>Sales ${fmt(vals[k])}${prev ? "<br>" + pct((vals[k] - prev) / prev * 100) + " on " + MONTHS[i - 1] : ""}`;
+    tip.style.left = Math.min(Math.max(x(k), 80), W - 80) + "px"; tip.style.top = Math.max(y(vals[k]) - 82, 0) + "px"; tip.classList.add("show");
+  }
+  function hide() { cur = -1; cross.setAttribute("opacity", 0); dot.setAttribute("opacity", 0); tip.classList.remove("show"); }
+  svg.onpointermove = e => { const r = svg.getBoundingClientRect(), px = e.clientX - r.left; let best = 0; idx.forEach((_, k) => { if (Math.abs(x(k) - px) < Math.abs(x(best) - px)) best = k; }); show(best); };
+  svg.onpointerleave = hide; svg.onblur = hide;
+  svg.onkeydown = e => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); show(cur < 0 ? k0 : Math.min(Math.max(cur + (e.key === "ArrowRight" ? 1 : -1), 0), k0)); } if (e.key === "Escape") hide(); };
+}
+
+function drawBars(a) {
+  const svg = $("bars-svg"), W = svg.clientWidth, row = 46, H = a.regions.length * row + 4, lab = 64, valW = 76;
+  svg.replaceChildren(); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("height", H);
+  const max = a.regions[0] ? a.regions[0].v : 1;
+  a.regions.forEach((r, i) => {
+    const y = i * row + 6, w = Math.max(2, (W - lab - valW) * r.v / max);
+    const t = txt(svg, { x: 0, y: y + 20 }, r.name); t.setAttribute("style", `font:400 14px ${css("--sans")};fill:${css("--on-paper")}`);
+    el("rect", { x: lab, y: y + 4, width: w, height: 24, fill: i === 0 ? css("--on-paper") : "#6c685f" }, svg);
+    const v = txt(svg, { x: lab + w + 10, y: y + 21 }, fmt(r.v)); v.setAttribute("style", `font:400 13px ${css("--mono")};fill:${css("--on-paper")}`);
+    el("title", {}, svg.lastChild).textContent = `${r.name}: ${fmt(r.v)} (${(r.v / a.total * 100).toFixed(1)}% of total)`;
+  });
+}
+
+function drawStack(a) {
+  const svg = $("stack-svg"), W = svg.clientWidth, H = 240, B = 26, T = 8;
+  svg.replaceChildren(); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const cols = ["--s1", "--s2", "--s3", "--s4"], names = Object.keys(REGIONS);
+  const months = MONTHS.map((_, i) => i).filter(i => i >= state.from && i <= state.to).slice(-6);
+  const data = months.map(i => names.map(r => sum(a.scoped.filter(x => x.m === i && x.region === r), "sales")));
+  const max = niceMax(Math.max(...data.map(d => d.reduce((p, q) => p + q, 0))) * 1.05);
+  const n = months.length, bw = Math.min(64, (W / n) * .62), gap = W / n;
+  const tip = $("stack-tip");
+  data.forEach((col, k) => {
+    let y0 = H - B; const x = gap * k + (gap - bw) / 2;
+    const g = el("g", {}, svg);
+    col.forEach((v, j) => { if (!v) return; const h = v / max * (H - B - T); el("rect", { x, y: y0 - h + 1, width: bw, height: Math.max(h - 2, 0), fill: css(cols[j]) }, g); y0 -= h; });
+    txt(svg, { x: x + bw / 2, y: H - 8, "text-anchor": "middle" }, MONTHS[months[k]]);
+    const hit = el("rect", { x: gap * k, y: 0, width: gap, height: H - B, fill: "transparent" }, svg);
+    hit.addEventListener("pointerenter", () => {
+      tip.innerHTML = `<b>${MONTHS[months[k]]} 2025</b>` + col.map((v, j) => v ? `<br>${names[j]} ${fmt(v)}` : "").join("");
+      tip.style.left = Math.min(Math.max(x + bw / 2, 70), W - 70) + "px"; tip.style.top = "0px"; tip.classList.add("show");
+    });
+    hit.addEventListener("pointerleave", () => tip.classList.remove("show"));
+  });
+  const lg = $("stack-legend"); lg.replaceChildren();
+  names.forEach((r, j) => { if (state.region && r !== state.region) return; const li = document.createElement("li"); li.innerHTML = `<i style="background:var(${cols[j]})"></i>${r}`; lg.appendChild(li); });
+}
+
+function drawPerf(a) {
+  const prevLabel = a.prevM >= 0 ? "vs " + MONTHS[a.prevM] : "change";
+  const table = (title, list, start) => `<table><caption class="label">${title}</caption>
+    <thead><tr><th scope="col">Segment</th><th scope="col">Sales</th><th scope="col">Share</th><th scope="col">${prevLabel}</th></tr></thead>
+    <tbody>${list.map((s, k) => `<tr><td><span class="rank">${String(start(k)).padStart(2, "0")}</span>${s.name}</td><td>${fmt(s.v)}</td><td>${s.share.toFixed(1)}%</td><td class="${s.ch == null ? "" : s.ch < 0 ? "down" : "up"}">${s.ch == null ? "n/a" : pct(s.ch)}</td></tr>`).join("")}</tbody></table>`;
+  const n = Math.min(3, Math.floor(a.segs.length / 2)) || 1;
+  const top = a.segs.slice(0, n), bottom = a.segs.length > n ? a.segs.slice(-n).reverse() : [];
+  $("perf").innerHTML = `<div>${table("Top " + top.length, top, k => k + 1)}</div>` + (bottom.length ? `<div>${table("Bottom " + bottom.length, bottom, k => a.segs.length - k)}</div>` : "");
+}
+
+/* Template summary for the preview. In the app the AI writes these from the same facts and the checker verifies them. */
+let FACTS = [];
+function writeSummary(a, range, scope) {
+  const L = MONTHS[a.latestM], P = a.prevM >= 0 ? MONTHS[a.prevM] : null;
+  FACTS = []; const f = (label, value, how) => { FACTS.push({ label, value, how }); return `<mark>${value}</mark>`; };
+  const lines = [];
+  if (a.change != null) lines.push(`Sales were ${f(`Sales in ${L}`, fmt(a.latest), `Sum of Sales where Month = ${L} 2025`)} in ${L}, ${a.change < 0 ? "down" : "up"} ${f(`Change, ${L} vs ${P}`, Math.abs(a.change).toFixed(1) + "%", `(${fmt(a.latest)} − ${fmt(a.prev)}) ÷ ${fmt(a.prev)}`)} on ${P}.`);
+  if (a.driver && !state.region) lines.push(`Most of that move came from the ${a.driver.name} region, at ${f(`${a.driver.name}, ${L} minus ${P}`, signed(a.driver.d), `Sum of Sales for ${a.driver.name} in ${L} minus the same in ${P}; the largest change of any region`)}.`);
+  if (a.regions[0] && !state.region) lines.push(`${a.regions[0].name} brought in the most, ${f(`${a.regions[0].name} share of sales`, (a.regions[0].v / a.total * 100).toFixed(1) + "%", `${fmt(a.regions[0].v)} ÷ ${fmt(a.total)} total, ${range}`)} of sales.`);
+  if (a.chGrowth && !state.channel) lines.push(`${a.chGrowth.name} grew fastest of the channels, ${f(`${a.chGrowth.name} growth, ${MONTHS[state.from]} to ${MONTHS[state.to]}`, (a.chGrowth.g >= 0 ? "+" : "−") + Math.abs(a.chGrowth.g).toFixed(1) + "%", `Sales in ${MONTHS[state.to]} vs ${MONTHS[state.from]}, for ${a.chGrowth.name} only`)} from ${MONTHS[state.from]} to ${MONTHS[state.to]}.`);
+  if (lines.length < 3) lines.push(`Across ${range}, sales totalled ${f("Total sales", fmt(a.total), `Sum of Sales over ${a.rows.length} rows`)} from ${f("Orders", fmt(a.orders), "Sum of Orders")} orders.`);
+  $("bullets").innerHTML = lines.map(l => `<li><span>${l}</span></li>`).join("");
+  $("fact-count").textContent = `${FACTS.length} figures checked`;
+  $("how-scope").textContent = `Scope: ${range}, ${scope}. ${a.rows.length} rows. Each figure below was calculated in code before any text was written.`;
+  $("facts").innerHTML = FACTS.map(x => `<div class="fact"><span>${x.label}</span><span class="val">${x.value}</span><span class="f">${x.how}</span></div>`).join("");
+}
+
+/* hero chart + strip always show the unfiltered sample */
+function drawHero() {
+  const svg = $("hero-svg"), W = svg.clientWidth, H = 300, T = 20, B = 16;
+  svg.replaceChildren(); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const vals = MONTHS.map((_, i) => sum(ROWS.filter(r => r.m === i), "sales"));
+  const max = Math.max(...vals) * 1.05, min = Math.min(...vals) * 0.85;
+  const x = i => 8 + i * (W - 16) / 11, y = v => T + (1 - (v - min) / (max - min)) * (H - T - B);
+  for (let i = 0; i < 12; i++) el("line", { x1: x(i), x2: x(i), y1: y(vals[i]), y2: H - B, stroke: "rgba(238,237,232,.14)" }, svg);
+  el("path", { d: vals.map((v, i) => (i ? "L" : "M") + x(i) + " " + y(v)).join(" "), fill: "none", stroke: "rgba(238,237,232,.55)", "stroke-width": 1.5 }, svg);
+  vals.forEach((v, i) => el("circle", { cx: x(i), cy: y(v), r: i === 11 ? 7 : 4.5, fill: i === 11 ? css("--accent") : css("--ink"), stroke: i === 11 ? css("--ink") : css("--accent"), "stroke-width": i === 11 ? 2 : 1.5 }, svg));
+  $("hero-cap").textContent = `Retail sample · monthly sales, all regions · highlighted: Dec ${fmt(vals[11])}`;
+}
+function writeStrip() {
+  const tot = sum(ROWS, "sales"), dec = sum(ROWS.filter(r => r.m === 11), "sales"), nov = sum(ROWS.filter(r => r.m === 10), "sales");
+  const top = Object.keys(REGIONS).map(r => [r, sum(ROWS.filter(x => x.region === r), "sales")]).sort((p, q) => q[1] - p[1])[0];
+  $("strip").innerHTML = `<span>Retail sample 2025</span><span>Total sales <b>${fmt(tot)}</b></span><span>December <b>${fmt(dec)}</b></span><span>vs November <b>${pct((dec - nov) / nov * 100)}</b></span><span>Largest region <b>${top[0]}</b></span><span class="end"><a class="textlink" href="#dashboard">Read the full dashboard</a></span>`;
+}
+
+/* ---------- dialog ---------- */
+const dlg = $("how");
+$("open-how").addEventListener("click", () => dlg.showModal());
+$("close-how").addEventListener("click", () => dlg.close());
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+dlg.addEventListener("close", () => $("open-how").focus());
+
+/* ---------- upload (not built yet: honest message, no dead button) ---------- */
+document.querySelectorAll("[data-upload]").forEach(b => b.addEventListener("click", () => $("file").click()));
+$("file").addEventListener("change", e => {
+  const f = e.target.files[0]; if (!f) return;
+  $("upload-msg").textContent = `${f.name} selected. Uploading works once the backend is built (step 3). Showing the retail sample below.`;
+  e.target.value = "";
+});
+
+let rT; addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(render, 120); });
+document.fonts ? document.fonts.ready.then(readFilters) : readFilters();
+</script>
+</body>
+</html>

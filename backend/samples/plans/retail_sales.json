@@ -1,0 +1,86 @@
+{
+  "planned_by": "DeepSeek Flash",
+  "spec": {
+    "title": "Sales Performance Dashboard",
+    "measure": {
+      "column": "Sales",
+      "agg": "sum"
+    },
+    "date": "Month",
+    "filters": [
+      "Region",
+      "Channel",
+      "Category"
+    ],
+    "blocks": [
+      {
+        "size": "full",
+        "question": "Where do things stand?",
+        "measure": null,
+        "id": "kpi_row-bd1492dc",
+        "type": "kpi_row",
+        "kpis": [
+          "total",
+          "average",
+          "latest",
+          "change"
+        ]
+      },
+      {
+        "size": "full",
+        "question": "How have sales changed month by month?",
+        "measure": null,
+        "id": "trend-952773f2",
+        "type": "trend",
+        "date": "Month",
+        "split": null
+      },
+      {
+        "size": "half",
+        "question": "Which product categories bring in the most sales?",
+        "measure": null,
+        "id": "bar-4c5e3c94",
+        "type": "bar",
+        "category": "Category",
+        "top": 10
+      },
+      {
+        "size": "half",
+        "question": "How do sales split across channels?",
+        "measure": null,
+        "id": "donut-72431df0",
+        "type": "donut",
+        "category": "Channel"
+      },
+      {
+        "size": "third",
+        "question": "Which regions contribute the most revenue?",
+        "measure": null,
+        "id": "bar-eb1403a5",
+        "type": "bar",
+        "category": "Region",
+        "top": 10
+      },
+      {
+        "size": "third",
+        "question": "How many units do typical orders contain?",
+        "measure": null,
+        "id": "histogram-cc9a934b",
+        "type": "histogram",
+        "column": "Units"
+      },
+      {
+        "size": "third",
+        "question": "Do larger orders generate more sales?",
+        "measure": null,
+        "id": "scatter-ebbdb4d3",
+        "type": "scatter",
+        "x": "Units",
+        "y": "Sales",
+        "color": "Channel"
+      }
+    ],
+    "planner": "ai",
+    "notes": []
+  }
+}

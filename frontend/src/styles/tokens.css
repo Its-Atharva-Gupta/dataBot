@@ -1,0 +1,54 @@
+/*
+  Design tokens from the approved preview C (editorial), PLAN.md section 7.
+  Why (R-31):
+  - Ink sections frame the front screen and the summary; paper holds the working dashboard.
+  - Newsreader 300 for headings, block questions and big figures (drawn for reading the news;
+    the app reports what changed). IBM Plex Sans for prose and controls, IBM Plex Mono for data.
+  - One accent, highlighter #d4df45: only on data that matters (latest period, verified figures,
+    active filters, a newly added view) and focus on ink.
+  - Square corners, hairlines, no shadows: a printed data sheet, not floating cards.
+  Every text pairing below was checked for WCAG AA with the contrast tool.
+*/
+:root {
+  --ink: #0c0c0d;              /* dark sections */
+  --ink-2: #161618;
+  --on-ink: #eeede8;           /* 17.6:1 on ink */
+  --on-ink-2: #9d9a93;         /* 6.96:1 on ink */
+  --rule-ink: rgba(238, 237, 232, 0.14);
+
+  --paper: #f4f2ec;            /* dashboard */
+  --paper-2: #ebe8df;
+  --on-paper: #0d0d0e;
+  --on-paper-2: #5f5c56;       /* 5.95:1 on paper */
+  --rule-paper: #d3cfc4;
+  --rule-strong: #8f8a7d;      /* 3:1 control borders */
+
+  --accent: #d4df45;           /* 13.4:1 with ink text */
+
+  --down: #a63d1c;             /* 5.67:1 on paper */
+  --up: #4d6a12;               /* 5.54:1 on paper */
+  --down-ink: #ff9b7d;         /* 9.53:1 on ink */
+  --up-ink: #d4df45;
+
+  /* charts: 5 slots validated on paper (CVD, chroma, lightness, all >= 3:1); "Other" is neutral */
+  --s1: #3e64c4;
+  --s2: #848e0c;
+  --s3: #7a4f9f;
+  --s4: #c3502f;
+  --s5: #00939c;
+  --s-other: #8f8a7d;         /* 3.08:1 on paper */
+  --mark: #2b2b2e;
+  --mark-2: #6c685f;
+
+  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+  --wrap: 1240px;
+  --gutter: 28px;
+  --radius: 1px;
+}
+
+@media (max-width: 900px) {
+  :root { --gutter: 20px; }
+}
