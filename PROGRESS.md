@@ -23,7 +23,7 @@ Plan: see [PLAN.md](PLAN.md). Newest entries at the top of each step.
 - [ ] **Open accuracy bug, found with the cafe file (fix proposed, waiting for your go-ahead):** an incomplete last or first period is compared as if complete ("Week of 29 Dec 2025 fell 58.1%" when that week has 3 days of data), and the KPI's latest period ignores the end of the selected date range (27,051 vs the chart's 19,908 for the week of 27 Oct with To = 31 Oct). Proposed fix: compare the last complete period and say so; cut the latest period at the range end; a regression test for each.
 
 ## What's left (needs you)
-- Nothing is committed to git yet.
+- Published as a public repo: https://github.com/Its-Atharva-Gupta/dataBot (WhatsApp link removed from the footer before publishing).
 - The API key was pasted into the chat; if this transcript is shared, rotate the key in the DeepSeek console.
 
 ## Step 16: README, screenshots, demo script, delivery check (2026-11-28) ✓
